@@ -1,67 +1,73 @@
 {
- "offset": 851881645,
+ "offset": 851881648,
  "proposal": {
   "temas": [
    {
     "categoria": "marketing-politico",
-    "tipo_seo": "evergreen",
-    "titulo": "Del clic al voto: cómo llevar tu estrategia digital de campaña a los barrios",
-    "angulo": "Una estrategia digital solo gana elecciones si cada métrica en redes se traduce en una acción concreta en territorio: líderes locales, puntos de contacto y seguimiento de casas visitadas.",
-    "por_que_hoy": "Búsqueda sostenida de 'estrategia digital para campañas políticas' en plena temporada de cierre de campañas y preparación de 2027. Artículo de The Conversation sobre datos de tuits de partidos reabre el debate sobre medir lo digital con impacto real.",
-    "keyword": "estrategia digital para campañas políticas",
-    "fuentes": [
-     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdjAxWkJpczVCcXdKYkI2UHJxc2hTNi1KUDRjNEVyTmFfSzkzRVAyc3ZfbkxwLVdzMGIzNXQ1cEtPUWZFTFVVTnlOWWRKckJRUjByYnhERDlYaW5aSDNKbjRCVW5za2Z6ZjdYc0FOWm1zekpsdXVwWVItdlE5M2tjUzhHUEx4ZFhvOWE5cnJ0eS13Q2M?oc=5"
-    ]
-   },
-   {
-    "categoria": "marketing-politico",
     "tipo_seo": "newsjacking",
-    "titulo": "Candidato por firmas, sin partido detrás: el estratega que necesitas en 2027",
-    "angulo": "Cuando un candidato llega por grupo significativo de ciudadanos no tiene maquinaria partidaria, así que su estrategia digital y de comunicación debe construir por sí misma la credibilidad y la red de apoyo.",
-    "por_que_hoy": "La Registraduría reporta aumento de comités y grupos significativos de ciudadanos con miras a 2027. Muchos aspirantes buscan ahora quién les lleve la estrategia digital y política sin partido de respaldo.",
-    "keyword": "estratega político en Colombia",
+    "titulo": "Canal de WhatsApp para campañas: lo que Colombia puede copiar del ejército de Lula",
+    "angulo": "El canal de WhatsApp 'La fuerza de la gente' del PSOE, inspirado en Lula, muestra cómo pasar de seguidores pasivos a una base militante digital que luego sale a la calle, y cómo adaptarlo a una campaña local en Colombia.",
+    "por_que_hoy": "Hoy es el cierre de la campaña del 29N en España, y la prensa señala que el canal del PSOE para Sánchez copia el modelo de movilización de Lula y su 'general Janones'. A un año de las regionales colombianas, los candidatos buscan cómo montar comunidades propias sin depender de la pauta.",
+    "keyword": "canal de WhatsApp para campañas políticas",
     "fuentes": [
-     "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMHV4Ti1VX3NxRDJCcUtlUmNsOXU5eEgzNUVNQzczdmxwZW5RZHVHUzhnemxCYVRkY0JqQnRvNFh2Q2pnRlZDWU1SYVBUWjluM3hDY0NOWnNWdWE0cVEzSlZxR0hYMnJNV2ZsWWtoWlhjemxiczVqaTUyVDhmY3FrdkNOX240c1ZoeFNSQXp6YmV0MmUySkh3S2xEWVFKT0Z6bmVjVjJCd1ZjY3VaMUhkNTVFWXlXT3EzbnE3bHh3UTZSdkdfVVVCYi1RMgHeAUFVX3lxTFBVNlNXaERNaUFVUjlObElxXzUwTmNscklvUE9tTm5wSlNKVGhTZGNnUVpMbTJxcFhSN2hZVko1NnE2WFJUM0JwUjUyamxjZnkyQl9waTZGNjJIVXNnZjU5T2VNQ3hFOGJSaVBkbHVpWW9meTdKbTd1bVA3WjhWR01xRjBuR3Eta0t1NkUwVkMxMm1VN2x4SXlmVmpYUDJCS29kNmtNelpPVXVrV0d5TUl0clV4bG1xeDdxS1V3STdqMzhIY1RkT1hYNFFwSW1JdUxGQ2h6XzhrbWNBUTV6Zw?oc=5"
+     "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOS2Z1MGNCdEJqWm5IZGNTNmpRczhqS2N1TkZjUklVTGhiSFNabzBJU191N281b2pBYzFvaWcyN0hqbzlhN1NyTi1vNlRqd2xoaGkzblJsUzdiNHpWNmNST2JldThnTjdZdEVna3lTZ3pDOVppMnBnZDNsYlRFenl2R1lNZFgtamRMYWxRT3JGU2ZXYVhndHYzd25CQTFiTFRFb01ZU3BodVR0U3EyRFJERmk1QnpZTG0tTEE4SFJIbE95X0NNTWk4bmdkNHJidW1GUzBmVVFnWC1kRXp2Z0Y2cjBpVVNSRWR4SkFTWXdfTUdheC02bHBvdzUwWnNIZzM5VHhBYnpOVHo2M3FtOXZTbU5KLWRhb0dQRGNOQmFQRUd1Qk9JZzc5S9IBrgJBVV95cUxOa0E1ZmFFNjFMUFIxQUVwbG9JQW1jdERRN3d2aU5qdHdRWmFQQ2xWRU1tVEZnYk1UZ0RVLS1pRnFWM1hqNU9WRC1KcmlheHpBT2R6bmptUlJITG9jaExaaDhDbnlxOWxmdDhVc3lpOFhHdlJ1RWdZdFNXN0FoSk1ZMVJ2WnJRUGZkZnpkMzZIMlQwMXhmV1dYcURMODg3UmRvMEsyLVItdDVaQUdDQ1IxMmpLekV4NWRpWVNYcUs2aExBZkZ4eXEzcGNZUVRrNmstZ3V0dmhkcVhXTUR3aHpxN0VjT2FVbmJNcjlqeGpwN3Qxb0FKZ2VkTjZpRnVuU0U0QUZXb1gzQ05tWGpuSmw1R2ROVWQ3a3phN2tBM3A3X1hNempmMXdXaHZQRzN1QQ?oc=5",
+     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNY25ieGdtUC1TYUwwN0NLdjFDRDNhOWhxa2J2OFVGVXJ2VUp1dVRrNU1LZnBZd2xoeVkyREt1bFBtcXVxUk95TktoNU9wUUtQQTNvSG41XzU0eDZ3M3ZTaHJQVDBWNVlHejBmbFIzaGs1RE5mMTdoUlczMktVYUIwZXp0RVVWc1RzbWw4VGl3UWlCMThCRkFNVEdBWWFhUWZWTVJkVWVTbGRQRlFEYU8xYzE1T3h0cHVzWnJXeTZxcnBJMnNtanBMcVdqcnp2UFJUXzdvME83VkXSAd4BQVVfeXFMTXE5dmJnQnMyVGJ1aTRPTWVFZzd1YW4tVlNKdjU0YWFQZWNIanpyNS0yNTNhRXdnbXcyQzdONmt1Ni1NRng0RDBEZzhzWTNwTXFGSUpibFVJNGVEVkZoT1ByaHU3QUotT3hweW5XTTRxVzFMX3RVd2hCMDMtaDRmTEpjM2JSNm5wcUQ4STROYTZ1TVBrS1pHZFRlaTZuNnNZa21lZ1hMYlh3Yk1rVzdQRVVyRWRmOHlOS2JRZTBpXzBmaUJESlF1eDFIT3lWNW1TM09hQ3NYWkRQSVktZmF3?oc=5"
     ]
    },
    {
     "categoria": "comunicacion-politica",
     "tipo_seo": "newsjacking",
-    "titulo": "Día de reflexión: qué sí puedes comunicar cuando la ley prohíbe pedir el voto",
-    "angulo": "El silencio electoral no apaga la comunicación política: obliga a trabajar la reputación, la memoria de marca y la escucha, y a distinguir con precisión entre informar, persuadir y propagar.",
-    "por_que_hoy": "Medios colombianos publican hoy qué está permitido y prohibido en la jornada previa a las elecciones del 29 de noviembre. La gente busca el tema justo ahora y los equipos de comunicación necesitan orientación clara.",
-    "keyword": "jornada de reflexión qué se puede hacer",
+    "titulo": "Verificadores analizaron 300 frases de campaña: cómo comunicar cifras sin que te desmientan",
+    "angulo": "Verificat revisó más de 300 afirmaciones de la campaña del 29N y desmintió datos de varios líderes, de modo que todo equipo de comunicación política necesita un protocolo para respaldar cada cifra antes de publicarla.",
+    "por_que_hoy": "El 29N cierra con balances de desinformación por candidato (vivienda, migración, alquiler). Cuando arranque la campaña regional colombiana, cada dato dudoso circulará en redes en minutos y puede costar credibilidad.",
+    "keyword": "comunicación política",
     "fuentes": [
-     "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPekNsNUVnUmpvRS1rdmZZMWhFLUdYSVZONmtVdmJMSzRNOWxwekxpQzVWOUluXzJYQ1FLcXJnaE9Dc29FeWRXX1R2ZkZ4MnlpajFhLVBpbHhFLVlib2NCZk15VjJFMnFZVjhORjNuUmExZUhyTjJYUmgxMDZKNU92NEdPSUZSSEJ2c2JvSlZIbUw4dGxPMlFYcUV3WXVzamRZNWlobjl1QndrWVZFNlpLdGZaSVd4VTUweWV2TDFlMExmak9jUGpJell2cFh0SHJFVFFuRVduZENGc3FORU0taDY0LVUzQ1Q4TU43cjlmSmhxZ9IBjAJBVV95cUxPUXZ3Zks2WUVJcDdXTGhYcVpFLWtiQ21IRlVQT3BZTXc1WUpMR0lOVkRzTmdOUlB5bkJRQUM3WURSaE8tbmg2Um1jSF8zLU9DSWc0QWlBSDdPWmE2b2hra1dPbGlEY0hWQVJPVnNZZzUxYVcxbWVNdTVrZTRBVHBwc2J6VXVmX2Ixa0ZHQ3hvLU5xb3JpWm9CT2U4T19kNXZWdkhFNHRkRzNGMk9kcFFQc1g1ckltTnhUc0tRSmtiZkdteVZRejJzb3ZTOGxQVElvX0NGeDlQa3VhMkRWcHZ4VDVBaGh4ZDNncnZYWXFlMkFoeWwxak1iWlFjTEk0YUpqdm40ZThNWkVyOWZS?oc=5"
+     "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QcmdONEVvZXQ0SVl0UUY1eXYwOXlsR1pxaHlzWUtxc3otR2FpLTBkcHZUVUJzeUhZWnY1eS0xek9jMEh3MmNYbVpOc1oyeXRoa2VsblowQTFDWHNRWHJtclRhY0t6aW51TTNtZl8zUURxcG50Q3ZXVndkTUR4eFk?oc=5",
+     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HcHBCWXVwbW8ydUY2elktVG1yN0taQllENEhLektOU20wRmJiNDlWWDByRVRnSG9HTmRya1BrVmtGQ0xsTnFrVkZfNWhDWjg1LTBZQ01xclQwVnoyaW15REZvalM3R1E?oc=5"
+    ]
+   },
+   {
+    "categoria": "marketing-politico",
+    "tipo_seo": "evergreen",
+    "titulo": "Grupo significativo de ciudadanos: cómo juntar firmas y comunidad digital para 2027",
+    "angulo": "Una candidatura por firmas se gana primero en la base: hay que convertir seguidores en firmantes y voluntarios con una ruta digital y de territorio, desde el Cesar hasta cualquier municipio.",
+    "por_que_hoy": "Ya hay 216 grupos significativos de ciudadanos inscritos para las elecciones regionales de 2027, y la Registraduría acaba de fijar el calendario. Quienes aspiran sin partido buscan cómo organizar la recolección de apoyos.",
+    "keyword": "grupo significativo de ciudadanos",
+    "fuentes": [
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNjdramZYMUQzSEx3X0liczlvYWFESXNPS2xhd3JKRVhQd0trMmEyOEtUU0tNdEpreksxTXd4X1EtUUNTT2ZvYTJjQzNtcFg1aHpoOFdsZU5xcm9hYkdJdkh0S2VuRG9DeENNTldxLWZXMG9ZYmFOS1M2MG1xTU5jSFZvVHFGTl9lY010MmRCak9IaWFYa3RBRnlmamVxa2MwTldsaG1sMlQ?oc=5",
+     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZUlWYWZxUWh3V3dHT0M0MldzM3ZCRXEzWlBSRjQyUEMxUjhXWjc4WUNhQ3N3UllPaTJldlNvN19kckFLQks2YV94M084ZlZpcm9pOXhySWxlUEZ4eURiSVlmTTR1NWxQWWVwcmxXVEJlYlVmYlAwSUpMSEo4bHIxRlgxc203Y2hTYm9qd29iaTdVTUNZcU40UkN3VE9nMlE1blBNaVlVdUwwT0VOY2c?oc=5"
     ]
    },
    {
     "categoria": "marca-personal",
-    "tipo_seo": "newsjacking",
-    "titulo": "Profesionalizar tu marca personal como creador: lo que ya exige la industria",
-    "angulo": "La marca personal deja de ser un hobby cuando la industria pide estructura: propuesta de valor clara, métricas verificables, relación con marcas y una comunidad que no dependa de un solo algoritmo.",
-    "por_que_hoy": "CREACODI plantea que la profesionalización de creadores en Colombia 'ya no puede esperar', mientras crece el debate sobre cómo se mueve el dinero publicitario hacia influenciadores.",
-    "keyword": "marca personal en Colombia",
+    "tipo_seo": "evergreen",
+    "titulo": "Marca personal de un candidato: cómo construirla antes de que arranque la campaña",
+    "angulo": "El candidato es el producto y su marca se construye con meses de contenido útil, coherencia y presencia en el territorio antes de pedir un solo voto.",
+    "por_que_hoy": "Faltan menos de doce meses para las regionales de 2027 y los aspirantes ya anuncian que arrancan en enero. El debate sobre 'el candidato como producto y el partido como marca' vuelve a ser tema de análisis.",
+    "keyword": "marca personal político",
     "fuentes": [
-     "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY2hiRjhaVjdkSVI1YVdxSm4zVm1IYzBrNGpWNTFabjF2aHlhUzFzR2JaTEFEb0hCclNfdjJwUU8tcGlwUjlwN25GNDhKVS12VThVY1BjWXpnQ2RiNDhZMDkxUUJvc0t6aUlwS25zeFdmNUdkUlk2QmV4a19lZnVXSUdzVQ?oc=5"
+     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT3pHTFFRdGpEUmRFejRrdzJMNW9USTFpWnBpSFhiSDRyZFZNbElNckxHLVk1WFpxdGwzRU5JbldSQ2JEUzZ2MG1QQVF3WWRhNWNFSzlmYlZBM2R2eEs5eU5yOWIza184S0taSHZ4RG1UT0tXVGF4aFBZZ0RMZHpIblA2cllGS1RuRFM0?oc=5",
+     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZUlWYWZxUWh3V3dHT0M0MldzM3ZCRXEzWlBSRjQyUEMxUjhXWjc4WUNhQ3N3UllPaTJldlNvN19kckFLQks2YV94M084ZlZpcm9pOXhySWxlUEZ4eURiSVlmTTR1NWxQWWVwcmxXVEJlYlVmYlAwSUpMSEo4bHIxRlgxc203Y2hTYm9qd29iaTdVTUNZcU40UkN3VE9nMlE1blBNaVlVdUwwT0VOY2c?oc=5"
     ]
    },
    {
     "categoria": "ia-para-emprendedores",
-    "tipo_seo": "evergreen",
-    "titulo": "Pymes que ya usan IA pero no automatizan: el diagnóstico que haces antes de invertir",
-    "angulo": "Antes de comprar herramientas de IA, una pyme debe mapear sus procesos repetitivos, medir cuánto tiempo y dinero consumen y priorizar uno solo; usar IA no equivale a automatizar.",
-    "por_que_hoy": "Un informe de Semana señala que las pymes de América Latina quieren automatizarse, pero el desconocimiento frena la transformación digital. Búsquedas sobre IA para pymes crecen a fin de año, cuando se planea el presupuesto 2027.",
-    "keyword": "diagnóstico de IA para pymes",
+    "tipo_seo": "newsjacking",
+    "titulo": "Facturar y revisar nómina por WhatsApp: guía para pymes que empiezan con IA",
+    "angulo": "Para una pyme, el primer paso rentable con IA es automatizar tareas administrativas por WhatsApp, un canal que ya usa, antes de pensar en proyectos grandes.",
+    "por_que_hoy": "Infobae destaca que hoy ya se puede facturar y revisar nóminas por WhatsApp desde pymes. Las pymes de la región quieren automatizar pero el desconocimiento las frena, y llega la temporada alta de fin de año.",
+    "keyword": "facturar por WhatsApp",
     "fuentes": [
-     "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPb2lfbk40TlBpdFB4WUtBZzE2QkIteTlfQlZETG9yQ3A4THVoNEZiX3laYmZ1bDI5akQyN2VuaW5GdE5PdU02WlBMYnJqdy1uRWZKN3IyU29HQnEzMXdtSDJYNHB0OHFfUEhIQXY4NmJWVDVJOW8xSTBwd3F6RDlqcC1xOTNCZDlWWExZbVAxdnZQQjEtdmdfNlNhSUJCWEM0dzJtSDFvbm42NGpTMVFtZ1llanc1ZEkwNThSSHNUZnpjSDFRUDlfb2NTS0NMYzltYUMwMVZmTGl0NzhIVUdxR1dQQUZ6eV9rTGMzOG5ZTkpGMTFkRG1F0gH8AUFVX3lxTE9zaXpzNHNDTFRZRmo0cUtJbmNlcEdDQnpHTGNNQk9LdFVjYmk3eXo5ajFETHF6QnY3cEpnZzFhTE5zSkdKSXhvdHpwYjczY0wxbWUwWHNWTnc0OHc1MlJfUW1FN1NOOElJMDFiQXBFNWFNUXpSM1B6TTgyY0FfV0s4eW5WbG9uQzVOck9MaWRBR1AwenR1OXRuQXhaZFAyNGhtbDJiTU5vUWk3bTMxa1k2XzNQRDNWSEF1dFQwaE8wM1hmeW0ySEpTOUtjQlNpSWtfZ2Z0UW5qZzB2MWNXSjc0el9WczFnZXRrTXNYWEFKemh0WmpSaWNwcjlDcg?oc=5"
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeVVHSHNrcUZYZGhWbm82YlhYd1dvUnVVM3J4bnlSMU4ySmV6SXFqOS1iWXhKVlVfMEdQMTdNTnZTLVM3NTZoS0Iwb09PeW5DUmV6RzFYRGhLZmd2eFlLUXdmb3VXVFJjR1NWSV9BRkZrVG1KRlV0alVVLVdDbWpUZ2h4S3NKT2JJS0hWT0xrNzg0MUxmVENCLWdCTVRBc1dKbnRDYXdkMG3SAcMBQVVfeXFMTWI3YnFiNmFyQVNLRU5tZjlCNmNMbXRKc3RIS042YTZPbF96QkNhd2dxRS1odnZIYVZtcGNzS2hPMjRHS0NzYndoVEpMNUJxUDhTeWpncGg3cjhGQ3RvcFZGcTU1Q2IwRzZuakpFR3BlTWNHdzhjeG5PR05pRlBPTExmRXpfREplMGk2ZEtIc181c0ZPbl9kMVNZWXZxMWotbGZyRGY3ZDZVNkh3SE0tN21GRHdad0ZHSzM3NURuQlZjQy1z?oc=5",
+     "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcGNXMmRlbndVTHljdFdHbkxhOWNERFNGc0g3SjdtM3hZajNTRkVKakZ0WXJlS2xsTVA5cXJ5Tk42b0Y0Nm5qWUNmdmJhUkotWm5uWmFFc2FRUUlvdU9jWkJybFBuU1FtRWNxUDJzcXUyOHozbWlFVUJSTUd2czJQSGpoa3hQZUJiVFduajBERXhjT3JiUjZQQUNNUXVwVGluQkk1R3dXZnNnbUstOGZlRnI5UHNuUGFlcGc?oc=5"
     ]
    }
   ],
-  "ts": 1795866079.847295
+  "ts": 1795952710.7394269
  },
  "pending": null,
  "history": [
+  "Comunicación política: cómo dar cifras que no te desmientan, según 300 frases verificadas en campaña",
   "Diagnóstico de IA para pymes: por qué usar IA no es lo mismo que automatizar",
   "Qué hace un estratega digital y político en 2027 y por qué lo buscan hoy los candidatos",
   "Seguidores no son votos: cómo medir si tu estrategia digital para campañas políticas funciona",
@@ -82,7 +88,7 @@
   "Cuánto cuesta implementar IA en una pyme: presupuesto realista y cómo medir el retorno",
   "Marketing político en el Cesar: cómo armar un plan de campaña para alcaldía, concejo o gobernación 2027"
  ],
- "published": false,
+ "published": true,
  "virales": [
   {
    "tema": "Estafas con GTA 6 que roban tus claves y tus redes",
@@ -263,6 +269,26 @@
   {
    "tema": "Instagram: un caption distinto en cada diapositiva del carrusel",
    "fecha": "2026-11-28"
+  },
+  {
+   "tema": "Dane: 'cayó a la mitad' quien gana el mínimo. Oviedo dice que no",
+   "fecha": "2026-11-29"
+  },
+  {
+   "tema": "'El Gobierno Desmiente': el video contra el trino de Petro sobre su esquema",
+   "fecha": "2026-11-29"
+  },
+  {
+   "tema": "Elecciones en España: 'voten con memoria' vs 'por el futuro'",
+   "fecha": "2026-11-29"
+  },
+  {
+   "tema": "Muse, el asistente de IA en los DM de Instagram: úsalo para tu contenido",
+   "fecha": "2026-11-29"
+  },
+  {
+   "tema": "Instagram: reordena la cuadrícula para que tu mejor contenido salga primero",
+   "fecha": "2026-11-29"
   }
  ]
 }

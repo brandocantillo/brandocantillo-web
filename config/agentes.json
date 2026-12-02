@@ -1,13 +1,14 @@
 {
-  "_nota": "Modelos: Haiku hace el trabajo mecánico (barato); Sonnet investiga y escribe (calidad). Cambia los IDs si Anthropic publica versiones nuevas.",
+  "_nota": "Proveedor: DeepSeek API (deepseek-chat para rapidez y escritura; opcionalmente deepseek-reasoner si quieres razonamiento extendido).",
+  "proveedor": "deepseek",
+  "api_url": "https://api.deepseek.com/chat/completions",
   "modelos": {
-    "rapido": "claude-haiku-5-5",
-    "escritor": "claude-sonnet-5-5"
+    "rapido": "deepseek-chat",
+    "escritor": "deepseek-chat"
   },
-  "web_search_tool": "web_search_20250305",
   "busquedas_max_por_columna": 6,
-  "palabras_objetivo": 700,
-  "palabras_minimas": 600,
+  "palabras_objetivo": 1800,
+  "palabras_minimas": 1600,
   "temas_politica_por_dia": 3,
   "temas_ia_por_dia": 2,
   "zona_horaria": "America/Bogota",
@@ -43,12 +44,8 @@
     ]
   },
   "keywords_objetivo": [
-    "estratega digital y político",
-    "estrategia digital para campañas políticas",
-    "marketing político digital",
-    "redes sociales para candidatos",
     "estratega político en Colombia",
-    "comunicación política",
+    "consultor de campañas",
     "marketing político en el Cesar"
   ],
   "fase_inicial": {
@@ -58,7 +55,5 @@
   "medios_regionales": [
     "El Pilón",
     "El Heraldo"
-  ],
-  "enfoque_editorial": "Prioriza el ángulo DIGITAL: redes sociales, contenido, pauta, influenciadores, comunidades y datos aplicados a campañas y gobiernos. Cuando aporte, conecta lo digital con la experiencia de calle y territorio (cómo una estrategia en redes se convierte en votos).",
-  "_extension": "Actualidad/opinión: 600-800 palabras. Guías permanentes (evergreen): ~1.200. Se define en agents/equipo.py → formato()."
+  ]
 }

@@ -1,5 +1,6 @@
-"""Utilidades compartidas: configuración, Claude API, Telegram y estado. Solo librería estándar."""
-import json, os, re, time, uuid, urllib.request, urllib.error, urllib.parse
+"""Utilidades compartidas: configuración, DeepSeek API, búsqueda web, Telegram y estado. Solo librería estándar."""
+import html as _html, json, os, re, time, uuid, urllib.request, urllib.error, urllib.parse
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -21,89 +22,154 @@ def http(url, data=None, headers=None, timeout=120):
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
 
-# ------------------------------------------------------------------ Claude
+# ------------------------------------------------------------------ Búsqueda web gratuita (para DeepSeek)
+def _buscar_gnews(consulta, limite=5):
+    q = urllib.parse.quote(consulta)
+    url = f"https://news.google.com/rss/search?q={q}&hl=es-419&gl=CO&ceid=CO:es-419"
+    try:
+        root = ET.fromstring(http(url, timeout=20))
+    except Exception as e:
+        log("Google News falló:", consulta[:50], e)
+        return []
+    out = []
+    for it in root.iter("item"):
+        titulo = (it.findtext("title") or "").strip()
+        enlace = (it.findtext("link") or "").strip()
+        fecha = (it.findtext("pubDate") or "").strip()
+        src = it.find("source")
+        medio = (src.text or "").strip() if src is not None else ""
+        if titulo and enlace:
+            out.append({"url": enlace, "title": f"{titulo} - {medio}" if medio and medio not in titulo else titulo,
+                        "fecha": fecha, "snippet": ""})
+        if len(out) >= limite:
+            break
+    return out
 
-class _StreamError(Exception):
-    pass
+def _buscar_ddg(consulta, limite=5):
+    url = "https://html.duckduckgo.com/html/?q=" + urllib.parse.quote(consulta)
+    headers = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0 Safari/537.36"}
+    try:
+        body = http(url, headers=headers, timeout=20).decode("utf-8", errors="ignore")
+    except Exception as e:
+        log("DuckDuckGo falló:", consulta[:50], e)
+        return []
+    out = []
+    bloques = re.findall(r'<a[^>]+class="result__a"[^>]+href="([^"]+)"[^>]*>(.*?)</a>', body, re.S)
+    snippets = re.findall(r'<a[^>]+class="result__snippet"[^>]*>(.*?)</a>|<div[^>]+class="result__snippet"[^>]*>(.*?)</div>', body, re.S)
+    for idx, (href, raw_t) in enumerate(bloques):
+        if "uddg=" in href:
+            qs = urllib.parse.parse_qs(urllib.parse.urlparse(href).query)
+            href = qs.get("uddg", [href])[0]
+        elif href.startswith("//"):
+            href = "https:" + href
+        if not href.startswith("http"):
+            continue
+        titulo = re.sub(r"<[^>]+>", "", _html.unescape(raw_t)).strip()
+        snip = ""
+        if idx < len(snippets):
+            raw_s = snippets[idx][0] or snippets[idx][1]
+            snip = re.sub(r"<[^>]+>", "", _html.unescape(raw_s)).strip()
+        if titulo:
+            out.append({"url": href, "title": titulo, "fecha": "", "snippet": snip[:260]})
+        if len(out) >= limite:
+            break
+    return out
 
-def _claude_stream(body, headers):
-    """Pide la respuesta en streaming: la conexión recibe datos todo el tiempo y no se corta
-    por inactividad mientras el modelo piensa y escribe una columna larga. Devuelve el mismo
-    formato que la respuesta normal: {content, usage, stop_reason}."""
-    req = urllib.request.Request("https://api.anthropic.com/v1/messages",
-                                 data=json.dumps({**body, "stream": True}).encode(), headers=headers)
-    blocks, usage, stop = {}, {}, None
-    with urllib.request.urlopen(req, timeout=300) as r:  # timeout = máx. silencio entre datos
-        for raw in r:
-            line = raw.decode("utf-8", errors="ignore").strip()
-            if not line.startswith("data:"): continue
-            ev = json.loads(line[5:].strip() or "{}")
-            t = ev.get("type")
-            if t == "message_start":
-                usage.update(ev["message"].get("usage") or {})
-            elif t == "content_block_start":
-                b = dict(ev["content_block"])
-                if b.get("type") == "text": b["text"] = b.get("text", "")
-                blocks[ev["index"]] = b
-            elif t == "content_block_delta":
-                d = ev["delta"]
-                if d.get("type") == "text_delta": blocks[ev["index"]]["text"] += d.get("text", "")
-            elif t == "message_delta":
-                stop = (ev.get("delta") or {}).get("stop_reason") or stop
-                for k, v in (ev.get("usage") or {}).items():
-                    if v is not None: usage[k] = v
-            elif t == "error":
-                err = ev.get("error") or {}
-                raise _StreamError(f"{err.get('type')}: {err.get('message')}")
-    if stop is None:
-        raise _StreamError("la respuesta llegó incompleta")
-    return {"content": [blocks[k] for k in sorted(blocks)], "usage": usage, "stop_reason": stop}
+def _investigar_web(prompt, max_busquedas):
+    """Genera consultas con DeepSeek y reúne fuentes reales de DuckDuckGo + Google News Colombia."""
+    n_q = max(1, min(int(max_busquedas), 4))
+    q_prompt = (f"A partir de esta solicitud de investigación, genera {n_q} consultas cortas y precisas "
+                f"para buscar en Google/medios de Colombia y Latinoamérica. Responde SOLO un array JSON de strings.\n\n"
+                f"{prompt[:1500]}")
+    consultas = []
+    try:
+        txt, _ = _llamar_deepseek(q_prompt, system="", model="rapido", max_tokens=400, temperature=0.2, retries=2)
+        parsed = as_json(txt)
+        if isinstance(parsed, list):
+            consultas = [str(x).strip() for x in parsed if str(x).strip()][:n_q]
+    except Exception as e:
+        log("No pude generar consultas automáticas:", e)
+    if not consultas:
+        m = re.search(r"TEMA:\s*(.+)", prompt)
+        consultas = [(m.group(1).strip() if m else prompt[:120])]
 
+    fuentes, vistas = [], set()
+    for q in consultas:
+        COSTO["searches"] += 1
+        for item in (_buscar_ddg(q, limite=4) + _buscar_gnews(q, limite=3)):
+            if item["url"] not in vistas:
+                vistas.add(item["url"])
+                fuentes.append(item)
+    return fuentes[:20]
+
+# ------------------------------------------------------------------ DeepSeek (interfaz compatible con claude())
 COSTO = {"in": 0, "out": 0, "searches": 0}
+DEEPSEEK_URL = CFG.get("api_url", "https://api.deepseek.com/chat/completions")
 
-def claude(prompt, system="", model="rapido", max_tokens=2000, web_search=0, temperature=None, retries=3):
-    """Llama a Claude. Devuelve (texto, fuentes[]). web_search = nº máx. de búsquedas permitidas."""
-    # Los modelos 5.x piensan antes de responder y ese razonamiento consume max_tokens:
-    # damos margen amplio (solo se cobra lo que realmente se usa).
-    body = {"model": CFG["modelos"].get(model, model), "max_tokens": min(max(max_tokens * 4, 12000), 32000),
-            "messages": [{"role": "user", "content": prompt}]}
-    if system:  # cache del system prompt (la guía de voz se repite en cada llamada → más barato)
-        body["system"] = [{"type": "text", "text": system, "cache_control": {"type": "ephemeral"}}]
-    # temperature se ignora: no es compatible con el razonamiento de los modelos 5.x
-    if web_search:
-        body["tools"] = [{"type": CFG["web_search_tool"], "name": "web_search", "max_uses": web_search}]
-    headers = {"x-api-key": env("ANTHROPIC_API_KEY"), "anthropic-version": "2023-06-01", "content-type": "application/json"}
+def _resolver_modelo(model):
+    m = CFG.get("modelos", {}).get(model, model)
+    if str(m).startswith("claude"):
+        return "deepseek-chat"
+    return m
+
+def _llamar_deepseek(prompt, system="", model="rapido", max_tokens=2000, temperature=None, retries=3):
+    modelo = _resolver_modelo(model)
+    es_reasoner = "reasoner" in modelo
+    limite = 16000 if es_reasoner else 8192
+    msgs = []
+    if system:
+        msgs.append({"role": "system", "content": system})
+    msgs.append({"role": "user", "content": prompt})
+    body = {"model": modelo, "messages": msgs, "max_tokens": min(max(int(max_tokens), 1200), limite)}
+    if temperature is not None and not es_reasoner:
+        body["temperature"] = temperature
+    headers = {"Authorization": f"Bearer {env('DEEPSEEK_API_KEY')}", "Content-Type": "application/json"}
+    res = {}
     for i in range(retries):
         try:
-            res = _claude_stream(body, headers)
+            res = json.loads(http(DEEPSEEK_URL, json.dumps(body).encode("utf-8"), headers, timeout=300))
         except urllib.error.HTTPError as e:
             msg = e.read().decode(errors="ignore")[:500]
             if e.code in (429, 500, 502, 503, 529) and i < retries - 1:
-                log(f"Claude {e.code}, reintento…"); time.sleep(10 * (i + 1)); continue
-            raise RuntimeError(f"Claude API {e.code}: {msg}")
-        except (urllib.error.URLError, ConnectionError, TimeoutError, OSError, _StreamError) as e:
-            # Conexión cortada a mitad de una respuesta larga (p. ej. Errno 104): reintentar
+                log(f"DeepSeek {e.code}, reintento…"); time.sleep(10 * (i + 1)); continue
+            raise RuntimeError(f"DeepSeek API {e.code}: {msg}")
+        except (urllib.error.URLError, TimeoutError) as e:
             if i < retries - 1:
-                log(f"Conexión con Claude interrumpida ({e}), reintento {i + 1}/{retries}…"); time.sleep(10 * (i + 1)); continue
-            raise RuntimeError(f"Se cortó la conexión con Claude {retries} veces seguidas: {e}")
+                log(f"DeepSeek red ({e}), reintento…"); time.sleep(8 * (i + 1)); continue
+            raise RuntimeError(f"DeepSeek red: {e}")
         u = res.get("usage", {})
-        COSTO["in"] += u.get("input_tokens", 0); COSTO["out"] += u.get("output_tokens", 0)
-        COSTO["searches"] += (u.get("server_tool_use") or {}).get("web_search_requests", 0)
-        text, sources = [], {}
-        for b in res.get("content", []):
-            if b.get("type") == "text": text.append(b["text"])
-            if b.get("type") == "web_search_tool_result" and isinstance(b.get("content"), list):
-                for r in b["content"]:
-                    if r.get("url"): sources[r["url"]] = r.get("title", r["url"])
-        out = "".join(text).strip()
-        if out and res.get("stop_reason") != "max_tokens": return out, [{"url": k, "title": v} for k, v in sources.items()]
-        # Respuesta vacía: registra el motivo y reintenta con más margen
-        log(f"Respuesta vacía o cortada (modelo={body['model']}, stop_reason={res.get('stop_reason')}, "
-            f"bloques={[b.get('type') for b in res.get('content', [])]}), reintento {i + 1}/{retries}")
-        body["max_tokens"] = min(body["max_tokens"] * 2, 32000)
-        body["model"] = CFG["modelos"]["escritor"]  # si el modelo rápido falla, usa el escritor
+        COSTO["in"] += u.get("prompt_tokens", 0); COSTO["out"] += u.get("completion_tokens", 0)
+        choice = (res.get("choices") or [{}])[0]
+        out = (choice.get("message", {}).get("content") or "").strip()
+        finish = choice.get("finish_reason")
+        if out and finish != "length":
+            return out, []
+        if out and i == retries - 1:
+            return out, []
+        log(f"Respuesta vacía o cortada (modelo={modelo}, finish_reason={finish}), reintento {i + 1}/{retries}")
+        body["max_tokens"] = min(body["max_tokens"] * 2, limite)
         time.sleep(3)
-    raise RuntimeError(f"Claude no devolvió texto tras {retries} intentos (stop_reason={res.get('stop_reason')}).")
+    raise RuntimeError(f"DeepSeek no devolvió texto tras {retries} intentos.")
+
+def claude(prompt, system="", model="rapido", max_tokens=2000, web_search=0, temperature=None, retries=3):
+    """Llama a DeepSeek API (mantiene nombre `claude` por compatibilidad). Devuelve (texto, fuentes[])."""
+    fuentes = []
+    if web_search:
+        fuentes = _investigar_web(prompt, web_search)
+        if fuentes:
+            listado = "\n".join(
+                f"- {f['title']} | {f['url']}" + (f" ({f['fecha']})" if f.get("fecha") else "")
+                + (f"\n  Extracto: {f['snippet']}" if f.get("snippet") else "")
+                for f in fuentes
+            )
+            prompt = (f"{prompt}\n\n"
+                      f"RESULTADOS DE BÚSQUEDA WEB EN TIEMPO REAL (prioriza y cita SOLO URLs reales de esta lista "
+                      f"o de las pistas del tema; nunca inventes URLs ni cifras que no aparezcan aquí):\n{listado}")
+    out, _ = _llamar_deepseek(prompt, system=system, model=model, max_tokens=max_tokens,
+                              temperature=temperature, retries=retries)
+    return out, [{"url": f["url"], "title": f["title"]} for f in fuentes]
+
+llm = claude
 
 def as_json(text):
     """Extrae el primer objeto/lista JSON de una respuesta."""
@@ -169,36 +235,3 @@ def load_state():
 
 def save_state(s):
     STATE_FILE.write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")
-
-
-def publicar_texto(x=None, linkedin=None):
-    """Publica texto en X y LinkedIn por Upload-Post (las cuentas ya conectadas allá).
-    Devuelve {"x": "ok"|error, "linkedin": ...}. Sin UPLOAD_POST_API_KEY no hace nada."""
-    key = env("UPLOAD_POST_API_KEY", required=False)
-    if not key:
-        return None
-    user = env("UPLOAD_POST_USER", required=False) or "default"
-    out = {}
-    for red, texto in (("x", x), ("linkedin", linkedin)):
-        if not texto:
-            continue
-        campos = [("user", user), ("platform[]", red), ("title", texto)]
-        if red == "linkedin":
-            campos.append(("linkedin_description", texto))
-        # Upload-Post exige formulario multipart (con JSON responde "Username required in form data")
-        limite = "----brando" + uuid.uuid4().hex
-        partes = []
-        for k, v in campos:
-            partes.append(f'--{limite}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n')
-        datos = ("".join(partes) + f"--{limite}--\r\n").encode("utf-8")
-        try:
-            res = json.loads(http("https://api.upload-post.com/api/upload_text", datos,
-                                  {"Authorization": f"Apikey {key}", "Content-Type": f"multipart/form-data; boundary={limite}"},
-                                  timeout=120))
-            r = (res.get("results") or {}).get(red) or {}
-            out[red] = "ok" if res.get("success") and r.get("success", True) else str(r.get("error") or res)[:200]
-        except urllib.error.HTTPError as e:
-            out[red] = f"HTTP {e.code}: {e.read().decode(errors='ignore')[:200]}"
-        except Exception as e:
-            out[red] = str(e)[:200]
-    return out

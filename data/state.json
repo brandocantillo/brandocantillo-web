@@ -1,5 +1,5 @@
 {
- "offset": 851881654,
+ "offset": 851881657,
  "proposal": {
   "temas": [
    {
@@ -67,6 +67,7 @@
  },
  "pending": null,
  "history": [
+  "Cómo armar el equipo digital de tu campaña al concejo o la alcaldía en 2027",
   "67% de las pymes en Colombia no encuentra talento en IA: guía de inteligencia artificial para emprendedores",
   "Grupos significativos 2027: cómo convertir firmas en una comunidad digital que sí acompaña la campaña",
   "Comunicación política: cómo dar cifras que no te desmientan, según 300 frases verificadas en campaña",
@@ -90,7 +91,7 @@
   "Cuánto cuesta implementar IA en una pyme: presupuesto realista y cómo medir el retorno",
   "Marketing político en el Cesar: cómo armar un plan de campaña para alcaldía, concejo o gobernación 2027"
  ],
- "published": false,
+ "published": true,
  "virales": [
   {
    "tema": "MinTIC le pide a X suspender la cuenta de Petro: ¿legítimo o error de estrategia?",

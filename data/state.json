@@ -1,5 +1,5 @@
 {
- "offset": 851881658,
+ "offset": 851881661,
  "proposal": {
   "temas": [
    {
@@ -67,6 +67,7 @@
  },
  "pending": null,
  "history": [
+  "Del meme al voto: cómo los memes secuestraron el debate político y qué hacer en una campaña",
   "Cómo armar el equipo digital de tu campaña al concejo o la alcaldía en 2027",
   "67% de las pymes en Colombia no encuentra talento en IA: guía de inteligencia artificial para emprendedores",
   "Grupos significativos 2027: cómo convertir firmas en una comunidad digital que sí acompaña la campaña",
@@ -91,7 +92,7 @@
   "Cuánto cuesta implementar IA en una pyme: presupuesto realista y cómo medir el retorno",
   "Marketing político en el Cesar: cómo armar un plan de campaña para alcaldía, concejo o gobernación 2027"
  ],
- "published": false,
+ "published": true,
  "virales": [
   {
    "tema": "Canciller Bula cierra su cuenta de X por trinos viejos: ¿gestión o taparse?",

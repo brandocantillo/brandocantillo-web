@@ -3,67 +3,67 @@
  "proposal": {
   "temas": [
    {
-    "categoria": "comunicacion-politica",
+    "categoria": "marketing-politico",
     "tipo_seo": "newsjacking",
-    "titulo": "Petro, X y el Ministerio TIC: qué enseña el fallo de Bogotá a cualquier candidato en redes",
-    "angulo": "Un juez ordenó al Ministerio TIC retirar la solicitud para suspender la cuenta de Petro en X; la lección estratégica es que el contenido de un político puede ser combatido, pero su comunidad y su tono no se suspenden por decreto: la defensa se construye con narrativa propia y canales propios.",
-    "por_que_hoy": "Juzgado de Bogotá ordenó al Ministerio TIC retirar la solicitud para suspender la cuenta de Gustavo Petro en X (Infobae)",
-    "keyword": "redes sociales para candidatos",
+    "titulo": "Marketing político 2027: qué apuestan los partidos de derecha en redes y por qué",
+    "angulo": "El pulso por el electorado de derecha en 2027 se librará primero en lo digital: segmentación, tono y comunidades antes que discursos de tarima.",
+    "por_que_hoy": "Los partidos de derecha en Colombia ya disputan el electorado de cara a 2027 y Abelardo de la Espriella activa su maquinaria con 'fervor popular'.",
+    "keyword": "marketing político digital",
     "fuentes": [
-     "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPenpmd205OVFvTU41SUFBNS1XblFIOFZxOGphNmNyMDdMWXFpMmdlTXRScm5HTGNvdUk1R0NpakRRd1RhUGhjQWpmZFZkb3BvbnF2VGZyc3E0NEs2Q3RTdVNPYVpFc2twNWV6elBwRmxrejNmd0lVaEVwc3lKaUJ4NmlaRXc2SGJqUUplcWJWZjZjS21lcmMtRUNfN213WWpyS0RuN3J3emh0WkcxMWNjZFFHUldUZzlOT0RGUnF2S2lINFRpVS05M0hsWW1WcVc0cEw4YlMwMnFfaFozVXlFWHBJRDF1ZHhxLUkyd0ZCVWhHQUs4bmhhMjhoQlpZMWZqUi1YcmpLambSAaMCQVVfeXFMTnBZRkdtUlpjYzM5Szh4clNNa1NRRUpSSDNCY0FmUVFqZFRVNzNmNGNkaHhYX2h4NUswZTlJUWtqaXZHNWQwc2REVDBvMWR2alFLT0ZnUWdGZEVvWDRwaXhQZEd0dmdmd3lDbTdsdnVUMlhDMjZnNFdyM1dyMkN0dExUZERGSTJYNWlXamoxMjA1cW9PQ3ZxOXp2WG5OTHhqc3V0NlZLRmc1ay1qMXktcUZ5MXdJQ2o5Ri1yVmZ6bFFPLXhYbWVmOWMwTWhBVWpmWFBSeVc5cFN1ZldhX2E4aWhBcGt0SnBxX094SlU5djhOZEctdUYyUURGbGNwS1VTS3VBTnFreFFDZjNETlVhRHZ1UXdnVHBZVUkzUEt6NGJ1REpJ?oc=5",
-     "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbThJZnZCV3hTbVJTNHM5U3B5TTVra1F5UWZzSUluQ3ItNmh6eXg5eFAyNUhFdEJHUElMSUZmU21ESFJybktIcVFnZEZad0NMMWxBZGVLQ0c5VkoxbTRMdERsWlplYXNMTHQtbXFmbUlaTDlhN2RCenNjaDF6U0dJWFZZOGRVanZWYXdINDBmRFRRWTJYeUpQNNIBrAFBVV95cUxPVFFoX3RqaGV0LTVtRG9tWW5sZzJNMm5pdjhMLXNsd3RXN3pVXzU5V2tkMFJHbzB2bkZLR2FNNENiTlAwZHozZFk2Unh0ajREcWFlWlpLYTFJaWRlNHk0WXFNdmFsOFFnbUdHY1pBYTdPVnFZX0l4UWRILW12aDN1eUxfdUt4ODd5MWdQczkxM3M1eW1TNk9Ga3BDOFJsQldBTnNzVUotNDlqb2oy?oc=5"
+     "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTlVfNnExRDZxcmJYX3ItTDZVaU00X2tfZ0tRc0Z5SndUSl95QkljSnZVNkY5YnRINFFPNWlQX0NueURPU3dsZThsZ2I3aEJReUpfdkMzVEtiR3J3X20wUDdSTmdZSDIybmxhRjkxdmlvQm45dDhQN0lhZllCaThEb3JYMWVBZzVnSjUzWlF2MllhbHNNTXdHZEhsMENTS0xsdXBxX3dhc9IBsgFBVV95cUxQZFI0NHN5TmJBcU1RWGVDV2tWWEZmcmp5YWVIdktqTEpraFl6S0NteEk5Nk9YTFU0bV9CcEUtQS1WaVc2MjJoQ1NIdGJQNlNDYVc2eUV6RFNUZnlvQzRjZmliZTRQdkNoZXZSWF85bEowNl9rMTFucmRkUVBxcVdCSEQtYm9NelRhRDdSRHVnbHRZMTNVSGRISEpQTzhSNFhaelZRTk5VRmRuN1JUYXgxMmZn",
+     "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaUFIcjZ1MGR3bjI3OWZTWGk3YVpzN1FnSzRwMk1NYXN6YjF5aEMzQkFhWjJjVmhBdmN3cW5kUkdWbm4wellYdThFY2lNVDJGTk1US2p2S1NMMVl0dW13NlJnTHE0UHlKSzBJV0kxX0xycUdsbkhUeTE2MUlzZk1qUV9rcElYUnVyODZGaDVYUHUtRWlUNkZrTDdwZmk4eV95ZkpGWEUxQUhIdFJfTkFtZ0x4cnJ5V1Bwb09lODByMUh0N0tY0gHYAUFVX3lxTE9GSE8xa3VOU2ZlRDg2YWRaeEVSYVdodlRweHNwUllOUUdvRkVTM0NUQ3B6SGVzVUFRR0hWZnRRM0tXTDZQS1MxVF8wcDdoYXJBd2Y5anNoejFUNjVEVF8tall3Z05LbDJMbDJGbUFsTTQyZ0g4QzFxeG1iUXgyNk8zTDlJdXBTOWxhdWNHMXRrM3ZPTk1FLUs4TVlQUGhCUEpZbkw1MXc0WnJMVVowMjQySHdJN2h3aGhYREtJdkRMMnlCMWNzdU1rTWU1bjQ2WHZ5dDYtcHBwdA"
     ]
    },
    {
-    "categoria": "marketing-politico",
-    "tipo_seo": "evergreen",
-    "titulo": "Estrategia digital para campañas políticas 2027: el plan de 90 días para alcaldía y concejo",
-    "angulo": "Guía práctica mes a mes (diagnóstico, contenidos, pauta, territorio y medición) para que un candidato local pase de cero a una operación digital que se conecte con la calle y no solo con el timeline.",
-    "por_que_hoy": "La Registraduría ya fijó el calendario electoral de 2027 y los medios reportan precampañas y aspirantes en Bogotá, Medellín, Cali y Barranquilla: empieza la búsqueda de cómo arrancar.",
-    "keyword": "estrategia digital para campañas políticas",
+    "categoria": "comunicacion-politica",
+    "tipo_seo": "newsjacking",
+    "titulo": "Petro, X y la justicia: qué enseña el fallo sobre cerrar cuentas de políticos",
+    "angulo": "Cuando un gobierno intenta tumbar la cuenta de un opositor, el debate deja de ser legal y se vuelve narrativa: quien pierde la batalla del relato pierde la conversación.",
+    "por_que_hoy": "Un juzgado de Bogotá ordenó al MinTIC retirar la solicitud para suspender la cuenta de Gustavo Petro en X.",
+    "keyword": "comunicación política",
     "fuentes": [
-     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZUlWYWZxUWh3V3dHT0M0MldzM3ZCRXEzWlBSRjQyUEMxUjhXWjc4WUNhQ3N3UllPaTJldlNvN19kckFLQks2YV94M084ZlZpcm9pOXhySWxlUEZ4eURiSVlmTTR1NWxQWWVwcmxXVEJlYlVmYlAwSUpMSEo4bHIxRlgxc203Y2hTYm9qd29iaTdVTUNZcU40UkN3VE9nMlE1blBNaVlVdUwwT0VOY2c?oc=5",
-     "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQM1dIZGNTOGx2bjNnMWhhV19haXpldWg3cE50UWdjQmZBdFR3UXhURmZacEdNd3FfSTcwQUxtYmtkd1FjWXdreVNiZVdmaUs2NUJaWUxVOGhJSXBDSnlRbWZkQjZCN3VGR3BuVDNvZmRjenZGbEI2ZzA2MUlQN19FVWtndzNoYzZrYnY0TGNwR2JiUU04SjdQeE9TeEdiMHdJN0ZZeERPRUlKT1RfVzlWcnVXVWZZZDBhQ21ocTRBOEg1YzN4eDdDN0NoT0g4YzM3SXAxQTVmbWtzZmlHdk1WRF9QaUJYMnPSAYICQVVfeXFMT1RUYi0yNENUVGgtcUZVejdfZnQ1LU95bnpZYTJicWFkRWFaYkEyVnJHSGhPNExBVko2bGItQTJETExjdVU1ZVhoUE51eV9kSUU0Y0RqckhKTlpzNmp0cGtaOFlnM2pRZS1Gb0lwMkhmOFVOVEZXWEhveXRSakwzSG5xdDBXenBxRUdlWjNmbk1kTWN0dDB5M1JUb3JqU3J5N1dqbHItN0RPRDkxVHZqbmFzeVM1X25pV3JzN1h3VjhteHdaZ0psY0pxSlV0bEJ5ME85U0RLTkNIQlBIaFBXSzdxYmd6SzFlNlJULWd1aWRVQ3cydkRWTmx5a3NnUTNwWml3?oc=5"
+     "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPenpmd205OVFvTU41SUFBNS1XblFIOFZxOGphNmNyMDdMWXFpMmdlTXRScm5HTGNvdUk1R0NpakRRd1RhUGhjQWpmZFZkb3BvbnF2VGZyc3E0NEs2Q3RTdVNPYVpFc2twNWV6elBwRmxrejNmd0lVaEVwc3lKaUJ4NmlaRXc2SGJqUUplcWJWZjZjS21lcmMtRUNfN213WWpyS0RuN3J3emh0WkcxMWNjZFFHUldUZzlOT0RGUnF2S2lINFRpVS05M0hsWW1WcVc0cEw4YlMwMnFfaFozVXlFWHBJRDF1ZHhxLUkyd0ZCVWhHQUs4bmhhMjhoQlpZMWZqUi1YcmpLambSAaMCQVVfeXFMTnBZRkdtUlpjYzM5Szh4clNNa1NRRUpSSDNCY0FmUVFqZFRVNzNmNGNkaHhYX2h4NUswZTlJUWtqaXZHNWQwc2REVDBvMWR2alFLT0ZnUWdGZEVvWDRwaXhQZEd0dmdmd3lDbTdsdnVUMlhDMjZnNFdyM1dyMkN0dExUZERGSTJYNWlXamoxMjA1cW9PQ3ZxOXp2WG5OTHhqc3V0NlZLRmc1ay1qMXktcUZ5MXdJQ2o5Ri1yVmZ6bFFPLXhYbWVmOWMwTWhBVWpmWFBSeVc5cFN1ZldhX2E4aWhBcGt0SnBxX094SlU5djhOZEctdUYyUURGbGNwS1VTS3VBTnFreFFDZjNETlVhRHZ1UXdnVHBZVUkzUEt6NGJ1REpJ",
+     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZlAzX0FjU3h1NzFra1UzbkdzbDdFMEhUMThUa0hUVzBleURNTkl3eHZ2WjlvblVrb3oxczF3RThwNGFWOUJRTWNLVUlxOGc4a3NlTGNKY2lxaDFVVERWRlIxNnZpMHZCX1ZoV3pveXNPVlA3MUl4Ty1hb0oxMVh2ak90bHNQYWZ5QXhPTEI0VTFNSkotdy1Hb2YyUDAtSWhFLTZKd2xNZ0xQSnRZTWpNSTIwTGx1SGwtNjZXS19hN1pLTk5ZZEd2NkR4VmhILVlUcGlnSUNOWWJmVmdKbV9FQ010TS1lbzF4RFJhZ2dXLW7SAYQCQVVfeXFMTUg0Y21sMWU2YVpHMGpiTy1ucXJRVC1ZSXEyZzZRWWdSUHhtdll2NE1IMnVnVUlUblFZaExSVUJGTnAxN05OVW1NZlByd1o2N0tGazZKY3N4VDRFTXZ4QU42VFd4VkFaTlZvOTJMcTJ0eU5VRG5LWkJXVFM0TVUxYUxsYkZuelBzbmlsOE1RaEtiREU5bWFrQnYxWXctOVBiUEpPbHBtWmNVTzhVRVpkRzY4RHZGeEpkRV8yMktLSmhQRHZCVzVLbkRFclRqWTVEWWhyUlNYaVZrc21xWkFJMG9wZ29peU81cnUyQUxMdV9hVUhJelRVTUdoc1djVVp1M1gtWTY"
     ]
    },
    {
     "categoria": "marca-personal",
     "tipo_seo": "newsjacking",
-    "titulo": "Juliana Guerrero reaparece en una gala política: qué pasa con la reputación digital tras una condena",
-    "angulo": "La reaparición pública de una figura con condena suspendida por títulos falsos muestra que la reputación en redes no se borra con silencio: se gestiona con transparencia, contenido de valor y una comunidad que no dependa del cargo.",
-    "por_que_hoy": "Juliana Guerrero reapareció en un evento político en Valledupar tras su condena por títulos falsos, según varios medios nacionales.",
-    "keyword": "marca personal",
+    "titulo": "Influencers y política: cuando tu marca personal se vuelve ficha de campaña",
+    "angulo": "El creador que entra a la política sin estrategia de marca personal pierde credibilidad con su comunidad y con su audiencia electoral.",
+    "por_que_hoy": "El TSE de Guatemala reconoce que no hay regulación para influencers en política y anuncia monitoreo; en Colombia crecen los casos de creadores en la conversación pública.",
+    "keyword": "marca personal en redes sociales",
     "fuentes": [
-     "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTVl3b082V3M2VTlDMTZpckpVMFhIcUFlamZSNzJ4N05ZTlhPWGxjZG5RYXJIU2FTbHVTOGRQX3FTWG9QWnlZSUFhcVAwOGNxaVlfZ3RiTmhZY3phLU8xVVJIU0FuTVR1WG9rMXNzTjNSYm51QWZheDFSWnZSSGxWYS0yM09lVEx4NklHSWE4NC0ybmpQdmFKbFdGQnltUjFGeXdDVG1wNNIBuwFBVV95cUxQTGZEVHB4Qlg0ZVBkeUV5Y2p2WXVQMWRDOEdOY2dIT3FxM1lyOGpuUXJLc3B2N0dEUmt4djc2U3BNdXhFQTNmcGRwWUJmdHEwNzF4UERRdkRvNFVGZnRwSmtWTkVPeEFrSU5jQmh0ckZvRDVQOFhGVVYwOC15QXhHQU14VnZCYWV2UHJ1UkM3YVAyT1M3dFFBUWl5Rl8zbkU4OGp5TlhsMmUyczVNTklkTlFmX2JQRE5FRTdR?oc=5",
-     "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOTd5RlZZenlGMGJDUFlmdWluNWVuajJZa2VQZlJDWXBSX204U29wYmJMUm9JT0M4M1FIcW0zM0VWbEJ5eHVDT2RQLVp3MEM1QVRDZFloaGFVaE13QmJZa1cwVUptQUM3TGVuOWZmUG5MMUhfUnZDM1F4YmNlN1puZ1MxcXZvYlRQaThOQ0JhVG1mNzVBQmkwMFpkTjRsc2tDSVJRUjlDMzZzNWpmTkhRbG1DdlctOEtaR1NzNmp2NG9fbkJOUWFYYk9PSmtXdw?oc=5"
+     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOUdHVHY1OGZCMEdDaVlrQm9EcXo0MlZLX3E5R2NwQXoxdHQ5a1lITzdXcDBvRDZCX09JTDhrcTBZTmxaWm9zUzZueHpXNHdWZl9hYlRYUmlMTjhFNy10cWtEUVVzNWh3S0JWWmF1Z2RTREZ4VllpVUQ0WTJqWU5COVRRNkU5bkJsc3BnejktbEk3cko2QkdraXB3",
+     "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VQ0Zfa0RlQ29Vbnk3ZXRkTTZlSmZ0RU9PeFpCZkxRSUV3VzU5akxHSlBMN0NBQVdyRDJvWVU5R01acXlZZTN6b3ZiVEtHQ0tzNzdhRFFRNEdCbjJtY3gxb1h2NXdiazNxNVdwaFhuRUYyMThXM1pj"
     ]
    },
    {
-    "categoria": "comunicacion-politica",
-    "tipo_seo": "newsjacking",
-    "titulo": "Del meme al voto: cómo los memes secuestraron el debate político y qué hacer en una campaña",
-    "angulo": "El meme ya es formato central del debate político; la estrategia no es prohibirlo sino encuadrarlo: un candidato necesita un protocolo de humor, velocidad de respuesta y límites claros para que la conversación no le sea arrebatada.",
-    "por_que_hoy": "Análisis de MUNDIARIO sobre cómo los memes secuestraron el debate político, en línea con el auge del contenido de humor en campañas de 2026.",
-    "keyword": "marketing político digital",
+    "categoria": "marketing-politico",
+    "tipo_seo": "evergreen",
+    "titulo": "Redes sociales para candidatos 2027: el plan de contenido que sí mueve votos",
+    "angulo": "Una guía práctica para pasar de publicar ocurrencias a un sistema de contenido semanal que conecta redes con territorio y urnas.",
+    "por_que_hoy": "La Registraduría ya fijó el calendario electoral 2027 y los nombres para alcaldías y gobernaciones empiezan a moverse.",
+    "keyword": "redes sociales para candidatos",
     "fuentes": [
-     "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX2lGRVRaQUNuS1loMHZIQlZHbEJubS1RUDhucTJweVE3S0dkVGhjYjFCVDhCNlM0Y2U2ZFhxN25paERZUWRFTks1VU1RNXNhZjJPTkNPTXBYSmZiLWUzYkkxaEppckwyVlV2ZmtzOXI5dVNCd200ZUdCQUdtRG05Umc1Szh2ZDg2VWZGZC1zYWxYY2RTYXZQZ1p0UnZaNFFOd1NSdmNTSFdYVi16YmFaeGJ5U0VaVlJVbGtmQ9IBwgFBVV95cUxPNlU2RmhuV1B4T2xNcEVaeEhIbE5HMTBOdjU2eldreEpmQl9lV1dNQzJMTjg0Y1N2dDNZNnk5LXlhb0hvdXpPNDJQUEJma1J4VlUtT3VCeWhTQ2lOMkdERUdBU0lsYVhrUTE4NlF4bjlGMHhVVHRJY1hfOXNYSlZHbHhLd1piLWpVeDVkZ2htaWpqTEI0TTJVbDNPNE0zUjVGblhNcGxOMUFFTDRkRlhPVDFveVFPMEpLeE92WE9GeUZDQQ?oc=5",
-     "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPU3FrU0VscUtfTGJrMDhuekcxOGtodUFxYUE1ZEpWT1EzelNtTlBXT2NLaVNzZnZycFZjVzdsYTlPdG5WbllSdlJBZlVyeFFMbTdGdVdmai1RXzZBSmh2ak9TZTVqdW9jbnRQYndhYkh2VWJnZFhBX2JPYVdSa3R2SFc3MDV6QUlLOXpjQmxMUG9XdVlteHMtb25QVUtqdy1Kc1pRcHB3bG5RTGw4V1F5VVJlT3BlV2lYZzJaQU1lOEhmbGVPN3Y4SU5CQlRUQzRIeW50aktpVUhHTmtMSm9WS3BjQ2liQ3hLMS1TRw?oc=5"
+     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZUlWYWZxUWh3V3dHT0M0MldzM3ZCRXEzWlBSRjQyUEMxUjhXWjc4WUNhQ3N3UllPaTJldlNvN19kckFLQks2YV94M084ZlZpcm9pOXhySWxlUEZ4eURiSVlmTTR1NWxQWWVwcmxXVEJlYlVmYlAwSUpMSEo4bHIxRlgxc203Y2hTYm9qd29iaTdVTUNZcU40UkN3VE9nMlE1blBNaVlVdUwwT0VOY2c",
+     "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQM1dIZGNTOGx2bjNnMWhhV19haXpldWg3cE50UWdjQmZBdFR3UXhURmZacEdNd3FfSTcwQUxtYmtkd1FjWXdreVNiZVdmaUs2NUJaWUxVOGhJSXBDSnlRbWZkQjZCN3VGR3BuVDNvZmRjenZGbEI2ZzA2MUlQN19FVWtndzNoYzZrYnY0TGNwR2JiUU04SjdQeE9TeEdiMHdJN0ZZeERPRUlKT1RfVzlWcnVXVWZZZDBhQ21ocTRBOEg1YzN4eDdDN0NoT0g4YzM3SXAxQTVmbWtzZmlHdk1WRF9QaUJYMnPSAYICQVVfeXFMT1RUYi0yNENUVGgtcUZVejdfZnQ1LU95bnpZYTJicWFkRWFaYkEyVnJHSGhPNExBVko2bGItQTJETExjdVU1ZVhoUE51eV9kSUU0Y0RqckhKTlpzNmp0cGtaOFlnM2pRZS1Gb0lwMkhmOFVOVEZXWEhveXRSakwzSG5xdDBXenBxRUdlWjNmbk1kTWN0dDB5M1JUb3JqU3J5N1dqbHItN0RPRDkxVHZqbmFzeVM1X25pV3JzN1h3VjhteHdaZ0psY0pxSlV0bEJ5ME85U0RLTkNIQlBIaFBXSzdxYmd6SzFlNlJULWd1aWRVQ3cydkRWTmx5a3NnUTNwWml3"
     ]
    },
    {
     "categoria": "ia-para-emprendedores",
     "tipo_seo": "evergreen",
-    "titulo": "Solo el 29% de las pymes usa IA: 5 usos concretos para vender más sin contratar equipo",
-    "angulo": "Frente a la brecha de adopción entre pymes y grandes empresas, una guía con cinco aplicaciones de IA de bajo costo (contenido, atención al cliente, prospección, análisis y administración) que un emprendedor colombiano puede implementar esta semana.",
-    "por_que_hoy": "Datos recientes muestran que solo el 29,1% de las pymes usa IA frente al 74,4% de las grandes empresas, y JPMorganChase Institute vincula el uso regular de IA con un aumento de ingresos de USD 47.000 en pequeños negocios.",
+    "titulo": "IA para emprendedores: cómo cerrar la brecha digital de tu pyme en 2027",
+    "angulo": "Solo una minoría de pymes usa IA frente a la mayoría de las grandes empresas; la guía para empezar con bajo presupuesto y medir resultados.",
+    "por_que_hoy": "Estudios recientes muestran que solo el 29,1% de las pymes usa IA frente al 74,4% de las grandes y alertan por la brecha de competitividad.",
     "keyword": "inteligencia artificial para emprendedores",
     "fuentes": [
-     "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZnpzb2d2anViUUhadzhDTWtnSlBncUR6Q09LZksyNy1URDVjejZiUzQxcUhSQi00VjBBTHBmaGZwNC1Ua3JvaHpQa2RzblZWQkd0ZVRIXy03NHV5N0M5ZnhXX0doeVdxSnNQRHMycFBkV1lzNmlTNDRCZEVlQlh2eDE2SjdDYTd2WTdBbQ?oc=5",
-     "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrZWRxZC1WR1pibHNka1JMaVFiSlA0NkM3V0R3SjhZaTZSdEkwbHYxdnB4T2d3MGhwZ1U3SEV1MHBHUjVNTHVSWTVCaWVSWE9uaGJScVRNRXI5NC1RcVFaMEhTXzFpX19WOG5VX2Q1bmhrU1p1MUxyS1lUWGM?oc=5"
+     "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZnpzb2d2anViUUhadzhDTWtnSlBncUR6Q09LZksyNy1URDVjejZiUzQxcUhSQi00VjBBTHBmaGZwNC1Ua3JvaHpQa2RzblZWQkd0ZVRIXy03NHV5N0M5ZnhXX0doeVdxSnNQRHMycFBkV1lzNmlTNDRCZEVlQlh2eDE2SjdDYTd2WTdBbQ",
+     "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTkFTWkVpbTdvZ3Rfc05qYUxheVNGbi1sbWg3YjVoYUJRSEZYM0lHRE04Q05Wd0xfOVc1T190R3haaVo0R09wQ3o5a3JmRXd6MUk2RWliLWpyeDRhU29SdEI4YkFHMmVSRENaRU14eXBqSnBjQ1pUb0x3LURJUFR6NXR2VWtxYmo1RnFwYWl5MmJrdWM4cW16Z3BnQ3hZQWhjQ1BfR1BiQmc3c3p1RXNENkZPVjhDQjFFZ3FrRnlvOGlzVEdLbERTUENvUlXSAdIBQVVfeXFMUC1QOUhaVi12Vm9WTzBRcGpuZGtWdURtYjZDX3c0SU9rMGNicWRObjY5T1AwNHBqT3hFcWs5SnN1UmE3UmRjYzkxN0R4WktKWXpMV3hSNnc4b1ZtNldmanl1eTM4bkNSYS0tQTVPZUNVNFZXUVpVRDV3aTdTMnpKaHZvdEhGeWxhOFBESU4yQXJfX3N3TVlidjR2anFUUDd2SVlzZ194bElHUkxESF9kN2FtSzNrTTZIaTF1SzR6RWk2UzVMRWZCX1kwTzhfeEh4bGhn"
     ]
    }
   ],
-  "ts": 1796730900.9511023
+  "ts": 1796819237.166919
  },
  "pending": null,
  "history": [
@@ -94,26 +94,6 @@
  ],
  "published": false,
  "virales": [
-  {
-   "tema": "Canciller Bula cierra su cuenta de X por trinos viejos: ¿gestión o taparse?",
-   "fecha": "2026-11-27"
-  },
-  {
-   "tema": "Pico y placa solidario en Bogotá: ¿aporte solidario o peaje con nombre bonito?",
-   "fecha": "2026-11-27"
-  },
-  {
-   "tema": "Black Friday: ¿oportunidad real o teatro de precios?",
-   "fecha": "2026-11-27"
-  },
-  {
-   "tema": "Si vendes en Black Friday, avisa cómo cobras antes de que te suplanten",
-   "fecha": "2026-11-27"
-  },
-  {
-   "tema": "Fórmula de 3 frases para convertir la noticia del día en video: caso SOAT",
-   "fecha": "2026-11-27"
-  },
   {
    "tema": "Salario solidario: ¿buena marca o idea lanzada sin número?",
    "fecha": "2026-11-28"
@@ -333,6 +313,26 @@
   {
    "tema": "Deja de pedir likes: pide guardados y compartidos",
    "fecha": "2026-12-08"
+  },
+  {
+   "tema": "Gamero y Millonarios: ¿'hicimos el ridículo' o mensaje que hunde al equipo?",
+   "fecha": "2026-12-09"
+  },
+  {
+   "tema": "Salario mínimo 2027: ¿subir por inflación o por encima de ella?",
+   "fecha": "2026-12-09"
+  },
+  {
+   "tema": "Renuncia del veedor de la Procuraduría: ¿dimisión honesta o fuga del escándalo?",
+   "fecha": "2026-12-09"
+  },
+  {
+   "tema": "Si tu Instagram no crece, revisa a quién se lo estás mostrando",
+   "fecha": "2026-12-09"
+  },
+  {
+   "tema": "WhatsApp Business: deja de responder 'hola, ¿en qué te ayudo?'; usa el saludo que vende",
+   "fecha": "2026-12-09"
   }
  ]
 }

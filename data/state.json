@@ -1,5 +1,5 @@
 {
- "offset": 851881661,
+ "offset": 851881666,
  "proposal": {
   "temas": [
    {
@@ -67,6 +67,7 @@
  },
  "pending": null,
  "history": [
+  "Influencers y política: cuando tu marca personal en redes sociales se vuelve ficha de campaña",
   "Del meme al voto: cómo los memes secuestraron el debate político y qué hacer en una campaña",
   "Cómo armar el equipo digital de tu campaña al concejo o la alcaldía en 2027",
   "67% de las pymes en Colombia no encuentra talento en IA: guía de inteligencia artificial para emprendedores",
@@ -92,7 +93,7 @@
   "Cuánto cuesta implementar IA en una pyme: presupuesto realista y cómo medir el retorno",
   "Marketing político en el Cesar: cómo armar un plan de campaña para alcaldía, concejo o gobernación 2027"
  ],
- "published": false,
+ "published": true,
  "virales": [
   {
    "tema": "Salario solidario: ¿buena marca o idea lanzada sin número?",

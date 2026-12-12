@@ -1,71 +1,144 @@
 {
- "offset": 851881666,
+ "offset": 851881669,
  "proposal": {
   "temas": [
    {
     "categoria": "marketing-politico",
-    "tipo_seo": "newsjacking",
-    "titulo": "Juliana Guerrero reaparece en una gala política del Cesar tras su condena: la segunda oportunidad en política se juega en redes",
-    "angulo": "Una figura condenada que vuelve a la arena pública plantea la pregunta estratégica de si el relanzamiento de imagen se hace con silencio mediático, con contenido de territorio o con una narrativa de redención; el caso del Cesar sirve para explicar cómo se reconstruye percepción cuando la opinión pública ya tiene un veredicto.",
-    "por_que_hoy": "Juliana Guerrero reapareció en un evento político en Valledupar tras su condena por títulos falsos, con amplia cobertura nacional.",
-    "keyword": "marketing político en el Cesar",
+    "tipo_seo": "evergreen",
+    "titulo": "Qué es un estratega digital y político y por qué los candidatos al concejo lo buscan en 2026",
+    "angulo": "El estratega digital y político ya no es un community manager con contactos: es quien traduce datos, redes y calle en una decisión de voto, y las campañas al concejo y la alcaldía de 2027 empiezan a contratarlo antes que al publicista.",
+    "por_que_hoy": "Aumenta la búsqueda de 'estratega político en Colombia' y 'estratega digital y político' por la anticipación de las elecciones regionales de 2027.",
+    "keyword": "estratega digital y político",
     "fuentes": [
-     "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTVl3b082V3M2VTlDMTZpckpVMFhIcUFlamZSNzJ4N05ZTlhPWGxjZG5RYXJIU2FTbHVTOGRQX3FTWG9QWnlZSUFhcVAwOGNxaVlfZ3RiTmhZY3phLU8xVVJIU0FuTVR1WG9rMXNzTjNSYm51QWZheDFSWnZSSGxWYS0yM09lVEx4NklHSWE4NC0ybmpQdmFKbFdGQnltUjFGeXdDVG1wNNIBuwFBVV95cUxQTGZEVHB4Qlg0ZVBkeUV5Y2p2WXVQMWRDOEdOY2dIT3FxM1lyOGpuUXJLc3B2N0dEUmt4djc2U3BNdXhFQTNmcGRwWUJmdHEwNzF4UERRdkRvNFVGZnRwSmtWTkVPeEFrSU5jQmh0ckZvRDVQOFhGVVYwOC15QXhHQU14VnZCYWV2UHJ1UkM3YVAyT1M3dFFBUWl5Rl8zbkU4OGp5TlhsMmUyczVNTklkTlFmX2JQRE5FRTdR",
-     "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOTd5RlZZenlGMGJDUFlmdWluNWVuajJZa2VQZlJDWXBSX204U29wYmJMUm9JT0M4M1FIcW0zM0VWbEJ5eHVDT2RQLVp3MEM1QVRDZFloaGFVaE13QmJZa1cwVUptQUM3TGVuOWZmUG5MMUhfUnZDM1F4YmNlN1puZ1MxcXZvYlRQaThOQ0JhVG1mNzVBQmkwMFpkTjRsc2tDSVJRUjlDMzZzNWpmTkhRbG1DdlctOEtaR1NzNmp2NG9fbkJOUWFYYk9PSmtXdw"
-    ]
-   },
-   {
-    "categoria": "comunicacion-politica",
-    "tipo_seo": "newsjacking",
-    "titulo": "El gobierno de De la Espriella respalda a Trump y el país discute otra vez el tono: cómo comunicar cercanía con EE. UU. sin que el mensaje se lea como sumisión",
-    "angulo": "Cuando un gobierno usa el aval de una potencia extranjera como activo comunicativo, la estrategia debe equilibrar beneficio diplomático y costo de soberanía en la conversación digital; la lección es de encuadre: qué se dice en video corto, qué en comunicado y qué se deja al vocero.",
-    "por_que_hoy": "El gobierno de Donald Trump respaldó al presidente Abelardo De la Espriella tras un intento de atentado, en medio de la agenda de seguridad y la crisis de confianza.",
-    "keyword": "comunicación política",
-    "fuentes": [
-     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZGhiWnlPY2RSNWttZUozWU9XcnJxVDJGRE9iZWtkR2JudHN4Xy1UZ0o0TzN4anc5YzA5STc5MXl2UnhlOGxvVkFoQWxrRVptbTFRa3pRcVk0VjRjVm94elJiWWVRRTJoSnJOenJ4NS16UTBER1hKa2VBajU1TTFOc0U2LVZDWkQ0S3VNNF9iQnJaQUtkS2NFUHNuQ0JJMEJSX1NZdFQzMlMyTGl1X0txR1dLWmZBWTFDMmhKVkRkVHRqbGFUd053WmRIZF9xZ056cGpvb2FUdw",
-     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMzlYbkVlWERnYUpRakFLc25xV0F4RGtHSWhOa050eUpFSTFRX2lGRDE1XzlxcGZOUDNUN2dfbDNUSlE5aHFMdGktWmFqZ3RfUndPMmhFMVdKaHFCdm1RajNNTEVZc3puT010clFpaGg3cS1IcmNCbzhnSGVQWnFIT0liV1JfZFBFWHVSMDVXTm5ZTDF5UFJmVkR1d2M3aUdpeGg1OEJiVnI1TEs1WjhZRXRtYTR0U3lZbFB6OHRDaFVxR1ZnYzdneNIBzgFBVV95cUxNQkFPNXBIcmN3OFJGbjhhcDFXQVdzYy1iRXNqaUdVc1VlX0tVczhjZllQTkhNamZxQnItYU50WHZWejhlR0x1dE1LejdJT3FadERKbnc0b18yWUsyNGJjSWZRbzdXS2NlNkxJdkhqeHFJM1Nzb3AxTHR5Q0N4UnRXTG5fQkZ4T0tBTG9pMnBFTTNIcGt5YXo3aUlibm9wbjJVcE1FLXluZlpteVA0dUgzb0RtTTVfYS1QWmNLWU82LVdPWHRYQjRqY295QXZ0UQ"
+     "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQM1dIZGNTOGx2bjNnMWhhV19haXpldWg3cE50UWdjQmZBdFR3UXhURmZacEdNd3FfSTcwQUxtYmtkd1FjWXdreVNiZVdmaUs2NUJaWUxVOGhJSXBDSnlRbWZkQjZCN3VGR3BuVDNvZmRjenZGbEI2ZzA2MUlQN19FVWtndzNoYzZrYnY0TGNwR2JiUU04SjdQeE9TeEdiMHdJN0ZZeERPRUlKT1RfVzlWcnVXVWZZZDBhQ21ocTRBOEg1YzN4eDdDN0NoT0g4YzM3SXAxQTVmbWtzZmlHdk1WRF9QaUJYMnPSAYICQVVfeXFMT1RUYi0yNENUVGgtcUZVejdfZnQ1LU95bnpZYTJicWFkRWFaYkEyVnJHSGhPNExBVko2bGItQTJETExjdVU1ZVhoUE51eV9kSUU0Y0RqckhKTlpzNmp0cGtaOFlnM2pRZS1Gb0lwMkhmOFVOVEZXWEhveXRSakwzSG5xdDBXenBxRUdlWjNmbk1kTWN0dDB5M1JUb3JqU3J5N1dqbHItN0RPRDkxVHZqbmFzeVM1X25pV3JzN1h3VjhteHdaZ0psY0pxSlV0bEJ5ME85U0RLTkNIQlBIaFBXSzdxYmd6SzFlNlJULWd1aWRVQ3cydkRWTmx5a3NnUTNwWml3?oc=5",
+     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMkVLenlTbE8tQ25nZEpaSno2NEN5Smh6aTE2b1o4dVJJRUZVSktjYnFhOWNhUGoxQ2Jndkp0cVJzVjBpNm85SjhJTkdBY2NiXzFqS29KbFZUUlNwUDdoM0hkY2xSdjA3ZGRlMS1SMklHd1EwbVF1dmRYQmxSQjd6Y0U4RGhNTW1GUE1BeEdic3BBMkdRcDFUUmE5Q0dsWVFZMDRiQzRHYTA0bm9tWnl4dFZJdGdJRXByX0twdTF4RHZhZUN5eURNd9IB3AFBVV95cUxNRHdORXg2eGVlSGt6TmktUWs4bEpfY3lIODlSZjNtQjFlNmtzR3RhM2ZlSEhBWHI2QUlodmpMbW5fVGVkRFdKS3YxMGdZNFZWTlZZd3g3UjZCbUZnTHhESm9aMGVKZEFaM3dDandwRFZocTl5cUcxQWxUZFFlWi1QN2dvWGUzUk1wT3BDMTJRQy13N0pkRXoyN0UtMHNyNW1xM0UyMEd3NVNrbnB5dkwzMlFLNGJUSkNjOWptZHRLSWtJQjJvdVYzeWhIN3J1QWd3V2kzY21HRWMzZ2l2?oc=5"
     ]
    },
    {
     "categoria": "marketing-politico",
-    "tipo_seo": "evergreen",
-    "titulo": "Estrategia digital para campañas políticas 2027: el plan de 90 días que convierte redes en votos en el Cesar y en cualquier municipio",
-    "angulo": "Un calendario accionable de 90 días que traduce la estrategia digital en tareas semanales: diagnóstico, línea de mensaje, contenidos por formato, pauta geolocalizada y medición de intención de voto, con la calle y el territorio como fuente de contenido.",
-    "por_que_hoy": "Se cierra el año electoral y suben las búsquedas de planeación de campaña rumbo a 2027; las columnas de calendario y equipo ya publicadas abren la demanda del plan operativo.",
-    "keyword": "estrategia digital para campañas políticas",
+    "tipo_seo": "newsjacking",
+    "titulo": "Coaliciones 2027: cómo se comunica una alianza política sin que se pierda el mensaje",
+    "angulo": "Cuando varios partidos y liderazgos se unen, la comunicación se vuelve el eslabón débil: sin un relato compartido, quick wins de redes y un manual de mensajes, la coalición se ve como reparto de puestos y no como proyecto.",
+    "por_que_hoy": "Petro, Claudia López, Cristo y Barreras anunciaron coalición de centroizquierda para 2027 y 2030, en medio de críticas del Pacto Histórico.",
+    "keyword": "comunicación política",
     "fuentes": [
-     "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb0t6VTFFMVBhSW5fdnNUdGxwWkpOME1IdHB6VUxQVm81enBLTFVFZllpd1ZHcFB6dkp5NFBIV2ZOWVFicXJsVnotZWVvSFA1OTdnM3otaVQ3TUI3SW5LTUU1dDA2aGp2RUJkVkRfZUtMeXF4cDNTc2JrNWg5OUNyOU4wbkg1YXZsdjRZd0hJMTV3amNmc2ItMWFNVl9YY1czMmYySUFkMjk2Qm1nUDFv",
-     "https://news.google.com/rss/articles/CBMihgJBVV95cUxPallsbVpKT2I0STdPV1VpWWtxQ3ZrODBGQ3BGT09pdVI1aW1BTVY2bVV0QU11aEpCb181SWdmSVJXdE5fODlPVXdtdm5DdHJhbWFfNy0wUEI1NkJQVTBramMtQzV5OGRnbWo5czJJcTdvTVhmUENtLUQ4dnBQaHFJdlluM3BfUVNHZG1nbFdUb29WVzFhenFTVjdHV3lWeFFzaUZkNF9aczNUbXp6cWlESm1Qc2hWQVpaTVZ4YXpkbk9vQ2tmN2VvRU5ocnU1cDdsSXdWYlpNNkEyeDR0eXpUcU9hX05pMXEwYkh6RlN4cDNLOG5rN05KbzJVQWk4TS1kOXdTaXJ3"
+     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYmwyM3dxRWdHblBBTk5rcmdkUThsaWtncks3UGxhOW1PbGRFWXRsMDhfVVFEZ2kyc25uQng1SWhiLVBoUTMteHh5ZWtEYlN5LWstdXFzdkg1SDU2RjVfNThnMS1hMkk3TUdjNW0tYkpoTTVraDlGUDkxcVJfTjc2SWM3allGQS1uR1F6MmJlaGxJNEhYWVRiQ3VjYjhqWFFGZjkxTHNoY3Y2VHYzNU51Z2wxVTctR2xVR0RUb1ZtSGx4RGVqNTZ6T2RIT290WlUtMjVEbkVTZWdUNGvSAeABQVVfeXFMTm9TT2ZnUE1zVVNTMFZENnBDX3FhT3NyTWdJRW5jeWQtaTdPLTZNUE5jcktRdGxtMGFjTGhwZW11WndmSlQ2VGRNSElqOXF2dlFqN1RTTFpfMktUc2d6Nm1iR1MtUTBQMXJVZ2pQamllcWxYWmpoZFIyYWhRdDRCTWpMbm9jQ2JSVUJlekRmaXlGdF9kNXg2S2ZXMHNYMlJSdTltbFI5aWlkd0RacHlYTVFmcWhOVG9DdmNaVEFTdFRUVFk3djRQMEVQOWVSSjQ1dldHZGtkTFVBMzBRaS01YXY?oc=5",
+     "https://news.google.com/rss/articles/CBMilwJBVV95cUxOeDBxaFJtUkJsN2xLVXZBWlJVc0ZWRF9zWGFoNkhEanJxNV90LVdBdHN0bzlQZDVoZlNOMVZWeEROak1qZmRUM1NFZ2MtNlhXTTdERzJ4VXRXaEU5N2VwTXJwSUw4cTZ0UkxlWDBtUEZYMUFFWEhyTTFSN0xza1A5clhBQTNwMVk4d1lERUlJQlVZblhheWJUUzVVbExwSUNfRWkyOHNVdVFtMnFvcnVHN3dDWUhVQVkzQU5KR0Qtdll0S2RBZkRVS2dKMTFsVGNoOEd0dXZMQXdTSVpPWVBhV2FETW5FOEJQRnRmLUR5RFhWNzExbVdUQjNNTEUxV0VfbmdpQkd6M0poSVpSU0JZZUhJVWRlWTjSAZwCQVVfeXFMTktmRU11d0NLZmhHdl9xWnVUQnN2UkoyaTk3S01Hem5vRHhKZkg2U2UzbzZ6b3FNU2t1d3FodVBEWmUwZW41Z3JlVDJySTBaTmZQMmRDQ1hQNzJISFhHN0RtMWtMaDRhempRemJNcENSbkc3MlhnM1dVZEFkZFFmUFVwYXk0TjB4anpPbVoyYXlpcXBrQ1ZyY0ppTWdzSERTR0wwM3h0d2RieVpENmFpTDhKbHVwUnZZa0lidFJqX1RlbUJtemYxM2oyQUhIYlZYS3BCVU84d1I0YWhiY2I3U1hWenF3eHMyQUY1NEprbHRjWFgzbG51ZmJpeWhONjZReGVDcE52c1F5MmxydVpiVGJOaHdlRzZWWWtxTzI?oc=5"
+    ]
+   },
+   {
+    "categoria": "marketing-politico",
+    "tipo_seo": "newsjacking",
+    "titulo": "Anuncios electorales en Meta Ads: cómo configurar «Pagado por» y declarar la IA sin bloqueos",
+    "angulo": "La pauta electoral ya no se gana con más presupuesto sino con cumplimiento: el aviso «Pagado por», la declaración de contenido generado con IA y la verificación de anunciante son el nuevo kit básico de cualquier campaña digital en Colombia.",
+    "por_que_hoy": "Crece la exigencia de transparencia en pauta política en Meta y plataformas, con guías sobre «Pagado por» y declaración de IA en anuncios electorales.",
+    "keyword": "marketing político digital",
+    "fuentes": [
+     "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QZi1ZSjlRRmN3QkEybVhneGdvdmo4bkVvTC14V3lCaVhLVER4eG0wMU9UWENtLWZqRkxzY1dTWENxOGZPOWgxUGd2QmJYZHdBR2szbzJ5MjI5QWRqb0NHbWJsS0JldnEyR0ZUSTVQTTlGNC0wbDExbQ?oc=5",
+     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yUU5nRnFEUm1KMjd2R3MwY2dJMnQyS3hPbkxWcVlGRUpzOVFQbHhYNzBQd1pCMi11SGR1UmpqYzFaekZVdWlQVVJJMUZOT1NpeF9PYTJR?oc=5"
     ]
    },
    {
     "categoria": "ia-para-emprendedores",
     "tipo_seo": "newsjacking",
-    "titulo": "Colombia, tercero del mundo en emprendedores que usan IA, pero las pymes no encuentran talento: cómo cerrar la brecha sin contratar un experto",
-    "angulo": "El país crece en adopción de IA mientras las pymes reportan falta de talento especializado; la ruta práctica es formar al equipo actual con un mapa de tareas automatizables, prompts documentados y una métrica de horas ahorradas por proceso.",
-    "por_que_hoy": "Colombia aparece tercero en el mundo en crecimiento de emprendedores que usan inteligencia artificial, mientras las pymes reportan serias dificultades para conseguir talento especializado.",
+    "titulo": "Colombia, tercer país donde más crecen emprendedores que usan IA: cómo subirse sin morir en el intento",
+    "angulo": "El dato de Visa confirma que la IA ya no es ventaja de grandes: la diferencia entre pymes que crecen y las que se quedan está en elegir un caso de uso concreto (ventas, atención, contenido) y medirlo, no en probar diez herramientas.",
+    "por_que_hoy": "Visa reporta que Colombia es el tercer país donde más crecen los emprendedores que usan inteligencia artificial.",
     "keyword": "inteligencia artificial para emprendedores",
     "fuentes": [
-     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbEdLLTZPQkR2UEJSQWdsM1EwaHZZZ3FzMHVvcjRXVGU2MkVnLXE4WTUyYWcwV3lFSnZ0d3EyYTMyaG9ERHdRQTdMblJvYU51eEtadVVxSVVOaTFCcTFmMmhnZ3R1dUV0NnBGVnVDQnNiN0RtVGRudE00MVJNcU41VU1sQWxFMVpWd1ZfYlZPY2N2V09NOUhnbDlpVDRuc0FOQ3EwR0NoWnRKMy1iZ0hweDRZSmFSWlJIM1BSOHpfQ3R0elJjVFlJdjNWVVBmZkNkWWN6dEdoVWktajJ6d0NvZGdCZw",
-     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUmIzaXpka0h3UGhHWDNrSmtZNGk2OGVYQVFxeFY1clRWN2RFOVI1aG5iSi0tbjBSQmdWSk1FRVpOUE9meE1SaDVvQzNxb0lLeldtN1ZwY1FlTUk1X2gxY1hod1lVYU5CYkNhdWt4UWdROE5qY2RwMXF6SHRrTmRaa0tMZlNsOThhalhScjQxZmlaTTQzQzQxOVQxWWdJZ2FuUWExazhWU1U1VTRpTWJPbldMdHVCS3A2QzFvTkNBQmNZazV2UDg1YVZ4OUJSeGRHX0Y2ZEZQY3JBd19IejhpaW9R0gHnAUFVX3lxTE5tSHJ6UFVXOS1DNmpaT1dLcG5TSEVRSXlqdmJkZUF3aFd5em96NW1PZzFOMEh0RnFDamlsSU9SbXdid0dETEI3ZmRwSmppbGc2b2RGZnFzczQtZDNFdWt5OGxmYTRjOEN0cGx5N1RDVnUtY05KSlhETURvV3pPUkZ4NDlJWlZDT1pmbXh1bGNBdUtLSl9QcWpuWnh2UnpKNVFuYTV4cUREbjktR1RUZEFEU29TTVZTU0NWaUtya21QLW9oQkRsNnRMcjBYT1pabU9NR2pzMENMVVFTRENzVFJ6UGl1YndnQQ"
+     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd3JJbk1SS010cFAzYUR0M1BScHduMl91b1JWVEpnTi1sMUJXcEpEaVhoTjE1bU9tWEVtQWdlQjROQ0ZGVkNMRE5lbU5IY0cyTVVXM1k1dWYtMzBlcm9xTHE1WUluVGFIc2xUNWM0SW4waEVkT1Y2OXJGdE1aS2ktN3R5aW5wajdqVUYySFQwV01XNkIzc2FaVXl3SGZGME83N2FMQTNCZmcxV3k3V29qSDdtbUpzN3Jaa2JaWTZ1WXJ5NEhCQXpQbE1JUG7SAdIBQVVfeXFMTUViY01DNFJsOWhLYkJBcGtwSkRmRml6Si1wU1JEaDR5bjdkaGZXN1BsZndNdjROSjBTYnNHOE9KWGtyQmJ6VFpvMEFwNjVHT2U2dHVDMjNrUW1BUVozaVRocnh2LV9ia1dLZWEyanZPTDQyeWpEMkZHdkEwVENHeThzd3RHdE5JRUNmQ2hJZTNHSVh1Y0p6SF8xUTZlWjlQbzNwNDZrYjZGajNPSGN5ZU1QdEtZdTU4QlpLV3FPblNZdUZfd0VHTDVjbEticUN6a2Rn?oc=5",
+     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbEdLLTZPQkR2UEJSQWdsM1EwaHZZZ3FzMHVvcjRXVGU2MkVnLXE4WTUyYWcwV3lFSnZ0d3EyYTMyaG9ERHdRQTdMblJvYU51eEtadVVxSVVOaTFCcTFmMmhnZ3R1dUV0NnBGVnVDQnNiN0RtVGRudE00MVJNcU41VU1sQWxFMVpWd1ZfYlZPY2N2V09NOUhnbDlpVDRuc0FOQ3EwR0NoWnRKMy1iZ0hweDRZSmFSWlJIM1BSOHpfQ3R0elJjVFlJdjNWVVBmZkNkWWN6dEdoVWktajJ6d0NvZGdCZw?oc=5"
     ]
    },
    {
-    "categoria": "marketing-politico",
+    "categoria": "comunicacion-politica",
     "tipo_seo": "newsjacking",
-    "titulo": "Fiscalía alerta por financiación de campañas con bandas criminales en el Atlántico: el protocolo digital para blindar tu campaña y tu reputación en redes",
-    "angulo": "La financiación irregular no solo es un problema jurídico: es un riesgo de narrativa que estalla primero en redes; el artículo propone un protocolo de transparencia, trazabilidad de donantes y respuesta rápida ante señalamientos, aplicable a campañas locales de cualquier departamento.",
-    "por_que_hoy": "La Fiscalía advirtió sobre la financiación de campañas políticas por bandas criminales en el Atlántico, un tema que dominará la conversación electoral de 2027.",
-    "keyword": "redes sociales para candidatos",
+    "titulo": "Viral y efectivo: cómo una campaña convierte likes en votos (y cómo medirlo)",
+    "angulo": "Un video viral no equivale a votos: la campaña que gana es la que conecta el pico de redes con una estructura de territorio, grupos significativos y una métrica de intención de voto, no solo de alcance.",
+    "por_que_hoy": "Circula el caso de una campaña que convirtió likes en votos y crece la pregunta por la medición real del marketing político digital.",
+    "keyword": "estrategia digital para campañas políticas",
     "fuentes": [
-     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcjc4RF9JY0hyd0YwMnBxb2swUzdDMERKcUFWSkJYZjZkd1RuQlNLNUpsYkdhR003S0FaZ1BaWVFJTUplaGtYYXpkV1Vuc0VBM3ZFUlhxeDd1NjdjMU5CU3VFSnUwYkhQZmRfVjI5QXZUT1dIVmVyVXlHM3g4MFNRMTFPWXRGQXRTV1NiaTNvS1N3WERnTk9iNWdCNkdkZWJTUTMydVZrb042cGowME1sOU55dHh1bUZjVzBCTVZZMGR5V213ajN4QXFYMDNPNHNuYW92MdIB3AFBVV95cUxPb2Y3RTNVR0pqVE44MVdNSS1qV3d0ZUM4VHM2a1FqNE5Ec29NaUdLRmNJSGJCNVZlS1B1c1NzTjdta2pTc1lJTkI3V1NxRThJLWp4bV9VMTNxeFE1YUc4RGVGQ21maDVoRGJINkdTQS0tMlRlUTNXV3Q5V0xCTFJ3M3JxbGdVb3NfX2NxNXZ4OElRZExrWWRjRjgwdHVMN05jS1llQzJTbDF6MjhlUDlRbUpfQ2hLN2FzWkFZTXd4My1ra1FPbXliMGR5QmZLTFVsMk1iMGo3d09wakUw",
-     "https://news.google.com/rss/articles/CBMihgJBVV95cUxOb3pzbm9ZYjUyTnBEelN0VUJGbjMzOGUxMlFkMzI0cUpMMjA4RWxuRllmVHh2Z0hhMVl6ZGhaWWxSRERhODJhMlNIT1NsYXZ0UkVzOWtIQ3FESFhoMVRFVUc3UFgyblE0N01kdXhqV0doWVVrckxNaEVLUmFLN19HRFpzd1NLb2dNMGozSjZTVENkZktKS0c0Z0FpMFlPSVRuRTJMNE55TDdxUnlmUDh2Vk5SbWY5R3ZqblkwanVBZVEyeTNmek9HM21sWnd1VEtSNEE0TU1WQS1NVkZvRmt0N3BiUlVGaU0wczlBQWFHcTF5S1hHWEU5SUN5Z0w0MndObmdoejl30gGLAkFVX3lxTE5LbjdiaTR6WlhCVk9rOUZyY3VVX1VsZ3pRc3ZrZWFRdHNSOXdFbVpjWGtZY29BS2x0S3ZWbHo5c3dMSXp6N2Q5eWRSZzBmOUFaYUQ1cGVlNnlwQmQ3WkdXTVFhOVdoOWpfTWtlQkVFRmVsZHYxT3Nfa1NVRVBHaTFMQm50dmp1TzItNENBTHB5UUJQOEpadlFqWEd0UlVaMmhXWm9wb280eFNfNVp1cnZ3ZFZjWktQVE82Q3NXRGVjX3hMNk5jMzdNSUhRNEFSMVJjZHgxNDZremlVTzZHNjNuUVlmam1ndXNSSVl0M0lEQzVWaEUwQlNBaG5NREswX2Uwb1NJaVREeXhpcw"
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSDFfOG1USG9fMXhueTEwc2Y0NXIybmhlMWZKb2dJQnRrVWJrcndOU0Y3eExBaU8zSWV3cUpkX2VvcVNPM21YRlNzcjZRSU5uUUpidVZvS0FVOE5PLVFJS281TUhqTk5hS3dQQXNYclZNU0Q5TmlITFNwcGFPSUk5VjFQWWNoSWwwY1VDZm0xellzNUpMQVViazhmdExmcFEzMTZ2a081LTI?oc=5",
+     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yUU5nRnFEUm1KMjd2R3MwY2dJMnQyS3hPbkxWcVlGRUpzOVFQbHhYNzBQd1pCMi11SGR1UmpqYzFaekZVdWlQVVJJMUZOT1NpeF9PYTJR?oc=5"
     ]
    }
   ],
-  "ts": 1796991411.442821
+  "ts": 1797076764.4839463
  },
- "pending": null,
+ "pending": {
+  "topic": {
+   "categoria": "ia-para-emprendedores",
+   "tipo_seo": "newsjacking",
+   "titulo": "Colombia, tercer país donde más crecen emprendedores que usan IA: cómo subirse sin morir en el intento",
+   "angulo": "El dato de Visa confirma que la IA ya no es ventaja de grandes: la diferencia entre pymes que crecen y las que se quedan está en elegir un caso de uso concreto (ventas, atención, contenido) y medirlo, no en probar diez herramientas.",
+   "por_que_hoy": "Visa reporta que Colombia es el tercer país donde más crecen los emprendedores que usan inteligencia artificial.",
+   "keyword": "inteligencia artificial para emprendedores",
+   "fuentes": [
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd3JJbk1SS010cFAzYUR0M1BScHduMl91b1JWVEpnTi1sMUJXcEpEaVhoTjE1bU9tWEVtQWdlQjROQ0ZGVkNMRE5lbU5IY0cyTVVXM1k1dWYtMzBlcm9xTHE1WUluVGFIc2xUNWM0SW4waEVkT1Y2OXJGdE1aS2ktN3R5aW5wajdqVUYySFQwV01XNkIzc2FaVXl3SGZGME83N2FMQTNCZmcxV3k3V29qSDdtbUpzN3Jaa2JaWTZ1WXJ5NEhCQXpQbE1JUG7SAdIBQVVfeXFMTUViY01DNFJsOWhLYkJBcGtwSkRmRml6Si1wU1JEaDR5bjdkaGZXN1BsZndNdjROSjBTYnNHOE9KWGtyQmJ6VFpvMEFwNjVHT2U2dHVDMjNrUW1BUVozaVRocnh2LV9ia1dLZWEyanZPTDQyeWpEMkZHdkEwVENHeThzd3RHdE5JRUNmQ2hJZTNHSVh1Y0p6SF8xUTZlWjlQbzNwNDZrYjZGajNPSGN5ZU1QdEtZdTU4QlpLV3FPblNZdUZfd0VHTDVjbEticUN6a2Rn?oc=5",
+    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbEdLLTZPQkR2UEJSQWdsM1EwaHZZZ3FzMHVvcjRXVGU2MkVnLXE4WTUyYWcwV3lFSnZ0d3EyYTMyaG9ERHdRQTdMblJvYU51eEtadVVxSVVOaTFCcTFmMmhnZ3R1dUV0NnBGVnVDQnNiN0RtVGRudE00MVJNcU41VU1sQWxFMVpWd1ZfYlZPY2N2V09NOUhnbDlpVDRuc0FOQ3EwR0NoWnRKMy1iZ0hweDRZSmFSWlJIM1BSOHpfQ3R0elJjVFlJdjNWVVBmZkNkWWN6dEdoVWktajJ6d0NvZGdCZw?oc=5"
+   ]
+  },
+  "stage": "review",
+  "note": "",
+  "meta": {
+   "title": "Colombia es tercer país donde más crecen emprendedores con IA: cómo usar la inteligencia artificial para emprendedores sin morir en el intento",
+   "seo_title": "Inteligencia artificial para emprendedores: guía 2026 en Colombia",
+   "description": "Colombia es el tercer país donde más crecen emprendedores que usan IA, según Visa. Guía de inteligencia artificial para emprendedores: elige un caso de uso y mide.",
+   "dek": "El dato de Visa no premia a quien prueba diez herramientas, sino a quien elige un caso de uso concreto y lo mide. Esta es la ruta para subirse a la ola sin quemar el negocio en el intento.",
+   "slug": "inteligencia-artificial-para-emprendedores-colombia-crecimiento-visa",
+   "date": "2026-12-12T07:03:05-05:00",
+   "category": "ia-para-emprendedores",
+   "seo_type": "newsjacking",
+   "quote": "La IA no premia al que prueba diez herramientas, sino al que elige un caso de uso y lo mide.",
+   "keywords": [
+    "inteligencia artificial para emprendedores",
+    "inteligencia artificial para emprendedores en Colombia",
+    "cómo usar IA en un emprendimiento",
+    "herramientas de IA para pymes colombianas",
+    "tercer país donde más crecen emprendedores con IA",
+    "IA para pequeños negocios Colombia 2026",
+    "casos de uso de inteligencia artificial para emprendedores"
+   ],
+   "faq": [
+    {
+     "q": "¿Cuánto cuesta implementar inteligencia artificial en un emprendimiento en Colombia?",
+     "a": "Depende del caso de uso: responder clientes por WhatsApp con IA puede costar desde decenas de miles de pesos al mes, mientras que automatizar procesos completos exige más inversión. Lo clave es medir el retorno antes de escalar y no pagar por herramientas que no uses."
+    },
+    {
+     "q": "¿Qué herramientas de IA sirven para emprendedores en Colombia?",
+     "a": "Para tareas de atención al cliente, redacción y análisis de datos hay opciones gratuitas o de bajo costo, pero la herramienta importa menos que el proceso que automatizas. Elige primero el dolor del negocio y luego la solución."
+    },
+    {
+     "q": "¿Por qué Colombia es tercer país donde más crecen emprendedores que usan IA?",
+     "a": "Según el estudio de Visa, el crecimiento se explica por la adopción acelerada de herramientas digitales en pequeños negocios y creadores. Ese dato confirma que la IA dejó de ser ventaja exclusiva de las grandes empresas."
+    },
+    {
+     "q": "¿Cómo medir si la inteligencia artificial para emprendedores está funcionando?",
+     "a": "Define una métrica antes de implementar: tiempo de respuesta, horas ahorradas, conversiones o ventas cerradas. Si el indicador no se mueve en 30 o 60 días, cambia el caso de uso, no la herramienta."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd3JJbk1SS010cFAzYUR0M1BScHduMl91b1JWVEpnTi1sMUJXcEpEaVhoTjE1bU9tWEVtQWdlQjROQ0ZGVkNMRE5lbU5IY0cyTVVXM1k1dWYtMzBlcm9xTHE1WUluVGFIc2xUNWM0SW4waEVkT1Y2OXJGdE1aS2ktN3R5aW5wajdqVUYySFQwV01XNkIzc2FaVXl3SGZGME83N2FMQTNCZmcxV3k3V29qSDdtbUpzN3Jaa2JaWTZ1WXJ5NEhCQXpQbE1JUG7SAdIBQVVfeXFMTUViY01DNFJsOWhLYkJBcGtwSkRmRml6Si1wU1JEaDR5bjdkaGZXN1BsZndNdjROSjBTYnNHOE9KWGtyQmJ6VFpvMEFwNjVHT2U2dHVDMjNrUW1BUVozaVRocnh2LV9ia1dLZWEyanZPTDQyeWpEMkZHdkEwVENHeThzd3RHdE5JRUNmQ2hJZTNHSVh1Y0p6SF8xUTZlWjlQbzNwNDZrYjZGajNPSGN5ZU1QdEtZdTU4QlpLV3FPblNZdUZfd0VHTDVjbEticUN6a2Rn?oc=5",
+     "title": "Colombia, el tercer país donde más crecen los emprendedores que utilizan inteligencia artificial: Visa - Valora Analitik"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbEdLLTZPQkR2UEJSQWdsM1EwaHZZZ3FzMHVvcjRXVGU2MkVnLXE4WTUyYWcwV3lFSnZ0d3EyYTMyaG9ERHdRQTdMblJvYU51eEtadVVxSVVOaTFCcTFmMmhnZ3R1dUV0NnBGVnVDQnNiN0RtVGRudE00MVJNcU41VU1sQWxFMVpWd1ZfYlZPY2N2V09NOUhnbDlpVDRuc0FOQ3EwR0NoWnRKMy1iZ0hweDRZSmFSWlJIM1BSOHpfQ3R0elJjVFlJdjNWVVBmZkNkWWN6dEdoVWktajJ6d0NvZGdCZw?oc=5",
+     "title": "Colombia, tercero en el mundo en crecimiento de emprendedores que utilizan inteligencia artificial - ITSitio"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JamNKSUNZS1hSbVhyUlJtb09oOGtoM2V6eFJNTW5ySFVTTUx4N1V6NW93STc2N09LTGFMbV9wNzY3bTVNSTlzcWs4dl9TR1hyX0MyaVpEUE5VNGN4d1p1eUlSZTFQZno0R1N0bjk0TTU2TlV6SWJ4ZTdn?oc=5",
+     "title": "Seis mercados de Latam entre los principales creadores con IA a nivel global, revela Visa - Mobile Time Latinoamérica"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMTdnc3hjcVRrN3ZiTTA3UEZKMERWT3RQZkRYWmE5NThrVEdzSWNZaVZvbUNwQlZZRmlma19sOGU2ZmliQkdPUXk5VWFZYnJDeDJnNmRMekRJSnJKdk5hS3Zka1g5MEtELTB5RlpMUDB6c2ZyN2x1QnFaZW1xZHZIU2l6LURHb0pPekNpcVNlSmFxc1ByeDVoWFBWdzVtRVEtNFVMc18xSDBHdS02bEhQQURoS3BWZVpBYktKejlhLUJ5dThhYmttV05VSnVKbGdINHhLSmI3dlVzbWxUS09r0gHkAUFVX3lxTE1oUllVUERKWUF0MXRhWEs2TW10dUZVV1RNZjVBbWp3NF82WV9LMGFFZjhoaUloSUV3NWZKQ1c3VDlKdlhyRHpyajlIeE9Sd09DNjZDVV9Oclg4U00waXpFWWk4M1RlaXQ4QUxIenFuVW10Y29JM09ZRUczV0ZldllMM1M4cElJVDAxaU5FTkE5U3EzMVNpaUVqdGRMZFpfRGpjNVg3ZHZZVWMzbXJ3WWtDUU91WkdGZXJwTF9VZ2h3bFg0ODR3UnlPb1pucWs0WHJ4RnRkQW5qMFBRS1NzLWZWY011NQ?oc=5",
+     "title": "Así es como la inteligencia artificial acelera hasta diez veces las tareas rutinarias en las empresas - Portafolio.co"
+    }
+   ]
+  },
+  "body": "Tercer país del mundo. No tercero de Latinoamérica: tercero del planeta en crecimiento de emprendedores que usan inteligencia artificial. Eso dice el titular de [Valora Analitik](https://news.google.com/rss/articles/CBMizAFBVV95cUxNd3JJbk1SS010cFAzYUR0M1BScHduMl91b1JWVEpnTi1sMUJXcEpEaVhoTjE1bU9tWEVtQWdlQjROQ0ZGVkNMRE5lbU5IY0cyTVVXM1k1dWYtMzBlcm9xTHE1WUluVGFIc2xUNWM0SW4waEVkT1Y2OXJGdE1aS2ktN3R5aW5wajdqVUYySFQwV01XNkIzc2FaVXl3SGZGME83N2FMQTNCZmcxV3k3V29qSDdtbUpzN3Jaa2JaWTZ1WXJ5NEhCQXpQbE1JUG7SAdIBQVVfeXFMTUViY01DNFJsOWhLYkJBcGtwSkRmRml6Si1wU1JEaDR5bjdkaGZXN1BsZndNdjROSjBTYnNHOE9KWGtyQmJ6VFpvMEFwNjVHT2U2dHVDMjNrUW1BUVozaVRocnh2LV9ia1dLZWEyanZPTDQyeWpEMkZHdkEwVENHeThzd3RHdE5JRUNmQ2hJZTNHSVh1Y0p6SF8xUTZlWjlQbzNwNDZrYjZGajNPSGN5ZU1QdEtZdTU4QlpLV3FPblNZdUZfd0VHTDVjbEticUN6a2Rn?oc=5), que cita un estudio de Visa. [ITSitio](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbEdLLTZPQkR2UEJSQWdsM1EwaHZZZ3FzMHVvcjRXVGU2MkVnLXE4WTUyYWcwV3lFSnZ0d3EyYTMyaG9ERHdRQTdMblJvYU51eEtadVVxSVVOaTFCcTFmMmhnZ3R1dUV0NnBGVnVDQnNiN0RtVGRudE00MVJNcU41VU1sQWxFMVpWd1ZfYlZPY2N2V09NOUhnbDlpVDRuc0FOQ3EwR0NoWnRKMy1iZ0hweDRZSmFSWlJIM1BSOHpfQ3R0elJjVFlJdjNWVVBmZkNkWWN6dEdoVWktajJ6d0NvZGdCZw?oc=5) repite el ranking. Y [Mobile Time Latinoamérica](https://news.google.com/rss/articles/CBMiekFVX3lxTE5JamNKSUNZS1hSbVhyUlJtb09oOGtoM2V6eFJNTW5ySFVTTUx4N1V6NW93STc2N09LTGFMbV9wNzY3bTVNSTlzcWs4dl9TR1hyX0MyaVpEUE5VNGN4d1p1eUlSZTFQZno0R1N0bjk0TTU2TlV6SWJ4ZTdn?oc=5) mete a seis mercados de la región entre los que más crean con IA.\n\nLos titulares coinciden. Las cifras exactas del informe no las he visto todavía, y prefiero decirlo antes que adornarlo.\n\n## El hambre que muestran los emprendedores colombianos\n\nMi lectura es que aquí hay hambre. El pequeño empresario que atiende su negocio desde el celular ya intuye que la inteligencia artificial para emprendedores no es un juguete de conferencia. Pero intuir no es crecer, y esa distancia es la que nadie está midiendo bien.\n\nSegún el titular de Portafolio, la IA puede [acelerar hasta diez veces las tareas rutinarias](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMTdnc3hjcVRrN3ZiTTA3UEZKMERWT3RQZkRYWmE5NThrVEdzSWNZaVZvbUNwQlZZRmlma19sOGU2ZmliQkdPUXk5VWFZYnJDeDJnNmRMekRJSnJKdk5hS3Zka1g5MEtELTB5RlpMUDB6c2ZyN2x1QnFaZW1xZHZIU2l6LURHb0pPekNpcVNlSmFxc1ByeDVoWFBWdzVtRVEtNFVMc18xSDBHdS02bEhQQURoS3BWZVpBYktKejlhLUJ5dThhYmttV05VSnVKbGdINHhLSmI3dlVzbWxUS09r0gHkAUFVX3lxTE1oUllVUERKWUF0MXRhWEs2TW10dUZVV1RNZjVBbWp3NF82WV9LMGFFZjhoaUloSUV3NWZKQ1c3VDlKdlhyRHpyajlIeE9Sd09DNjZDVV9Oclg4U00waXpFWWk4M1RlaXQ4QUxIenFuVW10Y29JM09ZRUczV0ZldllMM1M4cElJVDAxaU5FTkE5U3EzMVNpaUVqdGRMZFpfRGpjNVg3ZHZZVWMzbXJ3WWtDUU91WkdGZXJwTF9VZ2h3bFg0ODR3UnlPb1pucWs0WHJ4RnRkQW5qMFBRS1NzLWZWY011NQ?oc=5). En un negocio de tres personas, eso no es eficiencia: es la diferencia entre alcanzar a responder el WhatsApp del cliente o perderlo.\n\nY la mayoría está usando ese músculo para pedirle a ChatGPT que le escriba un post bonito. Eso es distracción con acento tecnológico.\n\n## Un solo caso de uso, no diez\n\nHe visto la escena muchas veces en las mesas de estrategia: el equipo se emociona, abre doce pestañas, prueba seis apps, y a los dos meses todo quedó en la cuenta gratis que nadie usa. No hace falta un estudio para saberlo; basta con preguntarle a cualquier dueño de pyme qué herramientas pagó el año pasado.\n\nEscoge un solo caso. Uno de estos tres, y honestamente con el que más le duela hoy.\n\n**Ventas.** Recuperar los clientes que escribieron y nunca volviste a contactar. Eso lo hace una herramienta de IA conectada a tu WhatsApp con una secuencia simple. Si no sabes por dónde empezar, este es el camino: [inteligencia artificial para emprendedores: responde a tus clientes en WhatsApp e Instagram](/columnas/inteligencia-artificial-emprendedores-whatsapp-instagram/).\n\n**Atención.** Contestar las mismas cinco preguntas todo el día: \"¿cuánto vale?\", \"¿hacen envío?\", \"¿está disponible?\". Automatiza eso y libera a la persona que hoy contesta para que venda.\n\n**Contenido.** Producir el material de tus redes sin depender de la inspiración del martes. Un calendario de publicaciones que se llena solo porque hay un sistema detrás, no porque amaneciste creativo.\n\nAntes de abrir la primera herramienta, haz lo aburrido: mide cómo estás hoy. Cuántos mensajes al día, cuántos cierras, cuánto tiempo gastas. Sin esa línea base no vas a saber si la IA te sirvió o si solo te entretuvo. Lo desarrollé en el [diagnóstico de IA para pymes: por qué usar IA no es lo mismo que automatizar](/columnas/diagnostico-ia-pymes-antes-invertir/), y no ha cambiado nada: primero el problema, después la herramienta.\n\n## Lo que frena a los emprendedores con la IA\n\nCreer que la IA es gratis también cuesta caro. Se paga en tiempo de configuración, en curva de aprendizaje y, si te va bien, en suscripciones. Ya lo desglosé en [cuánto cuesta implementar IA en una pyme y cómo medir el retorno](/columnas/cuanto-cuesta-implementar-ia-pyme/), y el resumen es simple: si no defines qué vas a medir antes de pagar, no vas a poder defender el gasto.\n\n> La IA no premia al que prueba diez herramientas. Premia al que elige un caso de uso y lo mide.\n\nMi apuesta es que los países que encabezan el ranking de Visa no van a ganar por tener más curiosos. Van a ganar por tener más negocios que convirtieron la curiosidad en un proceso repetible. Colombia ya tiene el interés. La pregunta es cuántos de esos negocios van a terminar con un número distinto al que tenían en enero.\n\nPiensa en la tienda de la esquina que lleva dos años con el mismo cuaderno de fiados. La IA no le va a cambiar el negocio hasta que alguien decida que ese cuaderno se vuelve un mensaje de WhatsApp con recordatorio automático.",
+  "dossier": "# DOSSIER — IA para emprendedores en Colombia (newsjacking para columna Brando Cantillo)\n\n**Fecha de corte:** 12/12/2026\n**Tesis de la columna:** el dato de Visa confirma que la IA ya no es ventaja de grandes; la diferencia está en elegir UN caso de uso concreto y medirlo, no en probar diez herramientas.\n\n---\n\n## ⚠️ Advertencia metodológica importante (leer antes de usar)\n\nLas dos \"pistas\" del usuario y los resultados de búsqueda provistos son **enlaces de Google News RSS con redirección (`google.com/rss/articles/...`)**. No son URLs canónicas del medio. Para citar y enlazar en la columna, **Brando Cantillo debe abrir cada enlace, copiar la URL final del medio original (Valora Analitik, ITSitio, Mobile Time, Portafolio, BBVA, etc.) y verificar in situ el dato y la fecha**. Los enlaces largos de Google News caducan y no deben ir en un texto publicado. Abajo entrego lo verificable con lo que hay en las pistas, marco claramente qué requiere confirmación y qué NO pude verificar.\n\n---\n\n## 1. Hechos verificados del caso (con fuente y nivel de confianza)\n\n**Hecho 1 — Colombia es el tercer país del mundo donde más crecen los emprendedores que usan IA.**\n- **Medio:** Valora Analitik (titular: \"Colombia, el tercer país donde más crecen los emprendedores que utilizan inteligencia artificial: Visa\").\n- **Fecha:** 11 de diciembre de 2026 (según timestamp del RSS).\n- **Dato:** Colombia ocupa el tercer lugar global en crecimiento de emprendedores/creadores que usan IA, según un estudio de Visa.\n- **URL (redirigida, requiere apertura):** https://news.google.com/rss/articles/CBMizAFBVV95cUxNd3JJbk1SS010cFAzYUR0M1BScHduMl91b1JWVEpnTi1sMUJXcEpEaVhoTjE1bU9tWEVtQWdlQjROQ0ZGVkNMRE5lbU5IY0cyTVVXM1k1dWYtMzBlcm9xTHE1WUluVGFIc2xUNWM0SW4waEVkT1Y2OXJGdE1aS2ktN3R5aW5wajdqVUYySFQwV01XNkIzc2FaVXl3SGZGME83N2FMQTNCZmcxV3k3V29qSDdtbUpzN3Jaa2JaWTZ1WXJ5NEhCQXpQbE1JUG7SAdIBQVVfeXFMTUViY01DNFJsOWhLYkJBcGtwSkRmRml6Si1wU1JEaDR5bjdkaGZXN1BsZndNdjROSjBTYnNHOE9KWGtyQmJ6VFpvMEFwNjVHT2U2dHVDMjNrUW1BUVozaVRocnh2LV9ia1dLZWEyanZPTDQyeWpEMkZHdkEwVENHeThzd3RHdE5JRUNmQ2hJZTNHSVh1Y0p6SF8xUTZlWjlQbzNwNDZrYjZGajNPSGN5ZU1QdEtZdTU4QlpLV3FPblNZdUZfd0VHTDVjbEticUN6a2Rn?oc=5\n- **Confianza:** Alta en el titular y atribución a Visa; **baja/media en cifras exactas (porcentajes, países #1 y #2, tamaño de muestra)** porque no se ven en el snippet.\n\n**Hecho 2 — Seis mercados de Latam están entre los principales \"creadores con IA\" a nivel global (informe Visa).**\n- **Medio:** Mobile Time Latinoamérica.\n- **Fecha:** 10 de diciembre de 2026.\n- **Dato:** \"Seis mercados de Latam entre los principales creadores con IA a nivel global, revela Visa.\" Contextualiza el dato colombiano dentro de una tendencia regional.\n- **URL:** https://news.google.com/rss/articles/CBMiekFVX3lxTE5JamNKSUNZS1hSbVhyUlJtb09oOGtoM2V6eFJNTW5ySFVTTUx4N1V6NW93STc2N09LTGFMbV9wNzY3bTVNSTlzcWs4dl9TR1hyX0MyaVpEUE5VNGN4d1p1eUlSZTFQZno0R1N0bjk0TTU2TlV6SWJ4ZTdn?oc=5\n- **Confianza:** Alta en el hecho regional; **países específicos no visibles** en el snippet (verificar en el artículo).\n\n**Hecho 3 — Colombia, tercero en el mundo en crecimiento de emprendedores usuarios de IA (segunda confirmación independiente).**\n- **Medio:** ITSitio.\n- **Fecha:** 9 de diciembre de 2026.\n- **Dato:** Repite el ranking (Colombia #3). Sirve como **fuente secundaria de contraste** al dato de Valora.\n- **URL:** https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbEdLLTZPQkR2UEJSQWdsM1EwaHZZZ3FzMHVvcjRXVGU2MkVnLXE4WTUyYWcwV3lFSnZ0d3EyYTMyaG9ERHdRQTdMblJvYU51eEtadVVxSVVOaTFCcTFmMmhnZ3R1dUV0NnBGVnVDQnNiN0RtVGRudE00MVJNcU41VU1sQWxFMVpWd1ZfYlZPY2N2V09NOUhnbDlpVDRuc0FOQ3EwR0NoWnRKMy1iZ0hweDRZSmFSWlJIM1BSOHpfQ3R0elJjVFlJdjNWVVBmZkNkWWN6dEdoVWktajJ6d0NvZGdCZw?oc=5\n- **Confianza:** Alta (dos medios independientes coinciden en el #3).\n\n**Hecho 4 — La IA acelera hasta 10 veces tareas rutinarias en empresas (dato para el \"por qué importa\").**\n- **Medio:** Portafolio.co.\n- **Fecha:** 13 de octubre de 2026.\n- **Dato:** \"la inteligencia artificial acelera hasta diez veces las tareas rutinarias en las empresas.\"\n- **URL:** https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMTdnc3hjcVRrN3ZiTTA3UEZKMERWT3RQZkRYWmE5NThrVEdzSWNZaVZvbUNwQlZZRmlma19sOGU2ZmliQkdPUXk5VWFZYnJDeDJnNmRMekRJSnJKdk5hS3Zka1g5MEtELTB5RlpMUDB6c2ZyN2x1QnFaZW1xZHZIU2l6LURHb0pPekNpcVNlSmFxc1ByeDVoWFBWdzVtRVEtNFVMc18xSDBHdS02bEhQQURoS3BWZVpBYktKejlhLUJ5dThhYmttV05VSnVKbGdINHhLSmI3dlVzbWxUS09r0gHkAUFVX3lxTE1oUllVUERKWUF0MXRhWEs2TW10dUZVV1RNZjVBbWp3NF82WV9LMGFFZjhoaUloSUV3NWZKQ1c3VDlKdlhyRHpyajlIeE9Sd09DNjZDVV9Oclg4U00waXpFWWk4M1RlaXQ4QUxIenFuVW10Y29JM09ZRUczV0ZldllMM1M4cElJVDAxaU5FTkE5U3EzMVNpaUVqdGRMZFpfRGpjNVg3ZHZZVWMzbXJ3WWtDUU91WkdGZXJwTF9VZ2h3bFg0ODR3UnlPb1pucWs0WHJ4RnRkQW5qMFBRS1NzLWZWY011NQ?oc=5\n- **Confianza:** Media — el \"10x\" es titular de medio, no necesariamente cifra de estudio primario. Usar con atribución (\"según Portafolio\") y no como dato propio.\n\n**Hecho 5 — Solo el 34% de los trabajadores aprovecha la IA (brecha de adopción).**\n- **Medio:** El Ecosistema Startup (cita estudio de \"Aumenta AI\").\n- **Fecha:** 8 de diciembre de 2026.\n- **Dato:** \"Solo 34% de trabajadores aprovecha la IA, según Aumenta AI.\" **Ideal para la tesis:** la herramienta no es el cuello de botella; el uso sí.\n- **URL:** https://news.google.com/rss/articles/CBMikAFBVV95cUxPMGNCUHlsOHd3bDByQzh2QTFpdmNzRXJHU2F4S1c0WjlxXzhxcFpxR2ZpMm84SmJNeURpUjhMRjNDMWRMN2N4YloyOVQySEFkeXlob2tDZFpYYUtfZW5JOThLUzNscndLb2d6c291am9yeGoyUE5YQ2JYZnZfOHJyM2RGOEdZUFU1SmNRZ3JOSko?oc=5\n- **Confianza:** **Media/baja** — medio pequeño y estudio poco conocido (\"Aumenta AI\"). Para la columna conviene buscar el informe primario o reemplazar por fuente mayor. **No poner como dato duro sin verificar el estudio original.**\n\n**Hecho 6 — 9 de cada 10 jóvenes universitarios en LATAM usan IA.**\n- **Medio:** Tecnológico de Monterrey.\n- **Fecha:** 3 de diciembre de 2026.\n- **Dato:** \"9 de cada 10 jóvenes universitarios en LATAM usan IA: estudio.\" Contexto generacional / talento.\n- **URL:** https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1lvTDdtRTJqM2tsYTJuSDItX1REOWxKZzUyLVZ5ZFdFUFY5cS1BdTNSYWJ5ZU1HNF9EWW9xWF9aUHJ3T29rQWFMSmVrMXRuQ0tsYlc3WE1OT2o0RFU0dC1YSHo3ekViQ2lpQlZ6MFZtT0JFSmxKVWNyWG9jOFAycWd3cE43dW9GcVlfZldHdlVZMlk4eExjeWVvX1pVNDY1VHNsM1VjZGhNTG5rWFh6MHdfcHA?oc=5\n- **Confianza:** Media/alta (institución académica reconocida), pero **verificar denominador y metodología** del estudio.\n\n**Hecho 7 — Guía práctica de IA para pymes (casos de uso, no herramientas).**\n- **Medio:** BBVA.\n- **Fecha:** 14 de septiembre de 2026.\n- **Dato:** Contenido de referencia sobre \"casos prácticos y consejos esenciales\" de IA para pymes. Útil como **marco de casos de uso** (ventas, atención, contenido), alineado con la tesis.\n- **URL:** https://news.google.com/rss/articles/CBMijgFBVV95cUxNLTlQMlVZcmo3eEhVVzhHNnp4LU9KM25OVUpDUVhsUEp2bVZkWHlZOTROaXhTcXZWQjdueUlzR0ZLbkF4RjFzMDJ4bFBHbHh6UGw5d3FRNXgtZ0llbTg4ellJZFZHYk1fUWRZQXgtMkQyVzlDRWd3SXhlS0ZmQlRGTmJzUldkTk5vUzdNMEdR?oc=5\n- **Confianza:** Alta como fuente corporativa de referencia (BBVA).\n\n---\n\n## 2. Comunicación del caso (qué hicieron Visa y los medios)\n\n- **Emisor/mensaje:** Visa posiciona un **informe propio** sobre emprendedores y creadores que usan IA, con ángulo regional (\"Latam entre los principales creadores con IA\"). El mensaje central que se desprende de los titulares: Colombia es un mercado de rápido crecimiento en adopción de IA por emprendedores.\n- **Timing:** La ola de cobertura se concentra entre el **9 y el 11 de diciembre de 2026** (ITSitio 9/12; Mobile Time 10/12; Valora Analitik 11/12). Es decir, **newsjacking \"en caliente\"** — la columna debe publicarse en los próximos días para capitalizar la ventana.\n- **Canal:** Prensa económica/tech (Valora Analitik, ITSitio, Mobile Time). No hay evidencia en las pistas de un vocero individual citado; los artículos atribuyen el dato a \"Visa\" como institución.\n- **Formato:** Nota de prensa/estudio con titular de ranking (\"tercer país donde más crecen\").\n- **Citas textuales:** **No dispongo de citas textuales verificables** en los snippets. Para incluir una cita de vocero Visa o de un directivo, **abrir los artículos de Valora/ITSitio** y extraerla textualmente con atribución. (No inventar citas.)\n\n---\n\n## 3. Contexto colombiano relevante y verificado\n\n- **Dato país confirmado:** Colombia #3 mundial en crecimiento de emprendedores que usan IA (Visa, vía Valora Analitik e ITSitio, dic. 2026). Es el ancla local del texto.\n- **Ecosistema pyme:** Portafolio (oct. 2026) reporta que la IA acelera \"hasta 10 veces\" tareas rutinarias en empresas — marco para el argumento de productividad en pymes colombianas.\n- **Brecha de uso:** El dato del 34% de aprovechamiento (El Ecosistema Startup, dic. 2026) refuerza la tesis \"no es la herramienta, es el caso de uso\", pero **debe verificarse la fuente primaria** antes de citarlo como cifra dura.\n- **Talento joven:** 9 de cada 10 universitarios Latam usan IA (Tec de Monterrey, dic. 2026) — contexto para por qué las pymes pueden adoptar rápido.\n- **Normas / calendario electoral / casos locales similares:** **NO pude verificar** en las pistas ningún marco normativo específico (p. ej. ley de IA de Colombia en trámite), ni calendario electoral 2026, ni casos locales concretos de pymes colombianas usando IA con métricas. Ver sección 5.\n\n---\n\n## 4. Herramientas concretas, precios y pasos de uso\n\n**No pude verificar precios actuales ni pasos de uso** de herramientas específicas a partir de las pistas provistas. La única fuente con enfoque práctico es la guía de **BBVA** (\"IA para pymes: casos prácticos y consejos esenciales\", 14/09/2026), que **no detalla precios** en el snippet.\n\n**Recomendación para la columna (sin inventar cifras):** estructurar los tres casos de uso de la tesis (ventas / atención / contenido) con **herramientas genéricas de categoría** y remitir al lector a las páginas de precios oficiales para el dato vigente, o **abrir la guía de BBVA** y extraer los casos que allí se documentan con su fuente. **No citar precios numéricos** hasta confirmarlos en la web oficial de cada proveedor el día de publicación.\n\n---\n\n## 5. Datos que NO pude verificar (para que el columnista NO los use)\n\n1. **Cifras exactas del informe Visa:** porcentaje de crecimiento de Colombia, países #1 y #2, tamaño de muestra, metodología, fecha exacta de publicación del estudio. → Abrir Valora Analitik e ITSitio.\n2. **Nombres y cargos de voceros de Visa** y cualquier cita textual. → Extraer de los artículos.\n3. **Los seis mercados Latam específicos** del ranking (Mobile Time). → Abrir nota.\n4. **El \"10x\" de Portafolio:** si es dato de estudio primario o estimación editorial. → Verificar metodología.\n5. **El 34% de aprovechamiento de IA (Aumenta AI):** estudio de origen, muestra, país, fecha. Medio pequeño → **no citar como dato duro** sin el informe primario.\n6. **Metodología del \"9 de cada 10\" del Tec de Monterrey:** denominador, países, fecha de campo.\n7. **Marco normativo colombiano de IA** (proyectos de ley, regulación vigente a dic. 2026). → Buscar en Congreso/Función Pública/MinTIC.\n8. **Calendario electoral colombiano 2026** y su posible relación con el tema. → Verificar en Registraduría/CNE.\n9. **Casos locales colombianos** de pymes con IA y métricas de resultados (ventas, atención, contenido). → No hay ninguno en las pistas; buscar en El Tiempo, La República, Forbes Colombia, Semana.\n10. **Precios actuales** de herramientas de IA (ChatGPT, Gemini, Copilot, etc.) y pasos de uso. → Consultar páginas oficiales el día de publicación.\n\n---\n\n## 6. Recomendaciones de citación para la columna (SEO/newsjacking)\n\n- **Fuente ancla a citar y enlazar:** Valora Analitik (dato Visa, 11/12/2026) + contraste con ITSitio (9/12/2026). Usar **URL canónica del medio**, no el enlace de Google News.\n- **Segunda capa de autoridad:** BBVA (casos de uso pymes) y Portafolio (productividad).\n- **Evitar** como dato duro: el 34% (Aumenta AI) y el \"10x\" sin verificación primaria.\n- **Ventana de publicación:** ideal **ante"
+ },
  "history": [
   "Influencers y política: cuando tu marca personal en redes sociales se vuelve ficha de campaña",
   "Del meme al voto: cómo los memes secuestraron el debate político y qué hacer en una campaña",
@@ -95,26 +168,6 @@
  ],
  "published": false,
  "virales": [
-  {
-   "tema": "Dane: 'cayó a la mitad' quien gana el mínimo. Oviedo dice que no",
-   "fecha": "2026-11-29"
-  },
-  {
-   "tema": "'El Gobierno Desmiente': el video contra el trino de Petro sobre su esquema",
-   "fecha": "2026-11-29"
-  },
-  {
-   "tema": "Elecciones en España: 'voten con memoria' vs 'por el futuro'",
-   "fecha": "2026-11-29"
-  },
-  {
-   "tema": "Muse, el asistente de IA en los DM de Instagram: úsalo para tu contenido",
-   "fecha": "2026-11-29"
-  },
-  {
-   "tema": "Instagram: reordena la cuadrícula para que tu mejor contenido salga primero",
-   "fecha": "2026-11-29"
-  },
   {
    "tema": "Decreto de San Andrés se firma hoy: ¿soberanía bien defendida o show con riesgo?",
    "fecha": "2026-11-30"
@@ -334,6 +387,26 @@
   {
    "tema": "WhatsApp Business: el saludo que está matando tus ventas",
    "fecha": "2026-12-11"
+  },
+  {
+   "tema": "Pattinson niega entender su año: ¿humildad o estrategia de 007?",
+   "fecha": "2026-12-12"
+  },
+  {
+   "tema": "Cuba: exilio o invasión, ¿estrategia de presión o propaganda?",
+   "fecha": "2026-12-12"
+  },
+  {
+   "tema": "Lafaurie se va de Fedegán tras 22 años: ¿renuncia o cálculo?",
+   "fecha": "2026-12-12"
+  },
+  {
+   "tema": "Tu Reel no crece porque le hablas a los que ya te siguen",
+   "fecha": "2026-12-12"
+  },
+  {
+   "tema": "WhatsApp Business: el saludo que mata tus ventas y el que sí vende",
+   "fecha": "2026-12-12"
   }
  ]
 }

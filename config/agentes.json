@@ -6,6 +6,15 @@
     "rapido": "deepseek-chat",
     "escritor": "deepseek-chat"
   },
+  "temperatura_defecto": 0.4,
+  "temperaturas": {
+    "escritor": 0.55,
+    "revision": 0.4,
+    "editor": 0.2,
+    "corrector": 0.15,
+    "seo": 0.3,
+    "redes": 0.45
+  },
   "busquedas_max_por_columna": 6,
   "palabras_objetivo": 700,
   "palabras_minimas": 600,

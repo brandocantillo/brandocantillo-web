@@ -102,18 +102,59 @@ def _investigar_web(prompt, max_busquedas):
                 fuentes.append(item)
     return fuentes[:20]
 
-# ------------------------------------------------------------------ DeepSeek (interfaz compatible con claude())
+# ------------------------------------------------------------------ LLMs híbridos (DeepSeek + Claude / Anthropic)
 COSTO = {"in": 0, "out": 0, "searches": 0}
 DEEPSEEK_URL = CFG.get("api_url", "https://api.deepseek.com/chat/completions")
+ANTHROPIC_URL = CFG.get("anthropic_url", "https://api.anthropic.com/v1/messages")
 
 def _resolver_modelo(model):
-    m = CFG.get("modelos", {}).get(model, model)
-    if str(m).startswith("claude"):
-        return "deepseek-chat"
-    return m
+    return str(CFG.get("modelos", {}).get(model, model))
+
+def _llamar_anthropic(prompt, system="", model="escritor", max_tokens=2000, retries=3):
+    """Llama a la API de Anthropic (Claude). Usa prompt caching en `system` para ahorrar tokens."""
+    modelo = _resolver_modelo(model)
+    body = {
+        "model": modelo,
+        "max_tokens": min(max(int(max_tokens) * 4, 12000), 32000),
+        "messages": [{"role": "user", "content": prompt}],
+    }
+    if system:
+        body["system"] = [{"type": "text", "text": system, "cache_control": {"type": "ephemeral"}}]
+    headers = {
+        "x-api-key": env("ANTHROPIC_API_KEY"),
+        "anthropic-version": "2023-06-01",
+        "content-type": "application/json",
+    }
+    res = {}
+    for i in range(retries):
+        try:
+            res = json.loads(http(ANTHROPIC_URL, json.dumps(body).encode("utf-8"), headers, timeout=600))
+        except urllib.error.HTTPError as e:
+            msg = e.read().decode(errors="ignore")[:500]
+            if e.code in (429, 500, 502, 503, 529) and i < retries - 1:
+                log(f"Claude {e.code}, reintento…"); time.sleep(10 * (i + 1)); continue
+            raise RuntimeError(f"Claude API {e.code}: {msg}")
+        except (urllib.error.URLError, TimeoutError) as e:
+            if i < retries - 1:
+                log(f"Claude red ({e}), reintento…"); time.sleep(8 * (i + 1)); continue
+            raise RuntimeError(f"Claude red: {e}")
+        u = res.get("usage", {})
+        COSTO["in"] += u.get("input_tokens", 0); COSTO["out"] += u.get("output_tokens", 0)
+        out = "".join(b["text"] for b in res.get("content", []) if b.get("type") == "text").strip()
+        stop = res.get("stop_reason")
+        if out and stop != "max_tokens":
+            return out, []
+        if out and i == retries - 1:
+            return out, []
+        log(f"Claude respuesta vacía o cortada (modelo={modelo}, stop_reason={stop}), reintento {i + 1}/{retries}")
+        body["max_tokens"] = min(body["max_tokens"] * 2, 32000)
+        time.sleep(3)
+    raise RuntimeError(f"Claude no devolvió texto tras {retries} intentos (stop_reason={res.get('stop_reason')}).")
 
 def _llamar_deepseek(prompt, system="", model="rapido", max_tokens=2000, temperature=None, retries=3):
     modelo = _resolver_modelo(model)
+    if modelo.startswith("claude"):
+        modelo = "deepseek-chat"
     es_reasoner = "reasoner" in modelo
     limite = 16000 if es_reasoner else 8192
     msgs = []
@@ -152,7 +193,7 @@ def _llamar_deepseek(prompt, system="", model="rapido", max_tokens=2000, tempera
     raise RuntimeError(f"DeepSeek no devolvió texto tras {retries} intentos.")
 
 def claude(prompt, system="", model="rapido", max_tokens=2000, web_search=0, temperature=None, retries=3):
-    """Llama a DeepSeek API (mantiene nombre `claude` por compatibilidad). Devuelve (texto, fuentes[])."""
+    """Enruta según el modelo configurado: `claude-*` → Anthropic API (con respaldo a DeepSeek si falta clave), otros → DeepSeek API."""
     fuentes = []
     if web_search:
         fuentes = _investigar_web(prompt, web_search)
@@ -165,7 +206,13 @@ def claude(prompt, system="", model="rapido", max_tokens=2000, web_search=0, tem
             prompt = (f"{prompt}\n\n"
                       f"RESULTADOS DE BÚSQUEDA WEB EN TIEMPO REAL (prioriza y cita SOLO URLs reales de esta lista "
                       f"o de las pistas del tema; nunca inventes URLs ni cifras que no aparezcan aquí):\n{listado}")
-    out, _ = _llamar_deepseek(prompt, system=system, model=model, max_tokens=max_tokens,
+    modelo = _resolver_modelo(model)
+    if modelo.startswith("claude"):
+        if env("ANTHROPIC_API_KEY", required=False):
+            out, _ = _llamar_anthropic(prompt, system=system, model=modelo, max_tokens=max_tokens, retries=retries)
+            return out, [{"url": f["url"], "title": f["title"]} for f in fuentes]
+        log("Falta ANTHROPIC_API_KEY; usando respaldo deepseek-chat.")
+    out, _ = _llamar_deepseek(prompt, system=system, model=modelo, max_tokens=max_tokens,
                               temperature=temperature, retries=retries)
     return out, [{"url": f["url"], "title": f["title"]} for f in fuentes]
 

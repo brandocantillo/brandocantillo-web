@@ -106,7 +106,7 @@ Incluye al menos {CFG['citas_externas_minimas'] + 2} datos citables, cada uno co
 4. {"Herramientas concretas, precios actuales y pasos de uso, con fuente" if tema['categoria']=='ia-para-emprendedores' else "Casos comparables (otros países, otras campañas, otros creadores) y datos de estudios o encuestas, con fuente"}.
 5. Datos que NO pudiste verificar (para que el columnista no los use).
 Sé preciso. Prioriza fuentes primarias y medios reconocidos. No escribas la columna."""
-    dossier, fuentes = claude(prompt, model="escritor", max_tokens=4000, web_search=CFG["busquedas_max_por_columna"], temperature=_temp("editor", 0.2))
+    dossier, fuentes = claude(prompt, model="rapido", max_tokens=4000, web_search=CFG["busquedas_max_por_columna"], temperature=_temp("editor", 0.2))
     log(f"Investigador: dossier {len(dossier)} caracteres, {len(fuentes)} fuentes")
     return dossier, fuentes
 
@@ -428,6 +428,6 @@ Responde SOLO JSON:
  "portada":"TITULAR DE PORTADA en máx 7 palabras que se lea como una frase completa",
  "fuentes":["url"]}}]}}
 Cuida ortografía, tildes y signos ¿ ¡ impecables en español en todos los campos."""
-    txt, fuentes = claude(prompt, system=VOZ, model="escritor", max_tokens=5000, web_search=5, temperature=_temp("redes", 0.45))
+    txt, fuentes = claude(prompt, system=VOZ, model="rapido", max_tokens=5000, web_search=5, temperature=_temp("redes", 0.45))
     temas = as_json(txt)["temas"]
     return temas, fuentes

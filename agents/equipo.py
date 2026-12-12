@@ -4,8 +4,9 @@
   Investigador (Sonnet)  → busca en la web y arma un dossier con fuentes
   Estratega SEO (Haiku)  → palabra clave, intención, estructura, metadatos, FAQ, enlaces internos
   Columnista (Sonnet)    → escribe la columna con la voz de Brando
-  Editor (Haiku)         → revisa muletillas de IA, ritmo, datos sin fuente y longitud
+  Editor (Haiku)         → revisa muletillas de IA, ritmo, ortografía, datos sin fuente y longitud
   Columnista (Sonnet)    → corrige solo si el editor encontró problemas
+  Corrector              → pulido final obligatorio de ortografía, tildes, puntuación y fluidez en español
   Distribuidor (Haiku)   → hilo para X, post de LinkedIn y texto para WhatsApp
   Relacionista (Haiku)   → pitches a periodistas, columna invitada y artículo LinkedIn para ganar enlaces de medios grandes
   Guionista (Sonnet)     → guion de 60-90 s para grabar el video de la columna (llega al bot de videos)
@@ -18,6 +19,9 @@ from .core import CFG, SITE, VOZ, ROOT, claude, as_json, log
 
 HOY = lambda: datetime.now(ZoneInfo(CFG["zona_horaria"]))
 FECHA = lambda: HOY().strftime("%d/%m/%Y")
+
+def _temp(clave, defecto):
+    return CFG.get("temperaturas", {}).get(clave, defecto)
 
 def _historial():
     p = ROOT / "public/posts.json"
@@ -76,10 +80,11 @@ Propón {total} temas. Reglas:
 - Cada tema apunta a una palabra clave con búsquedas reales en Colombia y a una intención clara.
 - Política: analiza estrategias de comunicación sin tomar partido.
 - ENFOQUE: {CFG.get("enfoque_editorial", "")}
+- Ortografía impecable en español: usa artículos correctos, todas las tildes y signos de apertura (¿ ¡) en títulos y ángulos.
 {regla_kw}
 Responde SOLO JSON:
 {{"temas":[{{"categoria":"una de {list(cats)}","tipo_seo":"newsjacking|evergreen","titulo":"titular atractivo, máx 90 caracteres","angulo":"la tesis en una frase","por_que_hoy":"qué noticia o búsqueda lo dispara","keyword":"palabra clave principal","fuentes":["url1","url2"]}}]}}"""
-    txt, _ = claude(prompt, model="rapido", max_tokens=3000)
+    txt, _ = claude(prompt, model="rapido", max_tokens=3000, temperature=_temp("seo", 0.3))
     temas = as_json(txt)["temas"]
     for t in temas:
         if t.get("categoria") not in SITE["categories"]: t["categoria"] = "comunicacion-politica"
@@ -101,7 +106,7 @@ Incluye al menos {CFG['citas_externas_minimas'] + 2} datos citables, cada uno co
 4. {"Herramientas concretas, precios actuales y pasos de uso, con fuente" if tema['categoria']=='ia-para-emprendedores' else "Casos comparables (otros países, otras campañas, otros creadores) y datos de estudios o encuestas, con fuente"}.
 5. Datos que NO pudiste verificar (para que el columnista no los use).
 Sé preciso. Prioriza fuentes primarias y medios reconocidos. No escribas la columna."""
-    dossier, fuentes = claude(prompt, model="escritor", max_tokens=4000, web_search=CFG["busquedas_max_por_columna"])
+    dossier, fuentes = claude(prompt, model="escritor", max_tokens=4000, web_search=CFG["busquedas_max_por_columna"], temperature=_temp("editor", 0.2))
     log(f"Investigador: dossier {len(dossier)} caracteres, {len(fuentes)} fuentes")
     return dossier, fuentes
 
@@ -132,8 +137,9 @@ Diseña el plan SEO. Responde SOLO JSON:
  "frase_citable":"una frase de Brando, de máx 25 palabras, que un periodista pueda citar textualmente",
  "entidades":["personas, instituciones, lugares y conceptos que deben aparecer para que Google entienda el tema"]}}
 Máximo 4 preguntas FAQ (las que la gente busca en "Otras preguntas de los usuarios"). Entre {CFG['enlaces_internos_minimos']} y 5 enlaces internos, solo de la lista de columnas existentes o de las páginas pilar.
-Títulos: el seo_title debe ganar el clic (número, año, "cómo", "guía" o contraste), sin clickbait."""
-    txt, _ = claude(prompt, model="rapido", max_tokens=2000)
+Títulos: el seo_title debe ganar el clic (número, año, "cómo", "guía" o contraste), sin clickbait ni repetir la misma palabra clave a la fuerza en el H1.
+Ortografía obligatoria: revisa tildes, artículos, concordancia y signos de apertura (¿ ¡) en titulo, seo_title, description, dek, h2, faq y frase_citable."""
+    txt, _ = claude(prompt, model="rapido", max_tokens=2000, temperature=_temp("seo", 0.3))
     return as_json(txt)
 
 # ------------------------------------------------------------------ Extensión según el tipo de columna
@@ -158,6 +164,7 @@ Reglas de oro:
 - Solo usas hechos, cifras y citas que estén en el dossier, y enlazas la fuente en el texto con formato markdown [texto](url) la primera vez que usas un dato.
 - Las experiencias personales solo salen de la NOTA DE BRANDO. Si no hay nota, no inventas anécdotas: hablas desde el análisis.
 - Escribes como una persona, no como un informe: ritmo variable, opinión clara, ejemplos colombianos concretos.
+- Español de Colombia impecable: cero errores ortográficos, todas las tildes correctas, signos de apertura ¿ y ¡ obligatorios, trato consistente de tú (sin mezclar tú/usted), concordancia exacta y frases naturales que suenen bien leídas en voz alta. Sin calcos del inglés ni palabras inventadas.
 - Formato markdown: párrafos y subtítulos con '## '. Sin H1, sin título al inicio, sin emojis, sin tablas. Listas solo si de verdad son pasos."""
 
 def columnista(tema, dossier, seo, nota=""):
@@ -178,8 +185,8 @@ DOSSIER DE INVESTIGACIÓN:
 {dossier}
 
 ENFOQUE: {f["enfoque"]}
-Extensión: entre {f["min"]} y {f["max"]} palabras (ideal {f["obj"]}). No rellenes para llegar: si sobra, recorta. Entrega solo el cuerpo en markdown."""
-    txt, _ = claude(prompt, system=SISTEMA_COLUMNISTA, model="escritor", max_tokens=5000, temperature=0.9)
+Extensión: entre {f["min"]} y {f["max"]} palabras (ideal {f["obj"]}). No rellenes para llegar: si sobra, recorta. Revisa tildes, ortografía, trato consistente de tú y signos ¿ ¡ antes de entregar. Entrega solo el cuerpo en markdown."""
+    txt, _ = claude(prompt, system=SISTEMA_COLUMNISTA, model="escritor", max_tokens=5000, temperature=_temp("escritor", 0.55))
     return txt.strip()
 
 # ------------------------------------------------------------------ 6. Editor
@@ -194,10 +201,10 @@ DOSSIER (lo único verificado):
 COLUMNA:
 {cuerpo}
 
-Busca: (a) muletillas o fórmulas típicas de texto generado por IA y frases prohibidas por la guía; (b) estructuras repetidas (todas las secciones abren igual, tríadas, cierres moralizantes); (c) datos, cifras, citas o anécdotas que NO estén en el dossier ni en una nota de Brando; (d) párrafos de relleno o que repiten una idea (márcalos para borrar); (e) si se sale del rango de {f['min']} a {f['max']} palabras.
+Busca: (a) muletillas o fórmulas típicas de texto generado por IA y frases prohibidas por la guía; (b) estructuras repetidas (todas las secciones abren igual, tríadas, cierres moralizantes); (c) datos, cifras, citas o anécdotas que NO estén en el dossier ni en una nota de Brando; (d) párrafos de relleno o que repiten una idea (márcalos para borrar); (e) si se sale del rango de {f['min']} a {f['max']} palabras; (f) errores de ortografía, tildes faltantes o mal puestas, falta de signos de apertura ¿ o ¡, mezcla de tú/usted, fallas de concordancia gramatical o frases torpes/robóticas en español.
 Responde SOLO JSON: {{"aprobada": true|false, "problemas": ["instrucción concreta de corrección, citando el fragmento"], "puntaje_voz": 1-10}}
-Aprueba solo si no hay datos sin respaldo y el puntaje de voz es 8 o más."""
-    txt, _ = claude(prompt, model="rapido", max_tokens=1500)
+Aprueba solo si no hay datos sin respaldo, no hay errores de ortografía o redacción torpe, y el puntaje de voz es 8 o más."""
+    txt, _ = claude(prompt, model="rapido", max_tokens=1500, temperature=_temp("editor", 0.2))
     r = as_json(txt)
     links = re.findall(r"\]\((\S+?)\)", cuerpo)
     externos = {re.sub(r"^https?://(www\.)?", "", u).split("/")[0] for u in links if u.startswith("http") and SITE["url"].split("//")[1] not in u}
@@ -214,19 +221,56 @@ Aprueba solo si no hay datos sin respaldo y el puntaje de voz es 8 o más."""
 
 def revisar(cuerpo, instrucciones, dossier=""):
     prompt = f"""Corrige tu columna siguiendo estas instrucciones. Mantén lo que está bien; cambia solo lo necesario.
+Aprovecha para dejar impecables la ortografía, las tildes, los signos ¿ ¡, el trato consistente de tú, la concordancia y la fluidez en español de Colombia, sin perder ningún enlace markdown.
 INSTRUCCIONES:
 {chr(10).join('- ' + i for i in instrucciones)}
 {('DOSSIER (para verificar datos):' + chr(10) + dossier[:6000]) if dossier else ''}
 COLUMNA ACTUAL:
 {cuerpo}
 Entrega la columna completa corregida, solo el cuerpo en markdown."""
-    txt, _ = claude(prompt, system=SISTEMA_COLUMNISTA, model="escritor", max_tokens=7000, temperature=0.8)
+    txt, _ = claude(prompt, system=SISTEMA_COLUMNISTA, model="escritor", max_tokens=7000, temperature=_temp("revision", 0.4))
     return txt.strip()
+
+# ------------------------------------------------------------------ 6b. Corrector final (ortografía + estilo)
+SISTEMA_CORRECTOR = """Eres el corrector de estilo y ortografía final del blog de Brando Cantillo (norma RAE, español de Colombia).
+Tu trabajo es quirúrgico: dejar el texto 100 % limpio de errores ortográficos, de puntuación y de redacción torpe, conservando la voz directa en primera persona de Brando, todos los datos verificados y todos los enlaces markdown intactos."""
+
+def corrector(cuerpo, permitir_h1=False):
+    """Pasada final obligatoria a baja temperatura para eliminar errores de ortografía, tildes y redacción torpe."""
+    regla_h1 = "Conserva el título inicial con '# ' y la línea de firma final." if permitir_h1 else "No agregues H1 ni título al inicio; conserva los subtítulos '## '."
+    prompt = f"""Revisa y pule esta columna línea por línea antes de enviarla a Brando.
+
+Reglas estrictas:
+1. ORTOGRAFÍA Y TILDES: corrige absolutamente todos los errores ortográficos, palabras mal escritas, tildes faltantes o mal puestas (incluidas diacríticas como él/el, tú/tu, mí/mi, sí/si, más/mas, aún/aun, qué/que, cómo/como, por qué/porque, y pasados como habló, decidió, funcionó, ganó), artículos faltantes y errores de concordancia de género/número.
+2. TRATO Y PUNTUACIÓN: mantén trato consistente de tú en todo el texto (corrige cualquier mezcla de tú/usted como "escoge... le duela" → "te duela"), corrige comas mal puestas (nunca coma entre sujeto y verbo), asegura los signos de apertura ¿ y ¡ en toda pregunta o exclamación, y elimina espacios dobles o saltos rotos.
+3. ESTILO Y FLUIDEZ: reescribe únicamente las frases que suenen torpes, repetitivas, artificiales o traducidas del inglés para que suenen naturales, directas y ágiles en español de Colombia. Quita cualquier muletilla típica de IA ("es crucial", "cabe destacar", "sin lugar a dudas", "en un mundo cada vez más", "navegar el panorama", "juega un papel clave").
+4. INTEGRIDAD: conserva EXACTAMENTE todos los enlaces markdown [texto](url) con sus URLs intactas (no borres ni modifiques ninguna URL), conserva las citas '> ', los datos/cifras y la extensión aproximada del texto. No inventes información nueva.
+5. FORMATO: {regla_h1} Sin emojis, sin comentarios tuyos antes ni después.
+
+Entrega SOLO el texto final corregido en markdown:
+
+{cuerpo}"""
+    orig_palabras = len(re.findall(r"\w+", cuerpo))
+    orig_urls = set(re.findall(r"\]\((\S+?)\)", cuerpo))
+    try:
+        pulido, _ = claude(prompt, system=SISTEMA_CORRECTOR, model="escritor", max_tokens=7000, temperature=_temp("corrector", 0.15))
+        pulido = pulido.strip()
+        if pulido.startswith("```"):
+            pulido = re.sub(r"^```(?:markdown|md)?\s*\n|\n```$", "", pulido).strip()
+        nuevas_palabras = len(re.findall(r"\w+", pulido))
+        nuevas_urls = set(re.findall(r"\]\((\S+?)\)", pulido))
+        if nuevas_palabras >= int(orig_palabras * 0.75) and orig_urls.issubset(nuevas_urls):
+            log(f"Corrector OK ({orig_palabras} → {nuevas_palabras} palabras, {len(nuevas_urls)} enlaces conservados)")
+            return pulido
+        log(f"Corrector descartado por seguridad (palabras {orig_palabras}→{nuevas_palabras}, enlaces perdidos={len(orig_urls - nuevas_urls)})")
+    except Exception as e:
+        log("Corrector falló, se conserva borrador previo:", e)
+    return cuerpo
 
 # ------------------------------------------------------------------ 7. Distribuidor
 def distribuidor(meta, cuerpo):
     url = f"{SITE['url']}/columnas/{meta['slug']}/"
-    prompt = f"""Con la voz de Brando Cantillo (directo, opinión clara, sin emojis en exceso, sin hashtags de relleno), crea piezas para difundir esta columna.
+    prompt = f"""Con la voz de Brando Cantillo (directo, opinión clara, español de Colombia impecable con tildes y signos ¿ ¡, sin emojis en exceso, sin hashtags de relleno), crea piezas para difundir esta columna.
 TÍTULO: {meta['title']}
 URL: {url}
 COLUMNA:
@@ -235,7 +279,7 @@ Responde SOLO JSON:
 {{"hilo_x":["5-7 posts de máx 270 caracteres; el primero engancha sin clickbait; el último lleva la URL"],
  "linkedin":"post de 120-200 palabras con saltos de línea y la URL al final",
  "whatsapp":"mensaje de 2-3 líneas para estados o listas de difusión, con la URL"}}"""
-    txt, _ = claude(prompt, model="rapido", max_tokens=1800)
+    txt, _ = claude(prompt, model="rapido", max_tokens=1800, temperature=_temp("redes", 0.45))
     return as_json(txt)
 
 # ------------------------------------------------------------------ 8. Relacionista (PR digital → enlaces y tráfico desde medios grandes)
@@ -255,8 +299,8 @@ Entrega SOLO JSON:
  "columna_invitada":{{"medios_sugeridos":["3 medios o portales que publican columnas de invitados"],"titulo":"titular distinto al original","entrada":"primer párrafo nuevo (no duplicar el texto del blog) que remite a la columna completa"}},
  "linkedin_articulo":"introducción de 120-160 palabras para publicar como artículo en LinkedIn, que cierre con 'Publicado originalmente en' + URL",
  "respuesta_experta":"un párrafo de 60-80 palabras que Brando puede usar para responder solicitudes de periodistas o foros sobre este tema, con el enlace"}}
-Máximo 3 pitches. Tono profesional, sin exagerar credenciales."""
-    txt, _ = claude(prompt, model="rapido", max_tokens=2500)
+Máximo 3 pitches. Tono profesional, ortografía y tildes impecables en español, sin exagerar credenciales."""
+    txt, _ = claude(prompt, model="rapido", max_tokens=2500, temperature=_temp("redes", 0.45))
     return as_json(txt)
 
 # ------------------------------------------------------------------ 8b. Guionista (video corto a partir de la columna)
@@ -276,7 +320,7 @@ Reglas del guion:
 - Di las cifras en voz alta y completas ("el 70 %", "5 de cada 100"). Usa SOLO cifras que estén en la columna; no inventes ninguna.
 - Si la columna cita a alguien, incluye una cita textual corta con atribución ("como dijo …: «…»").
 - Si hay pasos o razones, enuméralas: "primero…, segundo…, tercero…".
-- Frases cortas, para decir de corrido. Sin emojis, sin hashtags, sin acotaciones entre paréntesis.
+- Frases cortas, para decir de corrido. Español natural y ortografía impecable (tildes y signos ¿ ¡). Sin emojis, sin hashtags, sin acotaciones entre paréntesis.
 - Cierra con una pregunta al público.
 Responde SOLO JSON:
 {{"titulo":"título del video, máx 60 caracteres",
@@ -285,7 +329,7 @@ Responde SOLO JSON:
  "cifras":["cifras que se dicen, tal cual"],
  "nota_editor":"1-2 líneas para el director de edición: qué enfatizar en pantalla (cifra, cita, lista)",
  "pie":"pie de foto para redes, 2-4 líneas, con la URL al final"}}"""
-    txt, _ = claude(prompt, system=VOZ, model="escritor", max_tokens=2500)
+    txt, _ = claude(prompt, system=VOZ, model="escritor", max_tokens=2500, temperature=_temp("redes", 0.45))
     return as_json(txt)
 
 # ------------------------------------------------------------------ 9. Columna mensual exclusiva para medios regionales
@@ -306,8 +350,10 @@ Sin enlaces (es para prensa); las fuentes se mencionan en el texto ("según El T
 "Brando Cantillo es {SITE['job_title'].lower()}. Más análisis en {SITE['url'].replace('https://','')}"
 DOSSIER:
 {dossier}"""
-    texto, _ = claude(prompt, system=SISTEMA_COLUMNISTA, model="escritor", max_tokens=3000, temperature=0.85)
-    return tema, texto.strip()
+    texto, _ = claude(prompt, system=SISTEMA_COLUMNISTA, model="escritor", max_tokens=3000, temperature=_temp("escritor", 0.55))
+    avisar("📝 Pulido final de ortografía y estilo…")
+    texto = corrector(texto.strip(), permitir_h1=True)
+    return tema, texto
 
 # ------------------------------------------------------------------ Orquestación
 def escribir(tema, nota="", avisar=lambda m: None):
@@ -323,6 +369,8 @@ def escribir(tema, nota="", avisar=lambda m: None):
         if rev.get("aprobada"): break
         avisar(f"🧹 El editor pidió {len(rev.get('problemas', []))} ajustes, corrigiendo…")
         cuerpo = revisar(cuerpo, rev["problemas"], dossier)
+    avisar("📝 Pulido final de ortografía y estilo…")
+    cuerpo = corrector(cuerpo)
     usados = [f for f in fuentes if f["url"] in cuerpo] or fuentes[:6]
     meta = {"title": seo["titulo"], "seo_title": seo.get("seo_title", ""), "description": seo["description"], "dek": seo.get("dek", ""),
             "slug": seo["slug"], "date": HOY().replace(microsecond=0).isoformat(), "category": tema["categoria"],
@@ -378,7 +426,8 @@ Responde SOLO JSON:
  "gancho":"primera frase del video, directa, sin saludo (máx 15 palabras)",
  "guion":"guion de 45-70 s (110-170 palabras) para decir a cámara, en párrafos cortos separados por \\n\\n; en debate cierra con una pregunta que obligue a tomar bando; en tip, con una pregunta tipo "¿cuál vas a aplicar hoy?" o invitando a guardar el video",
  "portada":"TITULAR DE PORTADA en máx 7 palabras que se lea como una frase completa",
- "fuentes":["url"]}}]}}"""
-    txt, fuentes = claude(prompt, system=VOZ, model="escritor", max_tokens=5000, web_search=5)
+ "fuentes":["url"]}}]}}
+Cuida ortografía, tildes y signos ¿ ¡ impecables en español en todos los campos."""
+    txt, fuentes = claude(prompt, system=VOZ, model="escritor", max_tokens=5000, web_search=5, temperature=_temp("redes", 0.45))
     temas = as_json(txt)["temas"]
     return temas, fuentes

@@ -121,8 +121,8 @@ def _llamar_deepseek(prompt, system="", model="rapido", max_tokens=2000, tempera
         msgs.append({"role": "system", "content": system})
     msgs.append({"role": "user", "content": prompt})
     body = {"model": modelo, "messages": msgs, "max_tokens": min(max(int(max_tokens), 1200), limite)}
-    if temperature is not None and not es_reasoner:
-        body["temperature"] = temperature
+    if not es_reasoner:
+        body["temperature"] = CFG.get("temperatura_defecto", 0.4) if temperature is None else temperature
     headers = {"Authorization": f"Bearer {env('DEEPSEEK_API_KEY')}", "Content-Type": "application/json"}
     res = {}
     for i in range(retries):

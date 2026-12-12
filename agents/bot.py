@@ -231,8 +231,9 @@ def on_text(state, text):
     if p and p["stage"] == "awaiting_changes":
         send("Aplicando cambios…")
         p["body"] = equipo.revisar(p["body"], [t], p.get("dossier", ""))
+        p["body"] = equipo.corrector(p["body"])
         if any(w in t.lower() for w in ("título", "titulo")):
-            p["meta"]["title"] = equipo.claude(f"Propón un solo título nuevo (máx 95 caracteres) para esta columna según esta indicación: {t}\n\n{p['body'][:3000]}\nResponde solo el título.")[0].strip('" \n')
+            p["meta"]["title"] = equipo.claude(f"Propón un solo título nuevo en español impecable (con tildes, artículos correctos y signos ¿ ¡ si aplica, máx 95 caracteres) para esta columna según esta indicación: {t}\n\n{p['body'][:3000]}\nResponde solo el título.", temperature=0.3)[0].strip('" \n')
         p["stage"] = "review"; save_state(state); mostrar_borrador(p); return
     if (p and p["stage"] == "awaiting_topic") or text.strip().startswith("/tema") or not p:
         low = f" {t.lower()} "

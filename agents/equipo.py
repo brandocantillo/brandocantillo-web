@@ -27,7 +27,7 @@ _CLAVES_POLITICA = ("polític", "politic", "campaña", "candidat", "elecci", "vo
                     "alcald", "gobern", "senad", "concej", "congreso", "presiden", "partido", "gobierno", "ministr")
 
 def _es_tema_politico(tema):
-    """True solo si la columna realmente trata de política/campañas (evita meter votos en temas tech/digitales)."""
+    """True solo si la columna realmente trata de política/campañas (evita meter votos en temas tech, marketing o contenido)."""
     if not tema:
         return False
     cat = tema.get("categoria", "")
@@ -36,7 +36,9 @@ def _es_tema_politico(tema):
         return True
     return cat in ("marketing-politico", "comunicacion-politica") and not any(
         k in texto for k in ("whatsapp", "wpp", "estafa", "robo", "hack", "phishing", "ciberseguridad",
-                             "inteligencia artificial", "chatgpt", "emprend", "pyme", "derechos de autor")
+                             "inteligencia artificial", "chatgpt", "emprend", "pyme", "derechos de autor",
+                             "redes sociales", "algoritmo", "contenido", "posicionamiento", "branding",
+                             "marketing", "ventas", "pauta", "seo", "negocio", "empresa", "tiktok", "instagram")
     )
 
 def _historial():
@@ -140,8 +142,8 @@ def estratega_seo(tema, dossier):
     obj_seo = ("OBJETIVO: posicionar a Brando Cantillo como referente en marketing y comunicación política en Colombia.\n"
                f"BÚSQUEDAS OBJETIVO DEL SITIO: {CFG.get('keywords_objetivo', [])}. Si el tema se relaciona, usa una como keyword principal o secundaria, e incluye un enlace interno a \"/\" con una de ellas como ancla (ej. \"estratega político en Colombia\")."
                if es_pol else
-               "OBJETIVO: posicionar a Brando Cantillo como experto en tecnología, IA, estrategia digital y derecho de nuevas tecnologías en Colombia. "
-               "IMPORTANTE: este tema NO es político; NO fuerces keywords ni anclas sobre política, campañas o votos (si enlazas a '/', usa un ancla coherente con el tema, como 'estratega digital' o 'derecho de nuevas tecnologías').")
+               "OBJETIVO: posicionar a Brando Cantillo como experto de referencia en redes sociales, marketing digital, emprendimiento, creación de contenido, estrategias de posicionamiento, nuevas tecnologías, IA y derecho digital en Colombia. "
+               "IMPORTANTE: este tema NO es político; NO fuerces keywords ni anclas sobre política, campañas o votos (si enlazas a '/' o '/marketing/', usa un ancla coherente con el tema, como 'estratega digital', 'estrategias de posicionamiento' o 'marketing y contenido digital').")
     prompt = f"""Eres estratega SEO para el blog de Brando Cantillo ({SITE['url']}), en español de Colombia.
 TEMA: {tema['titulo']} | KEYWORD SUGERIDA: {tema.get('keyword','')} | CLÚSTER: {SITE['categories'][tema['categoria']]['name']} | TIPO: {tema.get('tipo_seo','')}
 PÁGINAS PILAR DE ESTE CLÚSTER (enlázalas): {json.dumps(CFG.get('paginas_pilar', {}).get(tema['categoria'], []))}
@@ -189,9 +191,9 @@ Esta es tu guía de voz; síguela al pie de la letra:
 {VOZ}
 
 Reglas de oro:
-- Habla como un experto real que domina el tema a fondo y lo hace fácil de entender: usa SIEMPRE al menos 2 analogías cotidianas o ejemplos concretos de la vida diaria para traducir lo técnico, legal o estratégico al lenguaje claro.
+- Aprópiate del tema como un verdadero experto de primera línea (sea redes sociales, marketing, emprendimiento, creación de contenido, estrategias de posicionamiento, nuevas tecnologías, IA, ciberseguridad, derecho digital o comunicación política) y hazlo fácil de entender: usa SIEMPRE al menos 2 analogías cotidianas o ejemplos concretos de la vida diaria para traducir lo técnico, legal o estratégico al lenguaje claro.
 - Afirma directo, con seguridad de experto: PROHIBIDO escribir "Mi lectura es…", "Mi lectura:", "Mi apuesta es…", "En mi opinión", "Desde mi punto de vista", "A mi modo de ver" o "Lo que yo veo aquí es…". Di la idea de frente.
-- Fidelidad 100 % al tema: si el tema NO es de política (por ejemplo robo de WhatsApp, estafas digitales, IA, negocios, derechos de autor o marca personal), PROHIBIDO meter votos, candidatos, elecciones ni campañas políticas. Habla solo del tema como experto en esa materia.
+- Fidelidad 100 % al tema: si el tema NO es de política (por ejemplo redes sociales, marketing comercial, emprendimiento, creación de contenido, posicionamiento de marca, robo de WhatsApp, estafas digitales, IA, nuevas tecnologías o derechos de autor), PROHIBIDO meter votos, candidatos, elecciones ni campañas políticas. Habla solo del tema como experto en esa disciplina.
 - Solo usas hechos, cifras y citas que estén en el dossier, y enlazas la fuente en el texto con formato markdown [texto](url) la primera vez que usas un dato.
 - Las experiencias personales solo salen de la NOTA DE BRANDO. Si no hay nota, no inventas anécdotas: hablas desde el análisis.
 - Escribes como una persona, no como un informe: ritmo variable, criterio claro, ejemplos colombianos concretos.
@@ -205,7 +207,7 @@ def columnista(tema, dossier, seo, nota=""):
         "DOMINIO DEL TEMA: tema político/comunicación política. Aplica tu experiencia en campañas y estrategia digital sin sonar panfletario."
         if es_pol else
         "DOMINIO DEL TEMA (CRÍTICO): este tema NO es político. PROHIBIDO hablar de votos, elecciones, candidatos o campañas políticas. "
-        "Escribe 100 % como experto en el tema (tecnología, ciberseguridad, IA, negocios, redes o derecho de nuevas tecnologías) para que cualquier lector lo entienda fácil y sepa qué hacer."
+        "Aprópiate del tema 100 % como un experto de primera línea en esa disciplina (redes sociales, marketing digital/comercial, emprendimiento, creación de contenido, estrategias de posicionamiento, nuevas tecnologías, IA, ciberseguridad o derecho digital), explica con analogías cotidianas y deja pasos claros que cualquier lector pueda entender y aplicar."
     )
     prompt = f"""Escribe la columna completa.
 TÍTULO (no lo repitas en el texto): {seo['titulo']}

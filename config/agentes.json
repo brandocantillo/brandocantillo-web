@@ -1,10 +1,11 @@
 {
-  "_nota": "Proveedor: DeepSeek API (deepseek-chat para rapidez y escritura; opcionalmente deepseek-reasoner si quieres razonamiento extendido).",
-  "proveedor": "deepseek",
+  "_nota": "Esquema híbrido: DeepSeek (rapido) para curaduría, investigación, SEO, editor, redes y virales; Claude Sonnet (escritor) para redactar y pulir columnas y guiones.",
+  "proveedor": "hibrido",
   "api_url": "https://api.deepseek.com/chat/completions",
+  "anthropic_url": "https://api.anthropic.com/v1/messages",
   "modelos": {
     "rapido": "deepseek-chat",
-    "escritor": "deepseek-chat"
+    "escritor": "claude-sonnet-5-5"
   },
   "temperatura_defecto": 0.4,
   "temperaturas": {

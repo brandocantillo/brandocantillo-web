@@ -1,5 +1,5 @@
 {
- "offset": 851881670,
+ "offset": 851881674,
  "proposal": {
   "temas": [
    {
@@ -65,7 +65,18 @@
   ],
   "ts": 1797076764.4839463
  },
- "pending": null,
+ "pending": {
+  "topic": {
+   "categoria": "comunicacion-politica",
+   "tipo_seo": "",
+   "titulo": "Las nuevas modalidades de robo de WhatsApp y cómo evitarlos /tema",
+   "angulo": "Las nuevas modalidades de robo de WhatsApp y cómo evitarlos /tema",
+   "keyword": "",
+   "fuentes": []
+  },
+  "stage": "error",
+  "note": ""
+ },
  "history": [
   "Colombia es tercer país donde más crecen emprendedores con IA: cómo usar la inteligencia artificial para emprendedores sin morir en el intento",
   "Influencers y política: cuando tu marca personal en redes sociales se vuelve ficha de campaña",

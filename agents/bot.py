@@ -237,9 +237,10 @@ def on_text(state, text):
         p["stage"] = "review"; save_state(state); mostrar_borrador(p); return
     if (p and p["stage"] == "awaiting_topic") or text.strip().startswith("/tema") or not p:
         low = f" {t.lower()} "
-        cat = ("ia-para-emprendedores" if any(w in low for w in (" ia ", "inteligencia artificial", "emprend", "chatgpt", "claude", "pyme")) else
-               "marca-personal" if any(w in low for w in ("influenc", "creador", "marca personal", "comunidad", "tiktok", "contenido")) else
-               "marketing-politico" if any(w in low for w in ("campaña", "candidat", "elecci", "voto", "electoral", "marketing")) else "comunicacion-politica")
+        cat = ("ia-para-emprendedores" if any(w in low for w in (" ia ", "inteligencia artificial", "emprend", "chatgpt", "claude", "pyme", "whatsapp", "wpp", "robo", "estafa", "hack", "ciberseguridad", "seguridad", "phishing", "fraude", "automatiz", "negocio", "empresa", "tecnolog", "derechos de autor", "privacidad", "datos", "app")) else
+               "marca-personal" if any(w in low for w in ("influenc", "creador", "marca personal", "comunidad", "tiktok", "contenido", "instagram", "youtube", "viral", "audiencia", "redes sociales")) else
+               "marketing-politico" if any(w in low for w in ("campaña", "candidat", "elecci", "voto", "electoral", "marketing político", "alcaldía", "gobernación", "senado", "concejo", "congreso")) else
+               "comunicacion-politica" if any(w in low for w in ("polític", "politic", "gobierno", "presidente", "alcalde", "gobernador", "ministro", "partido", "reforma", "debate")) else "ia-para-emprendedores")
         elegir(state, {"categoria": cat, "tipo_seo": "", "titulo": t[:120], "angulo": t, "keyword": "", "fuentes": []}); return
     send("No entendí. " + AYUDA)
 

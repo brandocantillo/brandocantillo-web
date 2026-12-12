@@ -23,6 +23,22 @@ FECHA = lambda: HOY().strftime("%d/%m/%Y")
 def _temp(clave, defecto):
     return CFG.get("temperaturas", {}).get(clave, defecto)
 
+_CLAVES_POLITICA = ("polític", "politic", "campaña", "candidat", "elecci", "voto", "votant", "electoral",
+                    "alcald", "gobern", "senad", "concej", "congreso", "presiden", "partido", "gobierno", "ministr")
+
+def _es_tema_politico(tema):
+    """True solo si la columna realmente trata de política/campañas (evita meter votos en temas tech/digitales)."""
+    if not tema:
+        return False
+    cat = tema.get("categoria", "")
+    texto = f"{tema.get('titulo', '')} {tema.get('angulo', '')} {tema.get('keyword', '')}".lower()
+    if any(k in texto for k in _CLAVES_POLITICA):
+        return True
+    return cat in ("marketing-politico", "comunicacion-politica") and not any(
+        k in texto for k in ("whatsapp", "wpp", "estafa", "robo", "hack", "phishing", "ciberseguridad",
+                             "inteligencia artificial", "chatgpt", "emprend", "pyme", "derechos de autor")
+    )
+
 def _historial():
     p = ROOT / "public/posts.json"
     if not p.exists():
@@ -92,6 +108,13 @@ Responde SOLO JSON:
 
 # ------------------------------------------------------------------ 3. Investigador
 def investigador(tema):
+    es_pol = _es_tema_politico(tema)
+    punto_2 = ("Qué hicieron en términos de comunicación: mensaje, canal, vocero, timing, formato. Citas textuales cortas si existen, con fuente."
+               if es_pol else "Cómo funciona el fenómeno o problema paso a paso en la práctica (mecanismo técnico, modus operandi, causas o soluciones concretas), con fuente.")
+    punto_3 = ("Contexto colombiano relevante y verificado (normas, calendario electoral, casos locales similares) con fuente."
+               if es_pol else "Contexto colombiano relevante y verificado (casos locales, cifras en Colombia, leyes/normas digitales o entidades que aplican — NO metas política ni elecciones), con fuente.")
+    punto_4 = ("Casos comparables (otros países, otras campañas, otros creadores) y datos de estudios o encuestas, con fuente"
+               if es_pol else "Pasos concretos de acción, prevención o herramientas prácticas con costos/alternativas reales, con fuente")
     prompt = f"""Hoy es {FECHA()}. Investiga para una columna de Brando Cantillo.
 TEMA: {tema['titulo']}
 TESIS: {tema.get('angulo','')}
@@ -101,9 +124,9 @@ PISTAS: {', '.join(tema.get('fuentes', []))}
 Busca en la web y entrega un DOSSIER en español. Prioriza medios grandes y reconocidos, porque la columna los va a citar y enlazar (El Tiempo, Semana, El Espectador, La Silla Vacía, El Heraldo, El Pilón, Caracol, RCN, Infobae, BBC Mundo, El País, CNN en Español, Reuters, AP, Bloomberg, The New York Times, Forbes, Harvard Business Review, Think with Google, Meta, informes académicos o encuestas oficiales).
 Incluye al menos {CFG['citas_externas_minimas'] + 2} datos citables, cada uno con: medio, fecha, dato y URL exacta.
 1. Hechos verificados del caso (qué pasó, quién, cuándo, cifras), cada uno con su fuente (medio + URL).
-2. Qué hicieron en términos de comunicación: mensaje, canal, vocero, timing, formato. Citas textuales cortas si existen, con fuente.
-3. Contexto colombiano relevante y verificado (normas, calendario electoral, casos locales similares) con fuente.
-4. {"Herramientas concretas, precios actuales y pasos de uso, con fuente" if tema['categoria']=='ia-para-emprendedores' else "Casos comparables (otros países, otras campañas, otros creadores) y datos de estudios o encuestas, con fuente"}.
+2. {punto_2}
+3. {punto_3}
+4. {punto_4}.
 5. Datos que NO pudiste verificar (para que el columnista no los use).
 Sé preciso. Prioriza fuentes primarias y medios reconocidos. No escribas la columna."""
     dossier, fuentes = claude(prompt, model="rapido", max_tokens=4000, web_search=CFG["busquedas_max_por_columna"], temperature=_temp("editor", 0.2))
@@ -113,11 +136,16 @@ Sé preciso. Prioriza fuentes primarias y medios reconocidos. No escribas la col
 # ------------------------------------------------------------------ 4. Estratega SEO
 def estratega_seo(tema, dossier):
     internos = [f'{p["title"]} → {p["url"]}' for p in _historial()[:40]]
+    es_pol = _es_tema_politico(tema)
+    obj_seo = ("OBJETIVO: posicionar a Brando Cantillo como referente en marketing y comunicación política en Colombia.\n"
+               f"BÚSQUEDAS OBJETIVO DEL SITIO: {CFG.get('keywords_objetivo', [])}. Si el tema se relaciona, usa una como keyword principal o secundaria, e incluye un enlace interno a \"/\" con una de ellas como ancla (ej. \"estratega político en Colombia\")."
+               if es_pol else
+               "OBJETIVO: posicionar a Brando Cantillo como experto en tecnología, IA, estrategia digital y derecho de nuevas tecnologías en Colombia. "
+               "IMPORTANTE: este tema NO es político; NO fuerces keywords ni anclas sobre política, campañas o votos (si enlazas a '/', usa un ancla coherente con el tema, como 'estratega digital' o 'derecho de nuevas tecnologías').")
     prompt = f"""Eres estratega SEO para el blog de Brando Cantillo ({SITE['url']}), en español de Colombia.
 TEMA: {tema['titulo']} | KEYWORD SUGERIDA: {tema.get('keyword','')} | CLÚSTER: {SITE['categories'][tema['categoria']]['name']} | TIPO: {tema.get('tipo_seo','')}
 PÁGINAS PILAR DE ESTE CLÚSTER (enlázalas): {json.dumps(CFG.get('paginas_pilar', {}).get(tema['categoria'], []))}
-OBJETIVO: posicionar a Brando Cantillo como referente en marketing y comunicación política en Colombia.
-BÚSQUEDAS OBJETIVO DEL SITIO: {CFG.get('keywords_objetivo', [])}. Si el tema se relaciona, usa una como keyword principal o secundaria, e incluye un enlace interno a "/" con una de ellas como ancla (ej. "estratega político en Colombia").
+{obj_seo}
 DOSSIER (resumen):
 {dossier[:5000]}
 COLUMNAS EXISTENTES PARA ENLAZAR: {json.dumps(internos, ensure_ascii=False)}
@@ -147,11 +175,11 @@ def formato(tema):
     """Actualidad/opinión: corta y al grano. Guía permanente: práctica, sin relleno (decisión de Brando, 22 nov 2026)."""
     if tema.get("tipo_seo") == "evergreen":
         return {"min": 1050, "obj": 1200, "max": 1350, "h2": "4-5", "citas": CFG["citas_externas_minimas"],
-                "enfoque": ("GUÍA PRÁCTICA: céntrate en LO QUE HAY QUE HACER. Pasos concretos, en orden, con ejemplos colombianos. "
+                "enfoque": ("GUÍA PRÁCTICA: céntrate en LO QUE HAY QUE HACER. Pasos concretos, en orden, con analogías cotidianas y ejemplos colombianos claros. "
                             "Nada de introducciones largas, historia del tema ni párrafos que repitan la idea. Cada sección debe dejar una acción.")}
     return {"min": 600, "obj": 700, "max": 800, "h2": "2-3", "citas": 3,
-            "enfoque": ("COLUMNA DE ACTUALIDAD/OPINIÓN: explica QUÉ ESTÁ PASANDO y POR QUÉ HAY QUE PRESTARLE ATENCIÓN. "
-                        "Arranca con el hecho, da tu lectura estratégica y cierra con lo que viene o lo que debería hacer el lector. "
+            "enfoque": ("COLUMNA DE ACTUALIDAD/OPINIÓN: explica QUÉ ESTÁ PASANDO, CÓMO FUNCIONA (con analogías fáciles de entender) y QUÉ DEBE HACER EL LECTOR. "
+                        "Arranca con el hecho, desmenuza el problema como un experto que habla claro y cierra con una salida práctica. "
                         "Corta y directa: nada de contexto que no sea imprescindible.")}
 
 # ------------------------------------------------------------------ 5. Columnista
@@ -161,30 +189,42 @@ Esta es tu guía de voz; síguela al pie de la letra:
 {VOZ}
 
 Reglas de oro:
+- Habla como un experto real que domina el tema a fondo y lo hace fácil de entender: usa SIEMPRE al menos 2 analogías cotidianas o ejemplos concretos de la vida diaria para traducir lo técnico, legal o estratégico al lenguaje claro.
+- Afirma directo, con seguridad de experto: PROHIBIDO escribir "Mi lectura es…", "Mi lectura:", "Mi apuesta es…", "En mi opinión", "Desde mi punto de vista", "A mi modo de ver" o "Lo que yo veo aquí es…". Di la idea de frente.
+- Fidelidad 100 % al tema: si el tema NO es de política (por ejemplo robo de WhatsApp, estafas digitales, IA, negocios, derechos de autor o marca personal), PROHIBIDO meter votos, candidatos, elecciones ni campañas políticas. Habla solo del tema como experto en esa materia.
 - Solo usas hechos, cifras y citas que estén en el dossier, y enlazas la fuente en el texto con formato markdown [texto](url) la primera vez que usas un dato.
 - Las experiencias personales solo salen de la NOTA DE BRANDO. Si no hay nota, no inventas anécdotas: hablas desde el análisis.
-- Escribes como una persona, no como un informe: ritmo variable, opinión clara, ejemplos colombianos concretos.
+- Escribes como una persona, no como un informe: ritmo variable, criterio claro, ejemplos colombianos concretos.
 - Español de Colombia impecable: cero errores ortográficos, todas las tildes correctas, signos de apertura ¿ y ¡ obligatorios, trato consistente de tú (sin mezclar tú/usted), concordancia exacta y frases naturales que suenen bien leídas en voz alta. Sin calcos del inglés ni palabras inventadas.
 - Formato markdown: párrafos y subtítulos con '## '. Sin H1, sin título al inicio, sin emojis, sin tablas. Listas solo si de verdad son pasos."""
 
 def columnista(tema, dossier, seo, nota=""):
     f = formato(tema)
+    es_pol = _es_tema_politico(tema)
+    regla_dominio = (
+        "DOMINIO DEL TEMA: tema político/comunicación política. Aplica tu experiencia en campañas y estrategia digital sin sonar panfletario."
+        if es_pol else
+        "DOMINIO DEL TEMA (CRÍTICO): este tema NO es político. PROHIBIDO hablar de votos, elecciones, candidatos o campañas políticas. "
+        "Escribe 100 % como experto en el tema (tecnología, ciberseguridad, IA, negocios, redes o derecho de nuevas tecnologías) para que cualquier lector lo entienda fácil y sepa qué hacer."
+    )
     prompt = f"""Escribe la columna completa.
 TÍTULO (no lo repitas en el texto): {seo['titulo']}
 CLÚSTER: {SITE['categories'][tema['categoria']]['name']}
 TESIS: {tema.get('angulo','')}
+{regla_dominio}
 KEYWORD PRINCIPAL: {seo['keyword']} (úsala en el primer párrafo y 3-5 veces más de forma natural; usa también: {', '.join(seo.get('secundarias', []))})
 SUBTÍTULOS H2 A USAR (puedes ajustar la redacción para que suenen a ti): {json.dumps(seo['h2'], ensure_ascii=False)}
 ENTIDADES QUE DEBEN APARECER: {', '.join(seo.get('entidades', []))}
 ENLACES INTERNOS (inclúyelos TODOS de forma natural, con el ancla indicada): {json.dumps(seo.get('enlaces_internos', []), ensure_ascii=False)}
 FRASE CITABLE (inclúyela tal cual, en un párrafo propio o como cita destacada con '> '): {seo.get('frase_citable','')}
-CITAS A MEDIOS: cita y enlaza al menos {f['citas']} medios o estudios distintos del dossier, con atribución natural: "como publicó [El Tiempo](url)", "según un análisis de [La Silla Vacía](url)". Nunca copies párrafos de esos medios: resume con tus palabras y aporta tu lectura estratégica.
+CITAS A MEDIOS: cita y enlaza al menos {f['citas']} medios o estudios distintos del dossier, con atribución natural: "como publicó [El Tiempo](url)", "según un análisis de [La Silla Vacía](url)". Nunca copies párrafos de esos medios: resume con tus palabras y aporta tu análisis de experto.
 NOTA DE BRANDO (su opinión o experiencia, úsala como eje si existe): {nota or '— sin nota —'}
 
 DOSSIER DE INVESTIGACIÓN:
 {dossier}
 
 ENFOQUE: {f["enfoque"]}
+PEDAGOGÍA OBLIGATORIA: incluye al menos 2 analogías cotidianas claras o ejemplos concretos que hagan fácil de entender cómo funciona el tema. Cero "Mi lectura es…", "Mi apuesta es…" ni rodeos de opinador.
 Extensión: entre {f["min"]} y {f["max"]} palabras (ideal {f["obj"]}). No rellenes para llegar: si sobra, recorta. Revisa tildes, ortografía, trato consistente de tú y signos ¿ ¡ antes de entregar. Entrega solo el cuerpo en markdown."""
     txt, _ = claude(prompt, system=SISTEMA_COLUMNISTA, model="escritor", max_tokens=5000, temperature=_temp("escritor", 0.55))
     return txt.strip()
@@ -192,7 +232,9 @@ Extensión: entre {f["min"]} y {f["max"]} palabras (ideal {f["obj"]}). No rellen
 # ------------------------------------------------------------------ 6. Editor
 def editor(cuerpo, dossier, tema=None):
     f = formato(tema or {})
+    es_pol = _es_tema_politico(tema or {})
     palabras = len(re.findall(r"\w+", cuerpo))
+    regla_desvio = "" if es_pol else "; (i) desvíos forzados a votos, elecciones, candidatos o campañas políticas (este tema NO es político; si menciona votos/campañas a la fuerza, márcalo para borrar)"
     prompt = f"""Eres el editor de estilo y verificador de Brando Cantillo. Revisa esta columna ({palabras} palabras).
 GUÍA DE VOZ:
 {VOZ}
@@ -201,9 +243,9 @@ DOSSIER (lo único verificado):
 COLUMNA:
 {cuerpo}
 
-Busca: (a) muletillas o fórmulas típicas de texto generado por IA y frases prohibidas por la guía; (b) estructuras repetidas (todas las secciones abren igual, tríadas, cierres moralizantes); (c) datos, cifras, citas o anécdotas que NO estén en el dossier ni en una nota de Brando; (d) párrafos de relleno o que repiten una idea (márcalos para borrar); (e) si se sale del rango de {f['min']} a {f['max']} palabras; (f) errores de ortografía, tildes faltantes o mal puestas, falta de signos de apertura ¿ o ¡, mezcla de tú/usted, fallas de concordancia gramatical o frases torpes/robóticas en español.
+Busca: (a) muletillas o fórmulas típicas de texto generado por IA y frases prohibidas por la guía; (b) estructuras repetidas (todas las secciones abren igual, tríadas, cierres moralizantes); (c) datos, cifras, citas o anécdotas que NO estén en el dossier ni en una nota de Brando; (d) párrafos de relleno o que repiten una idea (márcalos para borrar); (e) si se sale del rango de {f['min']} a {f['max']} palabras; (f) errores de ortografía, tildes faltantes o mal puestas, falta de signos de apertura ¿ o ¡, mezcla de tú/usted, fallas de concordancia gramatical o frases torpes/robóticas en español; (g) muletillas de autor prohibidas como "Mi lectura es…", "Mi lectura:", "Mi apuesta es…", "En mi opinión", "Desde mi punto de vista"; (h) falta de analogías cotidianas o ejemplos claros que ayuden a entender fácil el tema como un experto{regla_desvio}.
 Responde SOLO JSON: {{"aprobada": true|false, "problemas": ["instrucción concreta de corrección, citando el fragmento"], "puntaje_voz": 1-10}}
-Aprueba solo si no hay datos sin respaldo, no hay errores de ortografía o redacción torpe, y el puntaje de voz es 8 o más."""
+Aprueba solo si no hay datos sin respaldo, no hay errores de ortografía/desvíos de tema ni frases como "Mi lectura es", tiene analogías/ejemplos claros y el puntaje de voz es 8 o más."""
     txt, _ = claude(prompt, model="rapido", max_tokens=1500, temperature=_temp("editor", 0.2))
     r = as_json(txt)
     links = re.findall(r"\]\((\S+?)\)", cuerpo)
@@ -233,7 +275,7 @@ Entrega la columna completa corregida, solo el cuerpo en markdown."""
 
 # ------------------------------------------------------------------ 6b. Corrector final (ortografía + estilo)
 SISTEMA_CORRECTOR = """Eres el corrector de estilo y ortografía final del blog de Brando Cantillo (norma RAE, español de Colombia).
-Tu trabajo es quirúrgico: dejar el texto 100 % limpio de errores ortográficos, de puntuación y de redacción torpe, conservando la voz directa en primera persona de Brando, todos los datos verificados y todos los enlaces markdown intactos."""
+Tu trabajo es quirúrgico: dejar el texto 100 % limpio de errores ortográficos, de puntuación y de redacción torpe, conservando la voz directa de experto de Brando, sus analogías claras, todos los datos verificados y todos los enlaces markdown intactos."""
 
 def corrector(cuerpo, permitir_h1=False):
     """Pasada final obligatoria a baja temperatura para eliminar errores de ortografía, tildes y redacción torpe."""
@@ -243,8 +285,8 @@ def corrector(cuerpo, permitir_h1=False):
 Reglas estrictas:
 1. ORTOGRAFÍA Y TILDES: corrige absolutamente todos los errores ortográficos, palabras mal escritas, tildes faltantes o mal puestas (incluidas diacríticas como él/el, tú/tu, mí/mi, sí/si, más/mas, aún/aun, qué/que, cómo/como, por qué/porque, y pasados como habló, decidió, funcionó, ganó), artículos faltantes y errores de concordancia de género/número.
 2. TRATO Y PUNTUACIÓN: mantén trato consistente de tú en todo el texto (corrige cualquier mezcla de tú/usted como "escoge... le duela" → "te duela"), corrige comas mal puestas (nunca coma entre sujeto y verbo), asegura los signos de apertura ¿ y ¡ en toda pregunta o exclamación, y elimina espacios dobles o saltos rotos.
-3. ESTILO Y FLUIDEZ: reescribe únicamente las frases que suenen torpes, repetitivas, artificiales o traducidas del inglés para que suenen naturales, directas y ágiles en español de Colombia. Quita cualquier muletilla típica de IA ("es crucial", "cabe destacar", "sin lugar a dudas", "en un mundo cada vez más", "navegar el panorama", "juega un papel clave").
-4. INTEGRIDAD: conserva EXACTAMENTE todos los enlaces markdown [texto](url) con sus URLs intactas (no borres ni modifiques ninguna URL), conserva las citas '> ', los datos/cifras y la extensión aproximada del texto. No inventes información nueva.
+3. ESTILO DE EXPERTO Y FLUIDEZ: reescribe únicamente las frases que suenen torpes, repetitivas, artificiales o traducidas del inglés para que suenen naturales, directas y fáciles de entender en español de Colombia. Elimina cualquier muletilla de IA ("es crucial", "cabe destacar", "sin lugar a dudas", "en un mundo cada vez más", "navegar el panorama", "juega un papel clave") y elimina muletillas de autor como "Mi lectura es…", "Mi lectura:", "Mi apuesta es…", "En mi opinión", "Desde mi punto de vista" convirtiéndolas en afirmaciones directas.
+4. INTEGRIDAD: conserva EXACTAMENTE todos los enlaces markdown [texto](url) con sus URLs intactas (no borres ni modifiques ninguna URL), conserva las citas '> ', las analogías, los datos/cifras y la extensión aproximada del texto. No inventes información nueva.
 5. FORMATO: {regla_h1} Sin emojis, sin comentarios tuyos antes ni después.
 
 Entrega SOLO el texto final corregido en markdown:

@@ -1,11 +1,12 @@
 {
-  "_nota": "Esquema híbrido: DeepSeek (rapido) para curaduría, investigación, SEO, editor, redes y virales; Claude Sonnet (escritor) para redactar y pulir columnas y guiones.",
+  "_nota": "Esquema híbrido: DeepSeek (rapido) para curaduría, investigación, SEO, editor, redes y virales; Claude Sonnet 5.5 vía OpenRouter (escritor) para redactar y pulir columnas y guiones.",
   "proveedor": "hibrido",
   "api_url": "https://api.deepseek.com/chat/completions",
+  "openrouter_url": "https://openrouter.ai/api/v1/chat/completions",
   "anthropic_url": "https://api.anthropic.com/v1/messages",
   "modelos": {
     "rapido": "deepseek-chat",
-    "escritor": "claude-sonnet-5-5"
+    "escritor": "anthropic/claude-sonnet-5.5"
   },
   "temperatura_defecto": 0.4,
   "temperaturas": {

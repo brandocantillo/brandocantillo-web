@@ -11,7 +11,7 @@ DATA = ROOT / "data"; DATA.mkdir(exist_ok=True)
 STATE_FILE = DATA / "state.json"
 
 def env(k, required=True):
-    v = os.environ.get(k, "")
+    v = os.environ.get(k, "").strip()
     if required and not v: raise SystemExit(f"Falta la variable de entorno {k}. Revisa el README, paso 'Secretos'.")
     return v
 
@@ -102,13 +102,60 @@ def _investigar_web(prompt, max_busquedas):
                 fuentes.append(item)
     return fuentes[:20]
 
-# ------------------------------------------------------------------ LLMs híbridos (DeepSeek + Claude / Anthropic)
+# ------------------------------------------------------------------ LLMs híbridos (DeepSeek + OpenRouter / Claude)
 COSTO = {"in": 0, "out": 0, "searches": 0}
 DEEPSEEK_URL = CFG.get("api_url", "https://api.deepseek.com/chat/completions")
+OPENROUTER_URL = CFG.get("openrouter_url", "https://openrouter.ai/api/v1/chat/completions")
 ANTHROPIC_URL = CFG.get("anthropic_url", "https://api.anthropic.com/v1/messages")
 
 def _resolver_modelo(model):
     return str(CFG.get("modelos", {}).get(model, model))
+
+def _llamar_openrouter(prompt, system="", model="escritor", max_tokens=2000, temperature=None, retries=3):
+    """Llama a OpenRouter (acceso a Claude Sonnet, Gemini, GPT, etc. con una sola API key)."""
+    modelo = _resolver_modelo(model)
+    sin_temp = "reasoner" in modelo or "claude-sonnet-5" in modelo or "claude-opus-5" in modelo or "claude-haiku-5" in modelo
+    msgs = []
+    if system:
+        msgs.append({"role": "system", "content": system})
+    msgs.append({"role": "user", "content": prompt})
+    body = {"model": modelo, "messages": msgs, "max_tokens": min(max(int(max_tokens) * 2, 4000), 16384)}
+    if not sin_temp:
+        body["temperature"] = CFG.get("temperatura_defecto", 0.4) if temperature is None else temperature
+    headers = {
+        "Authorization": f"Bearer {env('OPENROUTER_API_KEY')}",
+        "Content-Type": "application/json",
+        "HTTP-Referer": SITE.get("url", "https://brandocantillo.com"),
+        "X-Title": "Redaccion Brando Cantillo",
+    }
+    res = {}
+    for i in range(retries):
+        try:
+            res = json.loads(http(OPENROUTER_URL, json.dumps(body).encode("utf-8"), headers, timeout=400))
+        except urllib.error.HTTPError as e:
+            msg = e.read().decode(errors="ignore")[:500]
+            if e.code in (429, 500, 502, 503, 529) and i < retries - 1:
+                log(f"OpenRouter {e.code}, reintento…"); time.sleep(10 * (i + 1)); continue
+            raise RuntimeError(f"OpenRouter API {e.code}: {msg}")
+        except (urllib.error.URLError, TimeoutError) as e:
+            if i < retries - 1:
+                log(f"OpenRouter red ({e}), reintento…"); time.sleep(8 * (i + 1)); continue
+            raise RuntimeError(f"OpenRouter red: {e}")
+        if "error" in res and not res.get("choices"):
+            raise RuntimeError(f"OpenRouter error: {str(res['error'])[:400]}")
+        u = res.get("usage", {})
+        COSTO["in"] += u.get("prompt_tokens", 0); COSTO["out"] += u.get("completion_tokens", 0)
+        choice = (res.get("choices") or [{}])[0]
+        out = (choice.get("message", {}).get("content") or "").strip()
+        finish = choice.get("finish_reason")
+        if out and finish != "length":
+            return out, []
+        if out and i == retries - 1:
+            return out, []
+        log(f"OpenRouter respuesta vacía o cortada (modelo={modelo}, finish_reason={finish}), reintento {i + 1}/{retries}")
+        body["max_tokens"] = min(body["max_tokens"] * 2, 16384)
+        time.sleep(3)
+    raise RuntimeError(f"OpenRouter no devolvió texto tras {retries} intentos.")
 
 def _llamar_anthropic(prompt, system="", model="escritor", max_tokens=2000, retries=3):
     """Llama a la API de Anthropic (Claude). Usa prompt caching en `system` para ahorrar tokens."""
@@ -153,7 +200,7 @@ def _llamar_anthropic(prompt, system="", model="escritor", max_tokens=2000, retr
 
 def _llamar_deepseek(prompt, system="", model="rapido", max_tokens=2000, temperature=None, retries=3):
     modelo = _resolver_modelo(model)
-    if modelo.startswith("claude"):
+    if modelo.startswith("claude") or "/" in modelo:
         modelo = "deepseek-chat"
     es_reasoner = "reasoner" in modelo
     limite = 16000 if es_reasoner else 8192
@@ -207,7 +254,13 @@ def claude(prompt, system="", model="rapido", max_tokens=2000, web_search=0, tem
                       f"RESULTADOS DE BÚSQUEDA WEB EN TIEMPO REAL (prioriza y cita SOLO URLs reales de esta lista "
                       f"o de las pistas del tema; nunca inventes URLs ni cifras que no aparezcan aquí):\n{listado}")
     modelo = _resolver_modelo(model)
-    if modelo.startswith("claude"):
+    if "/" in modelo:
+        if env("OPENROUTER_API_KEY", required=False):
+            out, _ = _llamar_openrouter(prompt, system=system, model=modelo, max_tokens=max_tokens,
+                                        temperature=temperature, retries=retries)
+            return out, [{"url": f["url"], "title": f["title"]} for f in fuentes]
+        log("Falta OPENROUTER_API_KEY; usando respaldo deepseek-chat.")
+    elif modelo.startswith("claude"):
         if env("ANTHROPIC_API_KEY", required=False):
             out, _ = _llamar_anthropic(prompt, system=system, model=modelo, max_tokens=max_tokens, retries=retries)
             return out, [{"url": f["url"], "title": f["title"]} for f in fuentes]

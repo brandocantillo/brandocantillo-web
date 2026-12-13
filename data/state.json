@@ -1,5 +1,5 @@
 {
- "offset": 851881680,
+ "offset": 851881683,
  "proposal": {
   "temas": [
    {
@@ -65,7 +65,22 @@
   ],
   "ts": 1797163169.5688663
  },
- "pending": null,
+ "pending": {
+  "topic": {
+   "categoria": "comunicacion-politica",
+   "tipo_seo": "newsjacking",
+   "titulo": "IA, redes y elecciones: qué enseñan las campañas que ya usan inteligencia artificial en su publicidad",
+   "angulo": "La pauta con IA ya es realidad en campañas y las autoridades empiezan a regularla; en Colombia conviene anticiparse con transparencia.",
+   "por_que_hoy": "Estados de EE. UU. prueban nuevas leyes frente a anuncios de campaña generados con IA y crece la discusión sobre etiquetado.",
+   "keyword": "comunicación política",
+   "fuentes": [
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZE8xdXJwa0Foa01fTi04Vng4a19zRE9QLUx3WlFhTGlxNU5uV2lZTXcwTmtOOTRGN0UwMUNkOW5lT29wZDdMS3lFNy1wenZHV2FCZWZfSk85OXVvOF83MFA5bG1vOWlrWlQ0cndtS2JURlM5SUl5aEVlT1VLdmtiaWJITzJSY2g5azM3MzkzR0pQbTBxU3k4?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM0hQVU4ycE9jVExBRGRrcU43U284Mnc2MmxXdFZiZWFfNkZlc3ltMFNDQ0NRRVhkal9sdnNIcFU3SWF5cXAzSHB2emd3VDZQZ2laYTZ0TU5LanQzRUFleFpWVU8zLXJPX2xyNld0dXZhWGU3WnM5eWFuUm9sZ3Z4cmRlUUZuVS1D0gGOAUFVX3lxTE00c0ZLVGVYNHl3NXFJRW5GVkNSSUpoQ0FOQ3pnbkxwb1ZIcXAyaFR5VXF5bzNkS1pDRUpwa2RPQWwxaHFnanoyVGZXeERNeXZ2VWpidWVwcE1WSUEzWEt5U2ppRGFfbllkN0wtTDdoZ0NaZ28xQWd1Si16UVRZU1d0Q2E5OVNEbWprSHlPdUE?oc=5"
+   ]
+  },
+  "stage": "error",
+  "note": ""
+ },
  "history": [
   "De Samuel García a Mariana Rodríguez: qué enseña el último capítulo de los políticos influencers",
   "Nuevas modalidades de robo de WhatsApp en Colombia y cómo blindar tu cuenta en 2026",

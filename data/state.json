@@ -1,71 +1,148 @@
 {
- "offset": 851881689,
+ "offset": 851881691,
  "proposal": {
   "temas": [
    {
     "categoria": "marketing-politico",
     "tipo_seo": "newsjacking",
-    "titulo": "Coalición de centroizquierda para 2027: qué debe hacer tu campaña en redes antes de sumarse",
-    "angulo": "Antes de anunciar una coalición, define quién controla el mensaje digital, cómo se reparten las cuentas y qué pasa con los seguidores de cada partido: la alianza se gana o se pierde en la primera semana de contenido compartido.",
-    "por_que_hoy": "El Pacto Histórico, En Marcha, La Fuerza e Imparables anunciaron coalición para las elecciones de 2027 y 2030, con peleas internas incluidas; los candidatos y equipos buscan cómo articular redes y mensaje.",
+    "titulo": "Coalición de centroizquierda para 2027: cómo se comunica una alianza sin perder tu marca",
+    "angulo": "Una coalición gana en redes cuando cada partido conserva su voz y comparte un solo mensaje de territorio; el error es publicar el mismo comunicado desde cinco cuentas.",
+    "por_que_hoy": "Petro, Claudia López, Cristo y Barreras anunciaron coalición de centroizquierda para 2027 y 2030, y el Pacto Histórico discute internamente las alianzas.",
     "keyword": "estrategia digital para campañas políticas",
     "fuentes": [
-     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOV1BpTXlQOHhRZVNKR2hndzdST0phUDQ2RHFBZ1ZWeEstUEFwbmFBREZRejJ4SUZJa2liUmU5azM5aW5rcW9ZMVAzU1hEV18zNExHNUtnN3RXN0k4OFdCd1ExenEyNExnRDZXVnJ5UlpPVERmUm5TQVFiNGtPVEF5OTJ2M1p6TmlpTUpMbjBwOVpiUkNodlVIX29qTkRKZ3VVQnRseUN0ZlAyVnFuVGUtNkJiNUd4dmc4dG50VmhDRlJManRrUzdDMzJzY0V0dmRDLWFtdkdmVTNSU3Ax0gHqAUFVX3lxTFBQRnQtd0lBa2QzM0FsWkRSdGFTbGhzRnNCR2piV1BKLUVZclFFaENoaXhTYUphUXdCTXVGcmlMa25NUC1aX1BqVkM5cGVtRHdDanpzWDdwTkQxZXN4LXppdkkyZXlqejF2Q0JGbEs5amcwM0MxTmlTb1RPWVVqWGxwN0YtS2hMMWxOeEQ1RXJjTWRkcUNSTEVtOVoyY1I0OGptTzJiQzA4cWp0N1FiT3Y3NFg5R3MtX1FaVGpGSGlIYzJmNHd5MUVreTdZVWJfdFNfbjJSQ2duZFkxOXhxSGNQb0VaVFlSU1hpZw?oc=5",
+     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYmwyM3dxRWdHblBBTk5rcmdkUThsaWtncks3UGxhOW1PbGRFWXRsMDhfVVFEZ2kyc25uQng1SWhiLVBoUTMteHh5ZWtEYlN5LWstdXFzdkg1SDU2RjVfNThnMS1hMkk3TUdjNW0tYkpoTTVraDlGUDkxcVJfTjc2SWM3allGQS1uR1F6MmJlaGxJNEhYWVRiQ3VjYjhqWFFGZjkxTHNoY3Y2VHYzNU51Z2wxVTctR2xVR0RUb1ZtSGx4RGVqNTZ6T2RIT290WlUtMjVEbkVTZWdUNGvSAeABQVVfeXFMTm9TT2ZnUE1zVVNTMFZENnBDX3FhT3NyTWdJRW5jeWQtaTdPLTZNUE5jcktRdGxtMGFjTGhwZW11WndmSlQ2VGRNSElqOXF2dlFqN1RTTFpfMktUc2d6Nm1iR1MtUTBQMXJVZ2pQamllcWxYWmpoZFIyYWhRdDRCTWpMbm9jQ2JSVUJlekRmaXlGdF9kNXg2S2ZXMHNYMlJSdTltbFI5aWlkd0RacHlYTVFmcWhOVG9DdmNaVEFTdFRUVFk3djRQMEVQOWVSSjQ1dldHZGtkTFVBMzBRaS01YXY?oc=5",
      "https://news.google.com/rss/articles/CBMikgJBVV95cUxPdUhaUXYxMHRZN2lIYm9iLUtNWkxEQzRtNHBGTnFySjh0T1NPNUdHQUJwbFVrc19pbmlBZ2RNUHRpSGZVODRlTXBhSTJXRUNOMG1vbmZCbDJEUmxYekNsS3luODVDeWQtZ0hQT3BfUGR3bjNKUVZDQ0l0a3RIZGNNeUp3bFVnY0lBMEx1OWdzdEN1eXhzTDRqaUI0RnRtS2NoYUxOUVl0a3dTQUQwZmJHRG9Ka3Exc2dINEdSTko5dTNaNFl6TjY4Y3AxRXctOHBMWDJYcXQwd2tMOHNHNUVhZ0pvNVQ3SzM3OXNrdkhJMmhMNV9XZ3BEWHlBM2Zma0o4N2NIVW1Ob085QnQ3aUlRbDl30gGmAkFVX3lxTFBaZkFWcm5fVGtpV0toaUg2MHlDR0tKSFJnSUFfVF94RnYzMVFPREZ0aElIa2dmMGZFZVpCd2drQVh3WWF4aTc3VmhUdkZHaUhYSDFBdk1NSTNYVjJicEVRZ0J1aUZ6ZlV3N0tjZEpwVmlBcXM2ak45clFVMGhIV01Ibm1MUzhINUxtUlA5NmZBUG1kSE13Rl9pVWFxdk5fdWQ0cFZ3ZXJOYTZHS0hxcE5jZ0RTRUdQZnB1empDek1LVzJwS29XWERmcHluZHpIOGNacF9CeWpwSGJNX1lZNmlnZmdVaXp6aVYwT0lsMTQxU2NJOHFGSENUYl83QWtxWUFVQ0dQaDNPTlg0Uks0dHZnNy1NNWsxY3RFSGUxNWZQR0ZDbVVrUQ?oc=5"
     ]
    },
    {
     "categoria": "marketing-politico",
-    "tipo_seo": "newsjacking",
-    "titulo": "Anuncios políticos que Facebook “no permite” llegaron a 1,5 millones en España: la lección para tu campaña",
-    "angulo": "Si tu campaña pauta fuera de las reglas de la plataforma, el alcance puede ser enorme y el riesgo también: aprende a auditar tus anuncios, documentar cada creativo y tener un plan B orgánico antes de que la plataforma te apague la cuenta.",
-    "por_que_hoy": "Maldita.es reveló que anuncios políticos que Facebook “no permite” alcanzaron a más de 1,5 millones de personas en España en las semanas previas a las elecciones del 29-N.",
+    "tipo_seo": "evergreen",
+    "titulo": "Cómo hacer una campaña al concejo o la alcaldía en 2027: plan digital de 90 días",
+    "angulo": "Un plan de 90 días que reparte contenido, pauta y territorio por semana, con métricas que sí anticipan votos y no solo alcance.",
+    "por_que_hoy": "La Registraduría confirmó el calendario electoral de 2027 y ya se mueve el sonajero de alcaldías y gobernaciones en Bogotá, Medellín y Cali.",
     "keyword": "marketing político digital",
     "fuentes": [
-     "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT2lRenA3V1BuaEFiR1hBMEoyTnozS01pRmZ1Snc0VXBuVm4teXMzMVh5NzBiX2FBUkhIWTNra0dLSDBZZ2JIclA3dVFJMjJXSDhFc2p0Qnd4M1dERHEyZ2d4TmExZk5vOGsySVIyczBQWWNRUEZERENTUUJQbzJwWlFidw?oc=5",
-     "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLU5BWkFxMGJIVTlMUGFLb1hUX0JMSEh4X1ZFYlcxZV8xRnpYXzNCSzlFU2ZmNXdlSXh4MmN5NXJCa0Y1eDFWb0hQbFdtX25kdjBhYXhybk0tYXFLMkFWZHBiOEdfMDBuN19TTXpvOGdzQTFKNDJNOGZyRXowQWp0dW1mZmotZVdEcFE?oc=5"
-    ]
-   },
-   {
-    "categoria": "marketing-politico",
-    "tipo_seo": "evergreen",
-    "titulo": "Cómo hacer una campaña al concejo o la alcaldía en 2027: guía digital paso a paso",
-    "angulo": "Un plan de 90 días que conecta territorio y redes: diagnóstico, mensaje, cuentas por vereda o barrio, calendario de contenido, pauta mínima y métricas para saber si la estrategia digital se está convirtiendo en votos.",
-    "por_que_hoy": "La Registraduría fijó el calendario electoral para las territoriales de 2027 y en Bogotá, Medellín y Cali ya se mueven los sonajeros: crece la búsqueda de cómo armar campaña desde cero.",
-    "keyword": "estrategia digital para campañas políticas",
-    "fuentes": [
-     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZUlWYWZxUWh3V3dHT0M0MldzM3ZCRXEzWlBSRjQyUEMxUjhXWjc4WUNhQ3N3UllPaTJldlNvN19kckFLQks2YV94M084ZlZpcm9pOXhySWxlUEZ4eURiSVlmTTR1NWxQWWVwcmxXVEJlYlVmYlAwSUpMSEo4bHIxRlgxc203Y2hTYm9qd29iaTdVTUNZcU40UkN3VE9nMlE1blBNaVlVdUwwT0VOY2c?oc=5",
-     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUFJydTJyLVVMWnlCRi1mS0wza2wyQ0EwakNiUlRKQUNqWUNtME1GMzNjNzJGVEd3MFY5REp2a0dSMHZyZU5DYUVRUHUwY2ZtZnFLUlZ5WFVVbWN5ellmQWJsb2JiaUk2bkMwbTlCSG1KeDUyVlhETlB6c24zMUZjaFJvX0V3LW5QU0hBbWs5SzBKUjZBSGJDcTVBRy1qcnA5RldxRmZsaGlfd0xwSFdtY1ZVUmpTakkySm5RUEpjb3l0d9IB1gFBVV95cUxQbFB3WVBJdllBVi1LNzVuMmNNTTNzUXhYbHJBT2VMRVJZR0lMRC1ob0dHcDJPckxBdlY1N29mQm5fZVEwTkg5bWJZb0xWbDctUDJSQzFsZlVKRUJpcXJnVXlWcG1wOUtRYUVtRk13TGhTZVdPRXZUWTBDREllb2FFdTdiQmpUODFVclotME5iQ1kycFRCM1N3NHBtQTRKTEllZE5NWFhzajFmQzQ2MXotWGMwdXpZMnIzcDJkZmJZZ1Q3cnlnUVF2T1lLQ1hCSGF3RzhBeUdn?oc=5"
+     "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeUJ1Y01aZHgtbXJiY1psV2x0ZHl4ZlQyY3BmeE1VVWlXdXdXMThTeHhtZnZQMjFBZzN1b2I2ZDZManozYW4yNHozZWtuZGE0Z2IzS28yTmNwTzZzSFdDOWNYMmZnYWhpMGFoT0dsdEo2a1BjYXgtcVVHQ0duclhOOXRfMk9wdU9ZOWNuWGE0VlgzUGtCdUhlQkU3Q25SUkZZbmU3VHNoRGlsdUg4OU5EaWZMNUtJdFJLVFIxS2R2ckNZeF9V0gHYAUFVX3lxTE5mUkxhZTg4azJqci1zdFVva0lTaUFrZWlUM1EwWmRpMzg3aGJBcmhZR1RXNFV5a21JSTRkV2FYMHh2YjlKSU1VSXJtRmYtdXgyMjg2Vy1xWkxhdnh5RUpOYXRTOUZ2Z29sWTRpeGlDQUF3ZXRfRm5mS2t2T2Q3a2dPajNXZTZuMnJGRW9HNl9qcWlVZUwtbGVLWm1BTlhualNYanY1bF92S0hMcDlOaVE4Nkh3d0E5cmROSEJXVHQ2WWNjNmxvbGpYVmtUR0RzM1FjaGNZbzMyTQ?oc=5",
+     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYV9tS21JODF6WEFkSzMzZ09hTHVfQkp3MWM2NDVHQUhDdzkteFRhSm83dlM2SnRVNWFqZ3VPck5fWDlESjhXY3lISGFGejkwckRpRzVQZDhLalVpQWJlLWJYRG1FSVg1RE9vRFRKeHZmVE9LNF9Nb0NMLTRraXVUQ0VVNldxS3U0US1RMEphdFRRNFhxYlB2TGVEQ2h0RWtENTNvdWNzeU42UHFaVUJKbXNOSEx6QlVad1R4QURHRWszc2w0bTF1c3BSbjBxRWRwWVlZaHVXQVUxZ2PSAeABQVVfeXFMTWJjN01hRXpXcExQRTBwdmZOWURvTnNDMGF6QnhKQlJiekMtbnZKb1JpVUxmTXdzLXZvZm1lSFBqTjBkTnlhc3BvNGpMWkg3UGc1VUZxT0NvWUNXYkp3TGx0OV9MaGN4cV9NNGlvR1k0TU9mbnJSb1hiSExGeUlYSkFyRTJmdC1DOEFVMFpZTm1SRlhfVWtvOEhxbzlIMGJtd3dLUnJ4blpSU2kyZkRiTHUxdFdrbzdFdlBTYTVMZmFOeGNiWER2VTNYM2k1ZUg3NHBlOHJ4b1lSWjdvbXNFdC0?oc=5"
     ]
    },
    {
     "categoria": "marketing-politico",
     "tipo_seo": "newsjacking",
-    "titulo": "PP y Vox presumen de su estrategia de IA y redes tras el 29N: qué copiar y qué no en tu campaña",
-    "angulo": "La derecha española convirtió la IA y las redes en relato de victoria mientras la Moncloa guarda silencio: la lección no es la herramienta, sino la narrativa de campaña que se construye con datos y contenido propio.",
-    "por_que_hoy": "Tras las elecciones del 29-N en España, PP y Vox presumen de su estrategia de IA y redes sociales mientras la Moncloa guarda silencio; el debate sobre IA en campañas está en su punto más alto.",
-    "keyword": "marketing político digital",
+    "titulo": "Atentado contra De la Espriella: qué debe hacer una campaña cuando la seguridad entra al feed",
+    "angulo": "Cuando un hecho de violencia toca al candidato, la comunicación digital pasa a modo protocolo: silencio selectivo, una sola voz y cero especulación en redes.",
+    "por_que_hoy": "Se reportan dos muertos en un atentado dirigido al presidente de Colombia, Abelardo de la Espriella, y crece la conversación sobre seguridad en campaña.",
+    "keyword": "redes sociales para candidatos",
     "fuentes": [
-     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM0hQVU4ycE9jVExBRGRrcU43U284Mnc2MmxXdFZiZWFfNkZlc3ltMFNDQ0NRRVhkal9sdnNIcFU3SWF5cXAzSHB2emd3VDZQZ2laYTZ0TU5LanQzRUFleFpWVU8zLXJPX2xyNld0dXZhWGU3WnM5eWFuUm9sZ3Z4cmRlUUZuVS1D0gGOAUFVX3lxTE00c0ZLVGVYNHl3NXFJRW5GVkNSSUpoQ0FOQ3pnbkxwb1ZIcXAyaFR5VXF5bzNkS1pDRUpwa2RPQWwxaHFnanoyVGZXeERNeXZ2VWpidWVwcE1WSUEzWEt5U2ppRGFfbllkN0wtTDdoZ0NaZ28xQWd1Si16UVRZU1d0Q2E5OVNEbWprSHlPdUE?oc=5",
-     "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNLXA4dWlVMU1fSXVWa1hwWlFjQ0hGMHRNUGlZaGZ5TjF4bTJkRUxqaHF2dEZvR0Vib2FIMlhiRVlMbno0TnI1NWRpVzBJRnQ0WGRFNmlpVDB0ZlUyTGRCQzNuYnhxb2JfWUVDYjFuV01sUVpxNi1iVXpITm1pUTZTVVJYamRadEZpemlPYjZPenlmemtzNGkwU1ZLbUVaaUtaWHR4c29jWVhETUd4eFozT2dDQ0Y1TTFiZWRpMGNaRGhrc1h2azQ2enN0YjJRenIyYWN5Um5QSzNycm5vTDBtLXNHOWR6WmpHX25CNDM4TVNmZmNZSjI00gH8AUFVX3lxTE1SWV9hWklhMzNVUURfQXpvZ3RwSGNRaWtvTHByZUVyZjBFaVVvX2g0dXowZTVvLXEyTy1CWUtyZnNucHE5bzI0U2NDSWZFOWhkc1lwaTJKTHpLNGVkM3ByeXRSVGpEVk94MV9SdmlDOXBSb3dIakRZUDNuUTl5OFIwbU1RalNkUnhRZXJ5TTFKSWRvSmEtOXNKaVMwSHQwUWxhNlJVeGxsVE16N2dRY29XYU0yNkxnNE8wMDdSblpOaThsckFzUS1mVnk4RDNfaGlQRnR6T0Z5bzBoRnB2anViRVZPUVZ3VnJYWTVGZW9renFvM2JZYlBNWGx5OA?oc=5"
+     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUlgwbHpnbkJLNmVCZHo4dVdiTDY2bUktWUdudjh3VnpGTUdLcjdyNGJnSUhmTGNoWkp4UEhTZTE2RzBXQkFjbmhlV1gzLVJrVm92NWRDckFld09nX21GRXNlbjIzNUFZQ2M3azZuZEJVd0dCa2NDVzhISkE5UUZ3blBnSjZGZEVyWEthTVlHeC12SDhodUpZZUFuY19oWVZXbmhmZEJlWlFqSU81U2hqd0hEYXdmSGx1d3NBMTU4UUx3OFpPUTh3V0RZUWNHSEFnNUFUU3h1X3lNYk5DX0hvbFZBbw?oc=5",
+     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQ2JyMzlKeVFzQ0swcUtidS1WLU1uS2xiVjVXaGxiaWhyQ09kTDRNZm9HNEtLUmdkV3FUaVFnZjVrMFpDTnRGSUpLX2s4bmlXUzBBZHhkbTF0bzBDNXJ6U1h5Ulc1QkRub2pnNHVfR2ExZEtFWVk2cmNPcEtZZmFGdml1aW5IMnZZZUZmcVpMR2g1eGNtX3dRSG1Qa2pRWFFWUmVyWV9kMEVTdXQ3T1JjQTNJTFZ4cG43Z3dkYnJseFplTTRRcjBaVENIekVfamVGMFUxN2JkOTVISTZ2MC1nSmZGYw?oc=5"
+    ]
+   },
+   {
+    "categoria": "comunicacion-politica",
+    "tipo_seo": "newsjacking",
+    "titulo": "Regalos de China y regalos de Petro: cómo comunicar una crisis diplomática en redes",
+    "angulo": "En una crisis diplomática, el comunicado ya no basta: la versión oficial compite con capturas, videos y tuits, y quien no publica primero, pierde el marco.",
+    "por_que_hoy": "El Gobierno formuló protesta a China por los regalos entregados a través de Petro en Pereira, y la Embajada china respondió con una carta pública.",
+    "keyword": "comunicación política",
+    "fuentes": [
+     "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc09mOUQ4X2FqV1FwZ0gtX0llRGVoWkNvMElvanBELUhDd3M4alphMjV1b2xBYkppMDlJVEozT1h3NUFiaTV5bjd3dXZUanN1SzVJUk5Fb0sxQWE3Q25pSFRnTnBEOTJsQTZXVGQzcG1oX2lNTkxLUXFMMVFqTDhUUFZucEtfUHo5SVIzODEwa3pqRHZnYjMxM2VR0gGfAUFVX3lxTE1naWVzS0ZMSEJuc0FUalVQVWVVclNIanlLdXBFT01sb1JVVEREeUFVZTFDUThxOTFLWTVuZWQ0TFZ5SjZnTEo5dTFYXzhOb0o3NnpMVlJfY3l1aHFTZTFyT2Jwd3VrVzFjeU5fWUNIQlU2SEdGR01hbVRIVzhScWtoUklic1FMYWdtUW12cG1Tc1llZERKaU5OalpWbWNrZw?oc=5",
+     "https://news.google.com/rss/articles/CBMiggJBVV95cUxNYmZBVUlhSW5OYnJONnd5R3Z0dUFTWDRuRVlhMVQ0Nl80MnE0QU10SHRudUdpSnhqYi1FS3drbHVaMHowSDVKaFV0Q0tkdmxyenBIdTVKcmVzdmlUdTVlMGJnS01lOS1LLWZZQThmbW5kbGMzUnZaV1dXd0lSUWpKZXhTbDlSMTdpZ2ZzQVJDSC0ySVpmM3FmWlE2UDZPek5sejhmLWRpMHQxTi1hNzlINlJQSUYyNFRBWkNjY2g1TFZkS21jRnJXUFpfd0VicjRfSFRETklIelpZX0ktR2FlNktHbE85TndRUWFZRlMwUjgyWXAtc09wb0x3WUFkRnZUQXfSAYcCQVVfeXFMTVBMT21nbHBtNC00ZFBzZ05VOENJQi1UcWk4bUZna1VFbDdNTWE1TFVNMFQ5Vl9RR29BNVZLMWFIZUpBRmpfbnFMa212Uktvek5qd3kwLWE0UlBNalpyY29PZXRnanNzT1Y1Nnk0bjFsNFlaT3FheUNONzQ1MXcxa3JMcFRPTVVjWHBTcGszS0ZWMEVtaGNXakpDM2ZuRUFHWUZ5a2RnSnJBSFc2cDNEajBkZWktWkNIbFA1aEwyejFqLWRGbTdWOHdOb2U2M2JERWxjenM4V1lxRE9Ea0tGd3JxRXlGeFYxdU55RzRHWmVRbTFIQW1QMGx4bzA5N0JnazFJUlpZM0E?oc=5"
     ]
    },
    {
     "categoria": "marketing-politico",
     "tipo_seo": "evergreen",
-    "titulo": "Estratega digital y político: qué hace, cuánto cuesta y cómo elegirlo para tu campaña en 2027",
-    "angulo": "Guía práctica para candidatos y equipos: qué entregables debe tener un estratega digital y político, cómo se diferencia de un community manager, qué preguntas hacerle antes de contratarlo y cómo medir su trabajo en votos y no en likes.",
-    "por_que_hoy": "Con el calendario electoral de 2027 ya fijado y las coaliciones en marcha, crece la búsqueda de “estratega político en Colombia” y “estratega digital y político” por parte de candidatos que arrancan equipos.",
+    "titulo": "Estratega digital y político en 2027: qué hace, cuánto cuesta y cómo elegirlo",
+    "angulo": "Guía práctica para candidatos que buscan estratega: qué entregables exigir, cómo evaluar su experiencia en territorio y qué preguntas hacer antes de firmar.",
+    "por_que_hoy": "Crece la búsqueda de estrategas políticos para 2027 y medios ya destacan perfiles como el de Carlos Suárez; los candidatos buscan a quién contratar.",
     "keyword": "estratega digital y político",
     "fuentes": [
      "https://news.google.com/rss/articles/CBMingFBVV95cUxPcUVoeGlZQ3pieWxLc2dTTVBjZE54aTRKZW5VT0VFY0ZtcnNxOEpkTTBiSVVnUWZBSkVkdG93Ti12WURycTlFNHpfSk54MG1mVWVrZV92SnRLUmJSUkh3a0NicEhPWVJuT3NTWjVMLUlNNG1CbGQ0WVFlQUVIVEpBNWRSeVZxZUlZQ3JNVXQxS0RTTUFvdDlsMXZhekk5Z9IBqAFBVV95cUxNUUd3NjFMbW0tM1BOeHpZeVdWeXcyY0VXd0x1SFNIcFJGbDZNWk1IRHlPd2dSc2h3alN3WmRhZzN5S0RkT0JOQW55eC1kNGRsbTdGZFBHQkFQZDQzR2tVT0dQNmxJSldyNjgzeG5PejhTNUV2OTNtMFMyOVh1cnZ4YnpwdUVtLWMxcTF0UXU2X0FUX2hnUjZ1aFdwZGZiTWdPMUFJay0td3M?oc=5",
-     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZUlWYWZxUWh3V3dHT0M0MldzM3ZCRXEzWlBSRjQyUEMxUjhXWjc4WUNhQ3N3UllPaTJldlNvN19kckFLQks2YV94M084ZlZpcm9pOXhySWxlUEZ4eURiSVlmTTR1NWxQWWVwcmxXVEJlYlVmYlAwSUpMSEo4bHIxRlgxc203Y2hTYm9qd29iaTdVTUNZcU40UkN3VE9nMlE1blBNaVlVdUwwT0VOY2c?oc=5"
+     "https://news.google.com/rss/articles/CBMiO0FVX3lxTE00MENiNWw0RU1TWnBTWWs3ZnpOaV9ua0NmQy1qYXJfanA3Q0hzdU5xVGxwMjc3MVpaQ3R3?oc=5"
     ]
    }
   ],
-  "ts": 1797251474.8222902
+  "ts": 1797337260.3725214
  },
- "pending": null,
+ "pending": {
+  "topic": {
+   "categoria": "comunicacion-politica",
+   "tipo_seo": "newsjacking",
+   "titulo": "Regalos de China y regalos de Petro: cómo comunicar una crisis diplomática en redes",
+   "angulo": "En una crisis diplomática, el comunicado ya no basta: la versión oficial compite con capturas, videos y tuits, y quien no publica primero, pierde el marco.",
+   "por_que_hoy": "El Gobierno formuló protesta a China por los regalos entregados a través de Petro en Pereira, y la Embajada china respondió con una carta pública.",
+   "keyword": "comunicación política",
+   "fuentes": [
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc09mOUQ4X2FqV1FwZ0gtX0llRGVoWkNvMElvanBELUhDd3M4alphMjV1b2xBYkppMDlJVEozT1h3NUFiaTV5bjd3dXZUanN1SzVJUk5Fb0sxQWE3Q25pSFRnTnBEOTJsQTZXVGQzcG1oX2lNTkxLUXFMMVFqTDhUUFZucEtfUHo5SVIzODEwa3pqRHZnYjMxM2VR0gGfAUFVX3lxTE1naWVzS0ZMSEJuc0FUalVQVWVVclNIanlLdXBFT01sb1JVVEREeUFVZTFDUThxOTFLWTVuZWQ0TFZ5SjZnTEo5dTFYXzhOb0o3NnpMVlJfY3l1aHFTZTFyT2Jwd3VrVzFjeU5fWUNIQlU2SEdGR01hbVRIVzhScWtoUklic1FMYWdtUW12cG1Tc1llZERKaU5OalpWbWNrZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiggJBVV95cUxNYmZBVUlhSW5OYnJONnd5R3Z0dUFTWDRuRVlhMVQ0Nl80MnE0QU10SHRudUdpSnhqYi1FS3drbHVaMHowSDVKaFV0Q0tkdmxyenBIdTVKcmVzdmlUdTVlMGJnS01lOS1LLWZZQThmbW5kbGMzUnZaV1dXd0lSUWpKZXhTbDlSMTdpZ2ZzQVJDSC0ySVpmM3FmWlE2UDZPek5sejhmLWRpMHQxTi1hNzlINlJQSUYyNFRBWkNjY2g1TFZkS21jRnJXUFpfd0VicjRfSFRETklIelpZX0ktR2FlNktHbE85TndRUWFZRlMwUjgyWXAtc09wb0x3WUFkRnZUQXfSAYcCQVVfeXFMTVBMT21nbHBtNC00ZFBzZ05VOENJQi1UcWk4bUZna1VFbDdNTWE1TFVNMFQ5Vl9RR29BNVZLMWFIZUpBRmpfbnFMa212Uktvek5qd3kwLWE0UlBNalpyY29PZXRnanNzT1Y1Nnk0bjFsNFlaT3FheUNONzQ1MXcxa3JMcFRPTVVjWHBTcGszS0ZWMEVtaGNXakpDM2ZuRUFHWUZ5a2RnSnJBSFc2cDNEajBkZWktWkNIbFA1aEwyejFqLWRGbTdWOHdOb2U2M2JERWxjenM4V1lxRE9Ea0tGd3JxRXlGeFYxdU55RzRHWmVRbTFIQW1QMGx4bzA5N0JnazFJUlpZM0E?oc=5"
+   ]
+  },
+  "stage": "review",
+  "note": "",
+  "meta": {
+   "title": "Regalos de China y regalos de Petro: cómo comunicar una crisis diplomática en redes",
+   "seo_title": "Comunicación política en crisis: qué enseña el caso Petro y China",
+   "description": "El caso de los regalos de Petro y China deja una lección de comunicación política: en una crisis diplomática, quien no publica primero, pierde el marco. Claves aquí.",
+   "dek": "Cuando la versión oficial compite con capturas, videos y tuits, el comunicado ya no basta. Así se comunica una crisis diplomática en redes sin entregarle el relato al adversario.",
+   "slug": "comunicacion-politica-crisis-diplomatica-redes",
+   "date": "2026-12-15T07:26:02-05:00",
+   "category": "comunicacion-politica",
+   "seo_type": "newsjacking",
+   "quote": "En una crisis diplomática, quien no publica primero, pierde el marco: el comunicado ya no basta.",
+   "keywords": [
+    "comunicación política",
+    "cómo comunicar una crisis diplomática en redes",
+    "comunicación de crisis en redes sociales",
+    "gestión de crisis política digital",
+    "comunicación política en Colombia",
+    "marketing político digital crisis",
+    "estrategia digital para campañas políticas"
+   ],
+   "faq": [
+    {
+     "q": "¿Qué es la comunicación política en una crisis diplomática?",
+     "a": "Es la forma en que un gobierno, un partido o un líder explican un conflicto internacional ante la opinión pública. En redes ya no basta el comunicado: la versión oficial compite con capturas, videos y tuits que circulan al mismo tiempo."
+    },
+    {
+     "q": "¿Cómo se debe responder en redes sociales ante una crisis diplomática?",
+     "a": "Primero se publica la versión propia con los hechos verificables, luego se corrige lo que sea falso y se evita escalar con ataques personales. La regla es simple: quien no publica primero, pierde el marco de la conversación."
+    },
+    {
+     "q": "¿Qué enseñó el caso de los regalos de Petro y China a la comunicación política colombiana?",
+     "a": "Que una declaración pública puede escalar un hecho local hasta convertirlo en crisis diplomática. La Cancillería envió nota de protesta, China respondió por su Embajada y el relato terminó disputándose en redes, no en los canales oficiales."
+    },
+    {
+     "q": "¿Cuánto tiempo tiene un gobierno o un candidato para responder en redes?",
+     "a": "Las primeras horas definen el marco. Si en ese lapso no hay una versión propia clara y verificable, el adversario o los usuarios llenan el vacío con su interpretación, y corregir después cuesta mucho más."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcmlQTkpOcnhiRWltWlZ3TUswVmJqajM1bS1oaDl1LThWZXVJWVlPbzJLS3Z5bmREdDN1czB0R3BwZlZLSTlaZFhDTHlKeEdwV3VQdDFxS3FScEJBblBXSFE5Q01CWXBrSWp1N3h1eEJMNDJtZlMtc1luOTFaRHdjTktCSW9wZkR1OGZ6SjlCbEluZjQ1VnNrVUdkbDRwUXhBNnlpMENKRHVvcmdTUldhVmJhTWJUOVpNZjktWmtObXBnZkpNTlRSaE41VFc4VVFNUTNMSVNtbndSRVMzT0duc01NUEl3T3RXN1l3Q092TkVHY1c0UlVJ0gH8AUFVX3lxTFBFa1N1djc3dl9jWElkeVhFUjF3dkw1V1ctTzNLVzdtMUM1dS1haGloRWpwaWV2V0VTeDFHRU0tdlZ3eC1GWVVEcFNXU19jcTBXM3p1VnVnSWtnQ2g5V0QyZ0lhUTY4X1BYeVk2VFpoaVpIUDc5cU1LZzhyUE81M0NIczdfb0JJc2J6VmJXQ05KWVd0VWVMMHZxbTJGaExmdEVXSUl4SUlWZWUyZ2hqZW0zWHlyelIzazRZRjcycEVQVi1jUTMtMEVhTFFuVFNvS083WWQtX1diUUtYbnJmNUdWN3hTcXN4cFRoRlhtUG9FTmZmX3JLTng3UUlWNg?oc=5",
+     "title": "Esta es la declaración de Gustavo Petro que generó una crisis diplomática entre el Gobierno De La Espriella y China - Revista Semana"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeHMxaElBSWpxNkxzQ0tHTkR6X3BQQWFxVVltYVRGVnRiLUQ5YVlaU09QbmVBV3dWemdveHhWTTQ5TnQxX1RFc3lWRzBpdm5WRnFKbUNub3VLbnlNeW05bFZuNTIyNUdVVU9fLTVhUWdyb21IUzhZUXM4U2lKM2lVV1lnOXJEUC1Gbk92WWNUTzUwcVhTVXpveVhtQVJEV3ZJc2hJVHRhY0FEMkkxQTZfaFV0SlU2bVN4TEhqSXF3ODZ4M2xvTzZoTWw1ZmnSAeABQVVfeXFMTTc2Skh0OTlFSDJkUHJfU2hMRmRpWGtNYVRtTzU2UFlkWHpvV3ljOTlBMWxZcDRnQ0I0VGx3SlZqNVI4djA5MnhnblAwTmx1c2FrcVdUeEhvTjdhMVo3cmtoeFc1WXNCbFJ6TU5aejNDdVQxZ0lScjgxN2ZEcmd1UWZpMmEyeEpqUGRkaGRCRG9Ya0hQcGNfdW1kamJYOVk0MEVyR3dXdnczNE51R2hTTFJuZkswMFVyMUp4N3VvbHJFVG1WVG5Kb2Y4Y2JjMHZldTRvcWxqTDl5bDJIMTZtbEE?oc=5",
+     "title": "Cancillería confirmó envío de nota de protesta a China por entrega de regalos de Petro en Pereira - Caracol Radio"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZ1o0M090SXdLSGtVRl9OOE51dFY2cWZ5QmY4amZ0bS03TVU2NXltMlJEdmRkRFc2RlZ1ZDhkb3ZZaE5aVUVpcTdLdVVvTF9aNEdRNldsWFlfNEhxaUY1TjdBYzdfVzh3UzJIeDdOWDZyVnVrLU50R1NSb0RHa1EwOXZBTWxUYlZrSXdNRVRtbldCZVlNdHI3UzVVSmR0S2RDdE1JTF9QR29oNzUyODZXZHYySnNxTEdqblhiQWN5eFVDLVNpOHF1MnpyWk9hN3pmUEhabTVfOElIdWVRN0M0MjRJeWMxeWNLMXoxcdIB8gFBVV95cUxQZzNRLUtMUVhNUmFWNC00RWo1dGdLemc1QWM1YkFUMzJpSmRoQ3NySHJYYV9oZVltYVdYRkpwZ2pzcHhnUWxoaUhZWW1YS3YzYzMzbjhTZFdfeENXVXRsYVlaUHVaNHFwUzBYUWtBcDRKTTlGa0JFWUhNRUJQcTFqN1dTempBSjZjOXp6dGgtSVotTlFwdko3bEVaSUE2ak5pR0lsWlhmY1M1b3FFYzc2ZjhwVGl2bTlNZFJUM09IMURrY1BfY1NObVdfRDRPZHB3MFU4Zml4QkZFeENValpXUksyNldpOUE2N2dVRTRod1E5Zw?oc=5",
+     "title": "Regalos de Navidad entregados por Petro desatan controversia diplomática entre China y el Gobierno colombiano - Portafolio.co"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZXRyVGlLcl9OeENIWmJ3c0sySWNfZ0N4MTJOcG1QM21oalk1WWlGeHRab090dF9LS3Z6cFpEd0V6ak96SXVad3o0aWZCZ1hjMVZOempWRTdmTkt2aHVCY1hrekptUHIyanN0SExPRk5xeFZMRnhsQUR3TjRmeG9mWm9nXy1oaldaQ0xLcTZwekxUQThYREJURFJwVXA4VGxaajhxTHFvMlRvU2JyOWZKeW9qWVQ4VXA4QXFiV09MRHBjNGI0SWMyNVRCdEFNdkxsdVFsU21QQzVMN3RzVU44TE9QeFJ1X2FjT3l6eUFzMFlHaXowblN4MHZyZHltZU9XZFZQY05nZ1BETVnSAZ8CQVVfeXFMTlRJN3ZzV3VRVlJTWER4Y1NyWjNabmh1NzBWcXczb1o5R0VRMUgzYlY1cWZRUG55cFFPM2NCcUZ1VWVsdkktYzc2UVpKUk5sYWV2ZllXNlA2TDRlVW9YaThwUVF5U2xDODEwLWF3TG54QUtMZGVRZzNrb3pneWU0QlVuaU1wVktDSHNyekpHLXd1anhkRGNIMnVOUTFIZjVVaUY1M0YyMHpjOFpnNXpsTmpBSEJQQm41WENYYVR2WTJNSm44cTVqUVdfUG16MktxTVFiRDR5YlhZcklLVHllWEZqRUVYTHlxcS1pQmcxNGNCYThnbzFuV3JXQ19RbFJJdGJ6eXZCSWFTWEZUcnBsMGhiVUhzNzFrYjNQc2R2ZTQ?oc=5",
+     "title": "Colombia envía una nota de protesta a China por la controversia de la supuesta ausencia de canales diplomáticos con el Gobierno - EL PAÍS"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMnhFUkp3MFpEMTFNeENwZ1dmMmpDdkdoNzBSZmRpTXlYX21RdDJPRlQ4SDJEYkswNG05SHhBZHpqUUhCVm53bFVndXFKZXFpV1F6eDQxcDJLRXFmX19iWnNOZER4NXV1VkV2dVBVb09PNzR2eGktbmNZVGFtSkRkV1FpUHBwbHNkVTllNGNNZVlwMEdFRnVWSkZ6X3Y0d1NPaVhiNXFfX045YXVlRVpqNGVySHBxRW9odHVDSDNRblhIZUt6WDdoVU05RWI3SDJXR2cyQmJvMFhaX2c?oc=5",
+     "title": "La respuesta de la embajada de China a la polémica por regalos entregados por Petro en Pereira - CAMBIO Colombia"
+    }
+   ]
+  },
+  "body": "Una nota de protesta tarda en redactarse, firmarse y enviarse. Un video de regalos entregados a damnificados tarda lo que dura subirlo. Esa diferencia de ritmo es la que dejó el caso de Pereira: cuando el Gobierno termina su nota formal, el relato ya anda suelto por pantallas, grupos de WhatsApp y cuentas ajenas.\n\n## ¿Qué pasó entre Petro, China y el Gobierno por los regalos en Pereira?\n\nGustavo Petro, ya como expresidente, entregó en Pereira regalos de Navidad a damnificados, presentados como donación china. Eso derivó en una [controversia diplomática entre China y el Gobierno colombiano, según reportó Portafolio](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZ1o0M090SXdLSGtVRl9OOE51dFY2cWZ5QmY4amZ0bS03TVU2NXltMlJEdmRkRFc2RlZ1ZDhkb3ZZaE5aVUVpcTdLdVVvTF9aNEdRNldsWFlfNEhxaUY1TjdBYzdfVzh3UzJIeDdOWDZyVnVrLU50R1NSb0RHa1EwOXZBTWxUYlZrSXdNRVRtbldCZVlNdHI3UzVVSmR0S2RDdE1JTF9QR29oNzUyODZXZHYySnNxTEdqblhiQWN5eFVDLVNpOHF1MnpyWk9hN3pmUEhabTVfOElIdWVRN0M0MjRJeWMxeWNLMXoxcdIB8gFBVV95cUxQZzNRLUtMUVhNUmFWNC00RWo1dGdLemc1QWM1YkFUMzJpSmRoQ3NySHJYYV9oZVltYVdYRkpwZ2pzcHhnUWxoaUhZWW1YS3YzYzMzbjhTZFdfeENXVXRsYVlaUHVaNHFwUzBYUWtBcDRKTTlGa0JFWUhNRUJQcTFqN1dTempBSjZjOXp6dGgtSVotTlFwdko3bEVaSUE2ak5pR0lsWlhmY1M1b3FFYzc2ZjhwVGl2bTlNZFJUM09IMURrY1BfY1NObVdfRDRPZHB3MFU4Zml4QkZFeENValpXUksyNldpOUE2N2dVRTRod1E5Zw?oc=5).\n\nLa Cancillería colombiana [confirmó el envío de una nota de protesta a China, como contó Caracol Radio](https://news.google.com/rss/articles/CBMizAFBVV95cUxOeHMxaElBSWpxNkxzQ0tHTkR6X3BQQWFxVVltYVRGVnRiLUQ5YVlaU09QbmVBV3dWemdveHhWTTQ5TnQxX1RFc3lWRzBpdm5WRnFKbUNub3VLbnlNeW05bFZuNTIyNUdVVU9fLTVhUWdyb21IUzhZUXM4U2lKM2lVV1lnOXJEUC1Gbk92WWNUTzUwcVhTVXpveVhtQVJEV3ZJc2hJVHRhY0FEMkkxQTZfaFV0SlU2bVN4TEhqSXF3ODZ4M2xvTzZoTWw1ZmnSAeABQVVfeXFMTTc2Skh0OTlFSDJkUHJfU2hMRmRpWGtNYVRtTzU2UFlkWHpvV3ljOTlBMWxZcDRnQ0I0VGx3SlZqNVI4djA5MnhnblAwTmx1c2FrcVdUeEhvTjdhMVo3cmtoeFc1WXNCbFJ6TU5aejNDdVQxZ0lScjgxN2ZEcmd1UWZpMmEyeEpqUGRkaGRCRG9Ya0hQcGNfdW1kamJYOVk0MEVyR3dXdnczNE51R2hTTFJuZkswMFVyMUp4N3VvbHJFVG1WVG5Kb2Y4Y2JjMHZldTRvcWxqTDl5bDJIMTZtbEE?oc=5). Según [EL PAÍS](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZXRyVGlLcl9OeENIWmJ3c0sySWNfZ0N4MTJOcG1QM21oalk1WWlGeHRab090dF9LS3Z6cFpEd0V6ak96SXVad3o0aWZCZ1hjMVZOempWRTdmTkt2aHVCY1hrekptUHIyanN0SExPRk5xeFZMRnhsQUR3TjRmeG9mWm9nXy1oaldaQ0xLcTZwekxUQThYREJURFJwVXA4VGxaajhxTHFvMlRvU2JyOWZKeW9qWVQ4VXA4QXFiV09MRHBjNGI0SWMyNVRCdEFNdkxsdVFsU21QQzVMN3RzVU44TE9QeFJ1X2FjT3l6eUFzMFlHaXowblN4MHZyZHltZU9XZFZQY05nZ1BETVnSAZ8CQVVfeXFMTlRJN3ZzV3VRVlJTWER4Y1NyWjNabmh1NzBWcXczb1o5R0VRMUgzYlY1cWZRUG55cFFPM2NCcUZ1VWVsdkktYzc2UVpKUk5sYWV2ZllXNlA2TDRlVW9YaThwUVF5U2xDODEwLWF3TG54QUtMZGVRZzNrb3pneWU0QlVuaU1wVktDSHNyekpHLXd1anhkRGNIMnVOUTFIZjVVaUY1M0YyMHpjOFpnNXpsTmpBSEJQQm41WENYYVR2WTJNSm44cTVqUVdfUG16MktxTVFiRDR5YlhZcklLVHllWEZqRUVYTHlxcS1pQmcxNGNCYThnbzFuV3JXQ19RbFJJdGJ6eXZCSWFTWEZUcnBsMGhiVUhzNzFrYjNQc2R2ZTQ?oc=5), el argumento fue la supuesta ausencia de canales diplomáticos para tramitar la donación.\n\nDel otro lado, la Embajada de China en Colombia no se quedó en la vía reservada. [Respondió en público, según CAMBIO](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMnhFUkp3MFpEMTFNeENwZ1dmMmpDdkdoNzBSZmRpTXlYX21RdDJPRlQ4SDJEYkswNG05SHhBZHpqUUhCVm53bFVndXFKZXFpV1F6eDQxcDJLRXFmX19iWnNOZER4NXV1VkV2dVBVb09PNzR2eGktbmNZVGFtSkRkV1FpUHBwbHNkVTllNGNNZVlwMEdFRnVWSkZ6X3Y0d1NPaVhiNXFfX045YXVlRVpqNGVySHBxRW9odHVDSDNRblhIZUt6WDdoVU05RWI3SDJXR2cyQmJvMFhaX2c?oc=5). Y fue una [declaración de Petro](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcmlQTkpOcnhiRWltWlZ3TUswVmJqajM1bS1oaDl1LThWZXVJWVlPbzJLS3Z5bmREdDN1czB0R3BwZlZLSTlaZFhDTHlKeEdwV3VQdDFxS3FScEJBblBXSFE5Q01CWXBrSWp1N3h1eEJMNDJtZlMtc1luOTFaRHdjTktCSW9wZkR1OGZ6SjlCbEluZjQ1VnNrVUdkbDRwUXhBNnlpMENKRHVvcmdTUldhVmJhTWJUOVpNZjktWmtObXBnZkpNTlRSaE41VFc4VVFNUTNMSVNtbndSRVMzT0duc01NUEl3T3RXN1l3Q092TkVHY1c0UlVJ0gH8AUFVX3lxTFBFa1N1djc3dl9jWElkeVhFUjF3dkw1V1ctTzNLVzdtMUM1dS1haGloRWpwaWV2V0VTeDFHRU0tdlZ3eC1GWVVEcFNXU19jcTBXM3p1VnVnSWtnQ2g5V0QyZ0lhUTY4X1BYeVk2VFpoaVpIUDc5cU1LZzhyUE81M0NIczdfb0JJc2J6VmJXQ05KWVd0VWVMMHZxbTJGaExmdEVXSUl4SUlWZWUyZ2hqZW0zWHlyelIzazRZRjcycEVQVi1jUTMtMEVhTFFuVFNvS083WWQtX1diUUtYbnJmNUdWN3hTcXN4cFRoRlhtUG9FTmZmX3JLTng3UUlWNg?oc=5) la que, según Revista Semana, encendió la crisis diplomática.\n\n## Por qué el comunicado ya no basta: la crisis diplomática se juega en redes\n\nPiensa en un choque en una esquina de Pereira. El primero que llega con el celular graba, narra y sube. El agente de tránsito llega después con el croquis, correcto y bien hecho, pero ya nadie lo necesita para formarse una idea. La opinión pública ya vio el carro abollado y ya tiene culpable.\n\nEso pasó con la nota de protesta. Es un instrumento legítimo, pero está escrito para otras cancillerías, no para la señora que lo ve en un estado de WhatsApp entre el almuerzo y el bus.\n\n> En una crisis diplomática, quien no publica primero pierde el marco: el comunicado ya no basta.\n\nEl encuadre oficial, \"no había canales diplomáticos\", es procedimental. Habla del trámite, no de las personas. Y un trámite pierde frente a una imagen de regalos entregados a damnificados, sin importar quién tenga razón en el fondo. Lo mismo vale para China: su respuesta pública entendió que el espacio público también es terreno diplomático.\n\nEs la misma mecánica que explico en [comunicación política: repetir un mensaje no lo vuelve verdad](/columnas/comunicacion-politica-repetir-no-es-probar/). Después de la primera imagen solo queda explicar, aclarar o desmentir, y explicar siempre cuesta más que afirmar.\n\n## Cómo comunicar una crisis diplomática en redes: protocolo en cuatro pasos\n\nCuando se daña un bus de ruta en plena avenida, el conductor que no avisa qué pasó y cuánto falta deja un vacío. Alguien del fondo inventa la explicación y a las dos cuadras todos la repiten. En el grupo de WhatsApp del barrio ocurre igual: si la junta de acción comunal no habla primero, el rumor ocupa su lugar. Una crisis en redes funciona de la misma manera. Esto es lo que haría cualquier gobierno, alcaldía o equipo que enfrente algo parecido:\n\n1. **Publica rápido, el mismo día.** No esperes la versión completa. Di lo que se sabe, lo que se está verificando y cuándo habrá más información.\n2. **Elige una frase y un vocero.** Si el mensaje no se puede contar en la cena, no sirve. \"Ausencia de canales\" suena a trámite de ventanilla; algo como \"los regalos no entraron por la puerta oficial\" lo repite cualquiera. Es el mismo argumento, pero cabe en una frase.\n3. **Traduce el documento oficial.** La nota formal va por su canal: es el croquis. Para el público haz el video del choque: una tarjeta o un clip corto que diga qué pasó y qué sigue.\n4. **Escucha y responde con evidencia, en tu propio terreno.** Monitorea la conversación en redes para saber qué se dice de verdad. Contesta con hechos, no con adjetivos. Si el rival fija una imagen emotiva, no respondas con un protocolo: responde con tu propia imagen y tu propio dato.\n\nUna tienda de barrio que tiene su propio grupo de WhatsApp con los clientes no depende de que otro anuncie que llegó el pedido. Avisa ella, primero y directo. Con los canales propios de un gobierno pasa igual: quien los domina llega antes y no depende de nadie. Lo desarrollé en [sin pauta oficial: cómo un gobierno comunica directo en redes sin depender de los medios](/columnas/pauta-oficial-gobierno-redes-sin-medios/). Más análisis como este en las [columnas de comunicación política](/columnas/comunicacion-politica/).\n\nLa nota de protesta sigue siendo necesaria, pero es el respaldo. Lo que se mueve en el celular son la imagen y la frase.",
+  "dossier": "# DOSSIER: Regalos de China y regalos de Petro — cómo comunicar una crisis diplomática en redes\n\n**Preparado para:** columna de Brando Cantillo · **Fecha de corte:** 15/12/2026\n**Tesis de trabajo:** En una crisis diplomática, el comunicado ya no basta: la versión oficial compite con capturas, videos y tuits, y quien no publica primero, pierde el marco.\n\n> **Nota metodológica:** este dossier se construyó exclusivamente con las pistas y resultados de búsqueda suministrados (enlaces de Google News RSS que redirigen a los medios originales). No se inventaron URLs ni cifras. Los enlaces de Google News son válidos como fuente de verificación, pero para la columna conviene enlazar la nota original del medio una vez abierta. Los datos marcados como \"no verificados\" no deben usarse.\n\n---\n\n## 1. HECHOS VERIFICADOS DEL CASO\n\n**1.1. El detonante: Petro y los regalos en Pereira.**\nGustavo Petro, ya como expresidente (dejó el cargo en agosto de 2026), gestionó y entregó regalos —presentados como donación china— a damnificados en Pereira. La entrega derivó en una controversia diplomática entre el Gobierno de De la Espriella y China.\n- *Fuente:* Portafolio.co, \"Regalos de Navidad entregados por Petro desatan controversia diplomática entre China y el Gobierno colombiano\", 14/12/2026. https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZ1o0M090SXdLSGtVRl9OOE51dFY2cWZ5QmY4amZ0bS03TVU2NXltMlJEdmRkRFc2RlZ1ZDhkb3ZZaE5aVUVpcTdLdVVvTF9aNEdRNldsWFlfNEhxaUY1TjdBYzdfVzh3UzJIeDdOWDZyVnVrLU50R1NSb0RHa1EwOXZBTWxUYlZrSXdNRVRtbldCZVlNdHI3UzVVSmR0S2RDdE1JTF9QR29oNzUyODZXZHYySnNxTEdqblhiQWN5eFVDLVNpOHF1MnpyWk9hN3pmUEhabTVfOElIdWVRN0M0MjRJeWMxeWNLMXoxcdIB8gFBVV95cUxQZzNRLUtMUVhNUmFWNC00RWo1dGdLemc1QWM1YkFUMzJpSmRoQ3NySHJYYV9oZVltYVdYRkpwZ2pzcHhnUWxoaUhZWW1YS3YzYzMzbjhTZFdfeENXVXRsYVlaUHVaNHFwUzBYUWtBcDRKTTlGa0JFWUhNRUJQcTFqN1dTempBSjZjOXp6dGgtSVotTlFwdko3bEVaSUE2ak5pR0lsWlhmY1M1b3FFYzc2ZjhwVGl2bTlNZFJUM09IMURrY1BfY1NObVdfRDRPZHB3MFU4Zml4QkZFeENValpXUksyNldpOUE2N2dVRTRod1E5Zw?oc=5\n\n**1.2. La reacción oficial: nota de protesta.**\nLa Cancillería colombiana confirmó el envío de una nota de protesta a China por la entrega de los regalos de Petro en Pereira.\n- *Fuente:* Caracol Radio, \"Cancillería confirmó envío de nota de protesta a China por entrega de regalos de Petro en Pereira\", 14/12/2026. https://news.google.com/rss/articles/CBMizAFBVV95cUxOeHMxaElBSWpxNkxzQ0tHTkR6X3BQQWFxVVltYVRGVnRiLUQ5YVlaU09QbmVBV3dWemdveHhWTTQ5TnQxX1RFc3lWRzBpdm5WRnFKbUNub3VLbnlNeW05bFZuNTIyNUdVVU9fLTVhUWdyb21IUzhZUXM4U2lKM2lVV1lnOXJEUC1Gbk92WWNUTzUwcVhTVXpveVhtQVJEV3ZJc2hJVHRhY0FEMkkxQTZfaFV0SlU2bVN4TEhqSXF3ODZ4M2xvTzZoTWw1ZmnSAeABQVVfeXFMTTc2Skh0OTlFSDJkUHJfU2hMRmRpWGtNYVRtTzU2UFlkWHpvV3ljOTlBMWxZcDRnQ0I0VGx3SlZqNVI4djA5MnhnblAwTmx1c2FrcVdUeEhvTjdhMVo3cmtoeFc1WXNCbFJ6TU5aejNDdVQxZ0lScjgxN2ZEcmd1UWZpMmEyeEpqUGRkaGRCRG9Ya0hQcGNfdW1kamJYOVk0MEVyR3dXdnczNE51R2hTTFJuZkswMFVyMUp4N3VvbHJFVG1WVG5Kb2Y4Y2JjMHZldTRvcWxqTDl5bDJIMTZtbEE?oc=5\n\n**1.3. El encuadre del Gobierno: \"ausencia de canales diplomáticos\".**\nEl Gobierno colombiano justificó la protesta alegando una supuesta ausencia de canales diplomáticos con China para tramitar la donación.\n- *Fuente:* EL PAÍS, \"Colombia envía una nota de protesta a China por la controversia de la supuesta ausencia de canales diplomáticos con el Gobierno\", 14/12/2026. https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZXRyVGlLcl9OeENIWmJ3c0sySWNfZ0N4MTJOcG1QM21oalk1WWlGeHRab090dF9LS3Z6cFpEd0V6ak96SXVad3o0aWZCZ1hjMVZOempWRTdmTkt2aHVCY1hrekptUHIyanN0SExPRk5xeFZMRnhsQUR3TjRmeG9mWm9nXy1oaldaQ0xLcTZwekxUQThYREJURFJwVXA4VGxaajhxTHFvMlRvU2JyOWZKeW9qWVQ4VXA4QXFiV09MRHBjNGI0SWMyNVRCdEFNdkxsdVFsU21QQzVMN3RzVU44TE9QeFJ1X2FjT3l6eUFzMFlHaXowblN4MHZyZHltZU9XZFZQY05nZ1BETVnSAZ8CQVVfeXFMTlRJN3ZzV3VRVlJTWER4Y1NyWjNabmh1NzBWcXczb1o5R0VRMUgzYlY1cWZRUG55cFFPM2NCcUZ1VWVsdkktYzc2UVpKUk5sYWV2ZllXNlA2TDRlVW9YaThwUVF5U2xDODEwLWF3TG54QUtMZGVRZzNrb3pneWU0QlVuaU1wVktDSHNyekpHLXd1anhkRGNIMnVOUTFIZjVVaUY1M0YyMHpjOFpnNXpsTmpBSEJQQm41WENYYVR2WTJNSm44cTVqUVdfUG16MktxTVFiRDR5YlhZcklLVHllWEZqRUVYTHlxcS1pQmcxNGNCYThnbzFuV3JXQ19RbFJJdGJ6eXZCSWFTWEZUcnBsMGhiVUhzNzFrYjNQc2R2ZTQ?oc=5\n\n**1.4. La versión china: respuesta de la Embajada.**\nLa Embajada de China en Colombia respondió públicamente a la polémica por los regalos entregados por Petro en Pereira.\n- *Fuente:* CAMBIO Colombia, \"La respuesta de la embajada de China a la polémica por regalos entregados por Petro en Pereira\", 14/12/2026. https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMnhFUkp3MFpEMTFNeENwZ1dmMmpDdkdoNzBSZmRpTXlYX21RdDJPRlQ4SDJEYkswNG05SHhBZHpqUUhCVm53bFVndXFKZXFpV1F6eDQxcDJLRXFmX19iWnNOZER4NXV1VkV2dVBVb09PNzR2eGktbmNZVGFtSkRkV1FpUHBwbHNkVTllNGNNZVlwMEdFRnVWSkZ6X3Y0d1NPaVhiNXFfX045YXVlRVpqNGVySHBxRW9odHVDSDNRblhIZUt6WDdoVU05RWI3SDJXR2cyQmJvMFhaX2c?oc=5\n\n**1.5. El detonante comunicacional: la declaración de Petro.**\nLa declaración de Gustavo Petro fue el elemento que generó la crisis diplomática entre el Gobierno De la Espriella y China (es decir, el expresidente habló públicamente y eso escaló el caso).\n- *Fuente:* Revista Semana, \"Esta es la declaración de Gustavo Petro que generó una crisis diplomática entre el Gobierno De La Espriella y China\", 14/12/2026. https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcmlQTkpOcnhiRWltWlZ3TUswVmJqajM1bS1oaDl1LThWZXVJWVlPbzJLS3Z5bmREdDN1czB0R3BwZlZLSTlaZFhDTHlKeEdwV3VQdDFxS3FScEJBblBXSFE5Q01CWXBrSWp1N3h1eEJMNDJtZlMtc1luOTFaRHdjTktCSW9wZkR1OGZ6SjlCbEluZjQ1VnNrVUdkbDRwUXhBNnlpMENKRHVvcmdTUldhVmJhTWJUOVpNZjktWmtObXBnZkpNTlRSaE41VFc4VVFNUTNMSVNtbndSRVMzT0duc01NUEl3T3RXN1l3Q092TkVHY1c0UlVJ0gH8AUFVX3lxTFBFa1N1djc3dl9jWElkeVhFUjF3dkw1V1ctTzNLVzdtMUM1dS1haGloRWpwaWV2V0VTeDFHRU0tdlZ3eC1GWVVEcFNXU19jcTBXM3p1VnVnSWtnQ2g5V0QyZ0lhUTY4X1BYeVk2VFpoaVpIUDc5cU1LZzhyUE81M0NIczdfb0JJc2J6VmJXQ05KWVd0VWVMMHZxbTJGaExmdEVXSUl4SUlWZWUyZ2hqZW0zWHlyelIzazRZRjcycEVQVi1jUTMtMEVhTFFuVFNvS083WWQtX1diUUtYbnJmNUdWN3hTcXN4cFRoRlhtUG9FTmZmX3JLTng3UUlWNg?oc=5\n\n**1.6. El contexto de la transición: Petro en redes a horas de dejar el poder.**\nInfobae documentó los últimos mensajes que Petro publicó en redes sociales a horas de dejar la Presidencia (agosto de 2026), lo que sirve para trazar su patrón de comunicación digital en el cierre de su mandato.\n- *Fuente:* Infobae, \"Estos fueron los últimos mensajes en redes sociales que Petro publicó a horas de dejar la Presidencia\", 07/08/2026. https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUlhyQlZaVWZZUmtQYjZoQWdoRGgxZGZaTVd3ZTBpUFRvd0k1eEZxZG1ILXE0bWxrR1Eyc1Vvemxob1djYTF1aXBSdllreHp3ZTltUGJHYWY1SWhJT2syVjlralViOGh6TnJ5bWFqU1FNVUtySnlpUTVfek9sbC1vMG8wN1pNUDRTenBkQWJLaUhwME5JcGY1R0dNYUhqQkNkMlYzSFNDcnhJQVp6RHpmaVFhX3d6clVzMlp5YnpiX1J6aWg0YThCYWx4VS1wdVkzOHl4cV9iT1VRc0ZqaElB0gH6AUFVX3lxTE5zaFBrSTR3c29tVGFVTnZWUXprQmZ2U0NfQ2pIMWlPT1BhSVZDMkZ0RV9YVFc1Mk9SMEZJVHdEWjVjcmdwZEVUNHN0QmhBWlVoZTZXT1FFYUs3VzY2TFU1X1NKSHNjeEVFenRvMnZmTFNQQk81UUF2X1pETGxFZEtqckFLdlhoeDNNRWJmYWp1VGF1OGx4bjl2MGVwbS1nblNkaGExejhlcHRrQzRTSjJKWFh3SGl5SE1XaC1kUHZJZUhwMzNWaW43c3VVM2hzamhTR0R3V2l1clRSQjVwbTlmUGp6MjRBRjRPU2lDRDh5MzlFNGVZUHRyaEE?oc=5\n\n**1.7. Dato de contexto de la administración saliente (no del caso de los regalos, pero útil para el marco de \"crisis que hereda De la Espriella\").**\nEL PAÍS reportó un aumento del 300% en reclutamiento infantil y 65 menores asesinados en bombardeos como parte de la crisis que Petro le deja a De la Espriella.\n- *Fuente:* EL PAÍS, \"La crisis de reclutamiento infantil que le deja Petro a De la Espriella: un aumento del 300% y 65 menores asesinados en bombardeos\", 03/07/2026. https://news.google.com/rss/articles/CBMijAJBVV95cUxOa2Npczk3dXNIakZaQVhCUFB6Z0RPcExabmk0VEJyQlV5UmJJcHZ3MHplVlVTckIybHVjYmx1MzJKTnNVcXJ5NHNwZDhsNW4wcVpKZHQ5TURVa0xaMWF6Nk9pbWlac2h3bGJkNEVSbU9HQjNabjZRUnpyWS1meF91cFRvSnZIU1lQdXhCMFZoTmM1Z3k1NDhCcGg4VFhuNFRwaXMtNFpzNi1ESFJNUWMwb3ZxdERKQ2lYM2RiUmFSRy1haklfYXRHN19NR1F6bzFSZlJUVXltckFybXdVRko3ZjVFczdEdy1MN1hYbldLQ29WczhLUTlsMjl2OHlPUnFpMjlUTzZHUTZBaFk20gGgAkFVX3lxTFBOcUZfM3pxdmVMTTRYSnFOUUN6bTJPN2xzRGx0c0ZZVDJRbWxwMW4xZF9XdjlVNGdCdFM5T3lTblhtUE1BTHBiN2wxOGxZS1lzUF9PdVpxeWJDdDVFZmUyVEhNT0t1TkNFWjZpUjQ4WHB3NHMyQWV1NVg1SHVvcmZ5SU42U3p1VEdjQVZaSUxrU1ZiOERNZEdqX1hpemQ2bC0wMkhYTjlhWXV4cW94QmJhMERMZVlMeno4ekphUmRXSUY4QUE0N05JajBKZGxYSUhwaHE2UFc2MVJzV2tpWU80WFBsUTdyNkJKMVBILTctNjRqLUFFR25vWnFGMDhrWWlOejEzLVNodGhNR0U3YnZ2OGVSWjNjWHcta2xseE8zcA?oc=5\n\n---\n\n## 2. QUÉ HICIERON EN TÉRMINOS DE COMUNICACIÓN\n\n**2.1. Canal y vocero del Gobierno: Cancillería, nota formal.**\nEl Gobierno de De la Espriella optó por el canal diplomático clásico: nota de protesta oficial, confirmada por Cancillería y luego ampliada a medios. Vocero institucional: Cancillería. Timing: 14/12/2026, el mismo día del estallido mediático.\n- *Fuentes:* Caracol Radio (14/12/2026) y EL PAÍS (14/12/2026), URLs en 1.2 y 1.3.\n\n**2.2. El encuadre oficial: \"no había canales\".**\nEl mensaje del Gobierno no fue \"los regalos son ilegítimos\" sino \"no existían canales diplomáticos\" para tramitar la donación. Es un encuadre procedimental (culpa al protocolo/ausencia de canal) más que sustantivo.\n- *Fuente:* EL PAÍS (14/12/2026), URL en 1.3.\n\n**2.3. El contramensaje: la Embajada de China responde en el espacio público.**\nChina no esperó la vía reservada: su Embajada en Colombia salió públicamente a responder la polémica. Es el ejemplo de actor diplomático que usa el espacio mediático abierto para fijar su versión.\n- *Fuente:* CAMBIO Colombia (14/12/2026), URL en 1.4.\n\n**2.4. El actor que fijó el marco primero: Petro.**\nSegún Semana, fue una declaración de Petro la que \"generó\" la crisis entre el Gobierno De la Espriella y China. Es decir, el expresidente —desde redes/declaraciones— marcó la agenda antes que el comunicado oficial.\n- *Fuente:* Revista Semana (14/12/2026), URL en 1.5.\n\n**2.5. Patrón de comunicación digital de Petro.**\nInfobae documentó sus últimos mensajes en redes a horas de dejar la Presidencia (07/08/2026), lo que confirma un estilo de comunicación directa, personal y digital como herramienta política de cierre y de posicionamiento post-presidencial.\n- *Fuente:* Infobae (07/08/2026), URL en 1.6.\n\n**2.6. Cobertura multiplataforma y \"newsjacking\" del caso.**\nEl caso fue cubierto simultáneamente por Portafolio (económico), Caracol (radio), EL PAÍS (internacional), CAMBIO (político), Semana (revista) y La Opinión Cúcuta (regional), lo que muestra cómo un hecho local (Pereira) se convirtió en crisis diplomática nacional en menos de 24 horas.\n- *Fuentes:* Portafolio (1.1), Caracol (1.2), EL PAÍS (1.3), CAMBIO (1.4), Semana (1.5), La Opinión Cúcuta: https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTkRNVUNCZGw3QXRHNXhjZmpVbnFZeEFyLXRBSm9ORGU3aFhka21aaDFCLUZCQkU1UUdJSDBrSXh0TXlTSDFJTXM5SUcxMVJ2VWdIX2VWLWxrOWRDc0dTZmJoQW5YSENSRVNhMUlLLTJLaVlWdkZRaDBfcUFaVVhSYk1pRk1vXzBhc1cxeV9BWTd2V08yQVdVQm5RTFF3YVZ3LTdzYm81eUE0Q0lJczIzcUFudDNuLW5YX1NB?oc=5\n\n---\n\n## 3. CONTEXTO COLOMBIANO RELEVANTE Y VERIFICADO\n\n**3.1. Transición presidencial 2026.**\nEl caso ocurre en el marco del cambio de Gobierno: Petro dejó la Presidencia en agosto de 2026 (Infobae, 07/08/2026) y el nuevo Gobierno es el de De la Espriella (Semana, 14/12/2026). La crisis de los regalos estalla en diciembre, ya con Petro como expresidente y De la Espriella en el poder.\n- *Fuentes:* Infobae (1.6) y Semana (1.5).\n\n**3.2. Calendario y clima político de fin de año.**\nLa entrega ocurrió en diciembre (regalos de Navidad) y la nota de protesta se envió el 14/12/2026, en plena temporada navideña y de cierre de año legislativo/mediático. Dato relevante para el timing comunicacional: la crisis estalla cuando la atención pública está en fiestas y balances.\n- *Fuente:* Portafolio (1.1) y Caracol (1.2).\n\n**3.3. Precedente de crisis heredadas.**\nEL PAÍS documenta que Petro le deja a De la Espriella una crisis de reclutamiento infantil (aumento del 300%, 65 menores asesinados en bombardeos), lo que encuadra el caso de los regalos dentro de una transición con múltiples frentes abiertos.\n- *Fuente:* EL PAÍS (1.7).\n\n**3.4. Dimensión regional.**\nLa Opinión Cúcuta cubrió el caso, lo que indica que la crisis tu"
+ },
  "history": [
   "Anuncios políticos que Facebook 'no permite' llegaron a 1,5 millones en España: la lección para tu campaña",
   "IA, redes y elecciones: lo que enseñan las campañas que ya pautan con inteligencia artificial",
@@ -100,26 +177,6 @@
  ],
  "published": false,
  "virales": [
-  {
-   "tema": "Fallo de la Corte: si te pagan tarde el salario, te deben indemnizar",
-   "fecha": "2026-12-02"
-  },
-  {
-   "tema": "Inti Asprilla: revocan su nombramiento como notario en Soacha, ¿error o mensaje?",
-   "fecha": "2026-12-02"
-  },
-  {
-   "tema": "Reforma tributaria: eliminan impuesto al patrimonio pero se discute mañana",
-   "fecha": "2026-12-02"
-  },
-  {
-   "tema": "Tu Reel no crece porque lo ven tus seguidores, no gente nueva",
-   "fecha": "2026-12-02"
-  },
-  {
-   "tema": "Etiqueta tus publicaciones como evento: fecha, hora y mapa en 5 minutos",
-   "fecha": "2026-12-02"
-  },
   {
    "tema": "Aída Avella y Benavides: cursaron pero no se graduaron, ¿mentira o matiz?",
    "fecha": "2026-12-03"
@@ -339,6 +396,26 @@
   {
    "tema": "Si tu Instagram no crece, revisa a quién le estás mostrando el contenido",
    "fecha": "2026-12-14"
+  },
+  {
+   "tema": "Salario mínimo 2027: sin acuerdo, ¿subir por decreto o concertar?",
+   "fecha": "2026-12-15"
+  },
+  {
+   "tema": "Cortes de agua de hasta 26 horas en plena novena: ¿gestión o abandono?",
+   "fecha": "2026-12-15"
+  },
+  {
+   "tema": "De la Espriella rompe con Cuba y Nicaragua: ¿firmeza o show diplomático?",
+   "fecha": "2026-12-15"
+  },
+  {
+   "tema": "Si tu Instagram no crece, revisa a quién le estás mostrando el contenido",
+   "fecha": "2026-12-15"
+  },
+  {
+   "tema": "WhatsApp Business: deja de responder 'hola, ¿en qué te ayudo?'",
+   "fecha": "2026-12-15"
   }
  ]
 }

@@ -3,65 +3,67 @@
  "proposal": {
   "temas": [
    {
+    "categoria": "marketing-politico",
+    "tipo_seo": "newsjacking",
+    "titulo": "Calendario electoral 2027: consultas en junio y urnas el 31 de octubre",
+    "angulo": "Con la Registraduría fijando el 31 de octubre de 2027 y las consultas internas propuestas para el 13 de junio, la estrategia digital de una campaña al concejo o la alcaldía ya tiene cronograma: qué publicar, cuándo pautar y cómo convertir redes en territorio en cada fase.",
+    "por_que_hoy": "La Registraduría Nacional fijó el calendario electoral de 2027 (urnas el 31 de octubre, en pleno Halloween) y los partidos proponen el 13 de junio para consultas internas y populares; es la búsqueda más caliente de la semana en Colombia.",
+    "keyword": "calendario electoral 2027 Colombia",
+    "fuentes": [
+     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZUlWYWZxUWh3V3dHT0M0MldzM3ZCRXEzWlBSRjQyUEMxUjhXWjc4WUNhQ3N3UllPaTJldlNvN19kckFLQks2YV94M084ZlZpcm9pOXhySlxlUEZ4eURiSVlmTTR1NWxQWWVwcmxXVEJlYlVmYlAwSUpMSEo4bHIxRlgxc203Y2hTYm9qd29iaTdVTUNZcU40UkN3VE9nMlE1blBNaVlVdUwwT0VOY2c?oc=5",
+     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZUd0bVdfTW12X3Y4Q3hfckdSNWYzZUxwYjFKeVlqX1hIWFpnNVFHTW1pRFhJMmx5NDJFcGdWdjNRbWwtRjZ4VmpWem1KTF81SXRxZ2RKOGw0M1hIS1M3b3VraVcyQjVCaE5yaHVtSnJ3QVZ1SVdLNklKZTlWc0RiMFRiV2puWVA2X01reWViT3hMOVl3TGJOX1ZLLUFmb0FBQmU2LS1XeldSM0FkQmkwLXRRRG50UTY5WDMtSjE2YjVyQXlnY0HSAcsBQVVfeXFMTW03WDN5b0hXeFRrMHZqNzI5ejVxWW5KN08wRDc0cGlRXzlUQUV0cmJ3N256ZlNLMDJXczFpcU5QazlBZkdPSnlTSUpaTnNTWjV3dlZKZnZsTFl2eGswU0dZOHlTTm9UZ3NPRFN2Z0dQQUlva2Y5cEdZV2RfZklydy1IX3pjaDgzY1FnN0lZbjdDVVJ2V2oxZEZkQW9QaklzNWpVemZtdmlxQjBvUHRMR3hrTU9hbENiQl80R2NoWml6dmNpNXB0NDNucTA?oc=5"
+    ]
+   },
+   {
     "categoria": "comunicacion-politica",
     "tipo_seo": "newsjacking",
-    "titulo": "Campaña de Cepeda: cinco imputados por gastos electorales y la lección de control digital",
-    "angulo": "Cuando la financiación de una campaña falla, el problema no es solo legal: es de trazabilidad. Así se audita el gasto digital antes de que lo audite la Fiscalía.",
-    "por_que_hoy": "La Fiscalía imputó a cinco integrantes de la campaña de Iván Cepeda por presuntas irregularidades en la reposición de votos y gastos de la consulta del Pacto.",
-    "keyword": "estrategia digital para campañas políticas",
+    "titulo": "Mensaje de Navidad del Rey: la lección de comunicación política que sí aplica en Colombia",
+    "angulo": "El discurso navideño de Felipe VI, analizado por expertos en comunicación no verbal y de masas, enseña una regla que todo candidato colombiano debería copiar: la primera frase debe dar una razón para levantar la vista, y eso se diseña antes de encender la cámara.",
+    "por_que_hoy": "El mensaje de Navidad del Rey de España, su llamado a superar la división política y los análisis de comunicación no verbal sobre su discurso dominan la conversación internacional de hoy.",
+    "keyword": "comunicación política",
     "fuentes": [
-     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMVNKVTRKOGZ4YjFPb2g1em10Z1V5VkZ5QlQwUFpobzMzc29KbHFVdTVZOUlZNzFOVHcxWWlBTXlFY3dlRTZXcjRBdk1UU2VzaXZiNHlqSldxM08zemRwYmpMT1h0NHdjQ1VnRUE3RkFqNEtHdFdUYjV4VTNETy0xeVVIbUthTVVlVVJJOU8xNER0bllEbldfQWlFdHpzMmhFMW5nUlNWamc2RWV5VDk1a1J5T3g?oc=5",
-     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLXV1UThXanVBcnVaLWIyZDBQYzBlRzE4NEpMOWF3Wi11WmFSOGdjclhzQkRVZnJUbUctNl9KMkV3cFZHck40bHZYOHBZSzRGZk9WQm43S2Q5Q1Raak04dDNoUXFlNW5JYWFGZ0NTNC12THJPUW53VFZXYkNPR3FQRmwxNzZSQVROUElYUHE2WjFBT3N3WGs1NkZnbUpuY1l3Y0ljeWwyaU5RbVdFeUFFbnZWa2FlMWZjWUo3OF93dDFmMHU3RmpLcjNBb2poNW9BaGplZmx3WGlZZVU2?oc=5"
+     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWS1jcHhWem5idHpBS05nYVhpLWdMM1BlemlGeVlVdENFWjVWMUh4dUxQcXFaQThLeDRBbEtWNGFSRm5qMXJOMmZERG5BT2ZyT3pIMkpVSzg5dVpUbFVHTmJ4VkttZkNjUy0xYkFfUnRBQmU5MmMwU0NCQTEyZVFuLXp0NDVsbVR2VDFQcTdqa2owSUxFNTdfVlBIUWZldUhsQVZSTGlQUmZueW40V2FIay1oalJlTlg1eHR0Z28zT2piOHZGdUtGNWdtTTZwVkRaMWFz0gHnAUFVX3lxTE1xbGR0eURUdk5IeHF2QV9NZWVsU29tM2tfS3dzcFhSM1o5RVlzaHl4d3Iyel94OFhFWkRrMlVMcDJaZ051b3FCaEFGaTVRX19EcW10VEpVNlhMeFBabnJ4ZkkyN1Y3U0lDZkp2YzlxcHd2UUVxTEZCNVRfVEpKUEN1UGxhUHppQU1fWGZXNmE2VDVpRVpxTFJ4cGpLNzhBUldWRTdRRFBGa0tITzJ6aG85TjZsdk5QWjRKRTJwZkFPeHhpRVA1VzZvZ19hZjB4dHBPY3lKaUd1TzdsUlpiOUNFSWZHUHpLcw?oc=5",
+     "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeU1xZWMzaFU1OVNoSmZsQXBzV0I2Q3dCNkN5QXpiekQzcEpNdk5iYmtoUWxBN1lzQi12WUNDRGh3ZlJpRWpqc293RzF5YWtpbHN3QW01M25SaWVtdTZPU2dkOWg4OVlGRy1WX1ZTYmYteWlsTVotQUlJcDcwSVVWY3cyMU9hUTBMa01BTmE4UkQtWkZxZWVYR1dCajd0TDFfUTRVMkFxZ3E4cHhEczMxMmpDaXIyRjBpVGotMVk0eUlkXy1nalFxNmpESUd2QQ?oc=5"
     ]
    },
    {
     "categoria": "marketing-politico",
     "tipo_seo": "newsjacking",
-    "titulo": "Elecciones 2027: las consultas de junio ya aceleran la campaña y tu estrategia digital",
-    "angulo": "Con las consultas interpartidistas de junio en el horizonte, el calendario digital se adelanta: qué contenidos, pauta y comunidad deben estar listos antes de que arranque la carrera.",
-    "por_que_hoy": "El Nuevo Siglo advierte que las consultas interpartidistas de junio acelerarán la campaña hacia las elecciones de 2027.",
-    "keyword": "marketing político digital",
+    "titulo": "Imputaciones a campañas de Cepeda y Mondragón: el riesgo de pauta y reposición de votos",
+    "angulo": "Las imputaciones por presuntas irregularidades en la financiación de la campaña de Iván Cepeda y la denuncia contra Alfredo Mondragón muestran por qué una estrategia digital para campañas políticas debe incluir trazabilidad de gastos, contratos con influenciadores y control de la reposición de votos desde el día uno.",
+    "por_que_hoy": "La Fiscalía imputó a cinco personas de la campaña de Iván Cepeda por presuntas fallas en la financiación de la consulta del Pacto y denuncian irregularidades en la campaña al Congreso de Alfredo Mondragón: tema candente de conversación política en Colombia.",
+    "keyword": "estrategia digital para campañas políticas",
     "fuentes": [
-     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZlFLRGZBaHFidTNTdFZPWEVwY29DV040SUVwR3E4akpmZGNNZGNwOEZ2cU9jYlU4UG05QUQ0TUJGU290NWhDUnZhQ3hOX3VuZHFXU3dXeVNJMnJSLUU4bFVqR1oyclhBU0JXTnA5anZFRlNEcl9DUEhuRy1kS3FFT2RVeXE0QmlHemZvMk9KYkxmSkJNdHRrM3dVVE10Z3pocGljNV9xVFVuMkQxeUNwNF9zVng?oc=5"
-    ]
-   },
-   {
-    "categoria": "comunicacion-politica",
-    "tipo_seo": "evergreen",
-    "titulo": "Cómo comunicar obras de gobierno en redes sin depender de los medios tradicionales",
-    "angulo": "La gente aprueba al gobierno pero no conoce sus obras: guía práctica para que alcaldías y gobernaciones conviertan gestión en contenido verificable, con datos y territorio.",
-    "por_que_hoy": "Búsqueda constante de funcionarios y equipos de gobierno que quieren comunicar gestión directo en redes; conecta con la columna ya publicada sobre pauta oficial y amplía el ángulo operativo.",
-    "keyword": "comunicación política",
-    "fuentes": [
-     "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZkhwODZJdHlKa3RXdnJFVjRlZlFjTXhLMHhJQ1JHSk8tbEtGbVluSDIwLWFLRHpIdW10MDFFSnM1cmpBRk1mdE5GX0N5UVFTeFhHY1ItMUNtVENCS203SnV2Y3dHZjR1ZllIWkFhaHBuSDY5VENCUktGdVQxTVNKblNFdHhKVXc0Yi04WUl3TWJSXzFtODVPX2htcEFrVzA0alFSSFFIWnNUZEthQmFDTmN3dnJHR1ljMnhNaVhIQmNXYWM5dHBpbldhbzNyQQ?oc=5"
+     "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUHVrQ3RBM2x2ams3dVowQzFpM2dnZllIM1pYemk4TXc0LUhwTTV2TlptM3V0VVRjbjZidmlXeGpjak5qb0pJaV9yeXVIX3d4TW9MMG5OX2tCRUUtWVl1Ny1XNVBXaUxLQmhHcVA2dUl1S21NT2JBNW4waDhzTk5qNHhBR1cxak1aeXhOeWdvbkM2WlJDTUppLWRiUFJhU29TcGEzODNMdVdsVDFY0gGsAUFVX3lxTE5fbjhxTXJRQlk0c1pCWUNsWV9kMEp5QS1pUi10eUhUckhtaDUtcGRKbnRZQVVacTYyQUprZ1VadzhfMThKak1ZNVMzU0ZSNDVqVzV1c1VUNzYwWlNOZmxvTFBud0NoeUVmS0I3alVUUGZheGM0UW5PRkxpX2F5RVN0WnMtclNzcmdQeXJuRHNkc1pJa09fU2NnNEhkQ05fUE45OUdzRlFVLVkzUkE?oc=5",
+     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcUM3Yl96eVQ5bVBjZTh4VGR3VzJqYk9CNnMzaVdIZUJjS08tOFFZaU5CR2tHZ1hPT2pIMzUxM0hib0F0U09neDBiME1JYlVGbUZnRWp6dHZBXzRPcnF3dXFtY2JaYmR3eXBMd2NEY3hHeC14X0JQSUZjaWhwanMyQnF5T1lRdm9ZUmF3NXg1ZHFzWTM0NW9JZHNVWjRjOWc0SUVwOWt3TXFTd0xvVDlMZUtZeVJJSUVhZV8zM3pyS2VqOHlQdXBTeEk5TktQNVVUZGdmMDRGOW4xQdIB3wFBVV95cUxQcnU0d1BvWVJXam81Zy03eGIwVEhZS19zaENINm5aeVphX20tcjZKalZtOFQ0a0g5UnNQa1hDWk1WbVFJQXM0MlhEdTVoWnAxUXZVR2dKXzl3bmpwNjd0cFZWMWJSSlRsTzhrZWFXWTRHZ2JSREY5VFpGR1Y0ZkJmSXA5ZWMzREludmdIdXdlZElfbmpFRjhPTDVaUjZvcndQZlR1OGFGS3ZOR2xWcG8wYzJBVnVUM0xiVVZHbkVKNVZkYlloT19mUmh6NlJyVFZLaDUyYmRLV3FkaUtRYU04?oc=5"
     ]
    },
    {
     "categoria": "marca-personal",
     "tipo_seo": "evergreen",
-    "titulo": "Marca personal para políticos: cómo construir autoridad en redes antes de pedir el voto",
-    "angulo": "El candidato que solo aparece en campaña llega tarde. Guía para construir una marca personal política con contenido útil, territorio y consistencia durante los 12 meses previos.",
-    "por_que_hoy": "Búsqueda sostenida de candidatos y asesores que quieren diferenciarse en redes sociales para candidatos; se apoya en el auge de políticos influenciadores y la conversación electoral 2027.",
-    "keyword": "redes sociales para candidatos",
+    "titulo": "Cómo crear una marca personal en Colombia: guía práctica para emprendedores y creadores",
+    "angulo": "Una marca personal sólida en Colombia se construye con tres activos digitales —contenido con criterio, comunidad que conversa y una oferta clara— y no con la búsqueda de alcance: la guía paso a paso para pasar de publicar a vender.",
+    "por_que_hoy": "Las tendencias de la economía de creadores para 2027 apuntan a menos engagement y más creatividad y narrativa larga; además, historias de creadores colombianos que migran y se reinventan dominan las búsquedas de marca personal esta semana.",
+    "keyword": "cómo crear una marca personal",
     "fuentes": [
-     "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSVUydXBwQXhvWkh4VzlWcmxQMlJDWTE0SllnSkRTQ0l4c1NsOVBXWjNNRllsSVRpSE9tNFEwZFcwaFhxQ1lrTjR5N0QwR1FSVmtiQm9pSy14bHpqTjlSRVg2cmJ4b1FXYnpXUmROem9wd21RYko3UnJRVXgtNnJfVjEzUWdrT1liT200clJCUDVOdzIyNkRlc2hmbHlNbWQ5aEhDMEgtdzNiTHRhYWdGUGIzNEgwR3d5M19sMXdZcDZIRGRJeDBzblhQUnU3dGVtYkp6QWhGNHVJWjBEelE0VEV2bmZIMFQtZ1B6ZFVIMkFTZw?oc=5",
-     "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWUZFSlBjNTczSUJwQ3p6alE5bHZuYnFmVW83OEJ0QVJyV1lKc3RxVFd3S2NyVlFWakVrVkdSdDFicF9hOUdYVFV1ejNvREN5eFpjUWFCVlpMT2FIeXRGU2RodnlaVmcxZ3ptaEREbzBwQWhxSmcwSWRnTnlCV3Mtdy0xV0FvazlUTnc3TmZLMlpKWncxTk8tek1PUWVPVkROdWhfaGVmaWt5aFVqbkZ4Y25YdEw3alFoU3M5em1ySTZ1eTNN0gG8AUFVX3lxTFB2dmRYaTBxeFZZWEl5Yy1oTVBRRDBKeTJsaWQ2eFNPSXJqcklrWWVyYkJKbWZQT1hsYTVTTVl4dlVYcEhWNUNIOGw4a240TmZPUXZ5dm5KMkd2d2gwX1d6NFRoQjY5RVhPLVEyV0U4VklJLTJvMWFKZkJydXFNR08wbXhkTjEzWHpYR0Z6dXUtbERXdFQtQmRGV1FOMkpPcTJnaXB3Qlc0T1J0RnVHcGVQNVpRVnkxcFJTajZh?oc=5"
+     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYXlTX3ZTcllsRDZNaTNrZmgxSy1Fb0dJRDVhX3BZRjh2dTY1OHFGSFRLYjhnSlFDcUtQODNoNHl6dHJDMzluS2lZRkRSS3VQdHRUZ3VWaDI4Wmt5S085RXN6YmVfNnNUbXNJVmo0RjRYM3pxYU45dy04RjNhV0J1X0JGdzR0UF9BaUNGZTdsTWZRR3NIUkJIVC0tR2hGRnpJb1U1YWxHaFh6RXcwZ3RSNXNkdC1uZFdCbGJ1WkRGSmk?oc=5",
+     "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORFdSLUp4X3g4eVBBbTkwNVltQ2pvMjlWemN6VFFXLVJzdHJiVnFFTmxBY0JmTW0wRmJBcVoxWFZEcDdBazFJbEJBM1FuWkRGTGlLdlYtd0tTWEZUMGdwQjNyTnFfdDdEOGk4dlNjcmRLMmlTUVlsOXgyMkhrS210UVhTMFhsYnh5NXRDOWtBSXNEVzZIajlBZnlaVlJJcXZTYVRTRFlGemZvQ25LZ01hdDN2NkU4c292cnFmaXFfaWlDQ3JOTWt5SFAwTExvVUgxR3lWdGFSbC00aDVpZWt5YlgwZmhLTlNhN0ViS05SZHIzSEZ1UmxGal92SjE?oc=5"
     ]
    },
    {
     "categoria": "ia-para-emprendedores",
-    "tipo_seo": "newsjacking",
-    "titulo": "IA para emprendedores en 2026: cómo automatizar marketing y clientes sin perder el toque humano",
-    "angulo": "Las herramientas de IA para pymes ya integran CRM, marketing y atención al cliente en una sola plataforma: qué mirar antes de pagar y cómo medir si de verdad te ahorra plata.",
-    "por_que_hoy": "Launch CRM lanzó una plataforma que unifica marketing, gestión de clientes e IA, y los reportes de adopción de IA en pymes crecen en 2026.",
-    "keyword": "estratega digital y político",
+    "tipo_seo": "evergreen",
+    "titulo": "Agentes de IA para pymes: cómo delegar tareas sin perder el control del negocio",
+    "angulo": "Los agentes de inteligencia artificial ya no son chat: ejecutan tareas de marketing, atención y finanzas en pymes; la guía para implementarlos en Colombia con criterio, presupuesto y métricas de retorno.",
+    "por_que_hoy": "El auge de agentes de IA para pymes (de la transformación operativa que reportan medios internacionales a startups que levantan capital para agentes) es una de las tendencias más buscadas por emprendedores esta semana.",
+    "keyword": "agentes de inteligencia artificial para pymes",
     "fuentes": [
-     "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSmFvQlVYaVBVTjc1NGVWT3YyVUNqNkZkdDlYRXJUdHBKVUt0RVRORzJwR2k2Zi1mUU8wdDVCUGNpY0JneVRVU1JPdGp1LUhpVmlBQTNUZU80eXcxYUlsUjRVaU5sb3NpMHptRUwwWW5VeWNvYUZIQ19PUFVFOWxnQVNNX3QxRjdoZTVoZWQ1NGxZbnVZVmIwSi0xaWlOR2JOUGFvLU90ekNwU2tmaHNxOTM3bHo3a3p2X1NtbjNDUVp2d09XOW00?oc=5",
-     "https://news.google.com/rss/articles/CBMia0FVX3lxTE14S3VrdjZFbGN5X0F0aUt3aXlZLVI4eS1hMENoZmZkY0pEbFF5c2xlSWxyRDAxOXdwM0RvN1RObXJEVTdkaS12dmRINW1vei1UUmFDOGEzQlhGa1kwa0kzMDRnRlJObnVOWkVr?oc=5"
+     "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcjJZam5ScUFHaUpLckxhU2VZRThqOW9vY1czdjNuZFlBcS1vWG9CcUd1b2FoaC15RkpwanZGVmJuWWR2dGNra2VBMDh0QUFxNF9EQmhDNktVdk9CdTNXRGxSZ3dIcG4tbENtSzFIOWtQV3E1U3JoM3oycVhnV0JXZ2JvWGlxalZSOERtUFM5SldFank0SWVfbkV2SGE5VmpITWwxVzhEbW56REVqV3g2YnFiMU9NSlhmNTMwWUpoLUJYR0tLeXpqQXpxWC16cUo2TWluckVUZmZLWUhxU0HSAfIBQVVfeXFMUGdqNUZ0YzJPVHVCdkhhWVdFa3dYSzBHWWVLODFDS0N2bGp2OHZKdEpZN0ktbzlwblRWWlN4SmJ0Wnp1d3RTY2J5Z0lZbUlucnFHb1lsMEVLQlViZVhDOU9URDNGT0xzcUlqc3BUR2h1LTExQ3FodzBydlY1Z1pleU1fdFZuY1E1d1VkX1JqdkUtaUpqOXg2ZnZaOEV5RXNWRTZMNlJQcGNRZ19IYldlS0xhbzB6R0NOY2FaQS1xZVBkQ25rVS1mYW05aFFlZlBLX1NVMjVkN1dxS3k5bFU5MG9Del9sNFpLZ04zcjVDWC14Tnc?oc=5",
+     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRC1zaU1ROFpVeVI4R3NFeEpHZnhZQkVrU0RfcWo4OUxhQW0zZzRJcHRmSlEyMk1CZlZIdUtOa2FUMGpiaXREWXlfUEtRSWFvZm9wdDFFRnQxZ2hWWElmX0l5LTBmWFQ1YzhIVnkzd1pLX2E1RG9Wa3NCV3Z2dGk3dHFsTjQxZlQ1?oc=5"
     ]
    }
   ],
-  "ts": 1798133497.8037267
+  "ts": 1798219774.9390302
  },
  "pending": null,
  "history": [
@@ -100,26 +102,6 @@
  ],
  "published": false,
  "virales": [
-  {
-   "tema": "Pattinson niega entender su año: ¿humildad o estrategia de 007?",
-   "fecha": "2026-12-12"
-  },
-  {
-   "tema": "Cuba: exilio o invasión, ¿estrategia de presión o propaganda?",
-   "fecha": "2026-12-12"
-  },
-  {
-   "tema": "Lafaurie se va de Fedegán tras 22 años: ¿renuncia o cálculo?",
-   "fecha": "2026-12-12"
-  },
-  {
-   "tema": "Tu Reel no crece porque le hablas a los que ya te siguen",
-   "fecha": "2026-12-12"
-  },
-  {
-   "tema": "WhatsApp Business: el saludo que mata tus ventas y el que sí vende",
-   "fecha": "2026-12-12"
-  },
   {
    "tema": "Lafaurie renuncia a Fedegán tras 22 años: ¿cálculo o dignidad?",
    "fecha": "2026-12-13"
@@ -339,6 +321,26 @@
   {
    "tema": "Deja de responder 'hola, ¿en qué te ayudo?' en WhatsApp Business",
    "fecha": "2026-12-24"
+  },
+  {
+   "tema": "Carlos III pide que la IA no eclipse la humanidad: ¿sabiduría o miedo?",
+   "fecha": "2026-12-25"
+  },
+  {
+   "tema": "Emily in Paris termina y todos la critican: ¿placer culpable o pérdida de tiempo?",
+   "fecha": "2026-12-25"
+  },
+  {
+   "tema": "D1 abre el 25 de diciembre y otros no: ¿solidaridad o negocio?",
+   "fecha": "2026-12-25"
+  },
+  {
+   "tema": "Si tu Instagram no crece, revisa el gancho antes de publicar",
+   "fecha": "2026-12-25"
+  },
+  {
+   "tema": "WhatsApp Business: deja de responder con el saludo que espanta clientes",
+   "fecha": "2026-12-25"
   }
  ]
 }
